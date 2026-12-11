@@ -17,6 +17,7 @@ All the Mods 9 1.1.1 完整汉化
 - CFPA 社区汉化、ATM9 1.1.1 补汉、模组内置中文、旧版 CFPA 兼容译文合并。
 - 帕秋莉手册汉化资源包合并。
 - 资源蜜蜂使用 chiba233/ProductiveBees_zh-cn v1.0.1（1.20.1 Forge），并合并其导览书。
+- 不需要安装 `I18nUpdateMod`。
 
 来源与授权：
 - CFPAOrg/Minecraft-Mod-Language-Package，CC BY-NC-SA 4.0。
