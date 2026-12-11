@@ -1,0 +1,2585 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "iron_spells_and_spellbooks"
+	group: "02FE661031A105D8"
+	icon: "irons_spellbooks:scroll"
+	id: "76DF5FAA7961E5E7"
+	images: [
+		{
+			height: 3.0d
+			image: "atm:textures/questpics/iron_spells/spells_title.png"
+			rotation: 0.0d
+			width: 9.38265306122449d
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			height: 3.0d
+			hover: ["烈焰法师"]
+			image: "atm:textures/questpics/iron_spells/spells_pyromancer.png"
+			rotation: 0.0d
+			width: 1.5506216696269983d
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			height: 3.0d
+			hover: ["寒冰法师"]
+			image: "atm:textures/questpics/iron_spells/spells_cryomancer.png"
+			rotation: 0.0d
+			width: 1.738703339882122d
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			height: 3.0d
+			hover: ["&a编写桌&f"]
+			image: "atm:textures/questpics/iron_spells/spells_table.png"
+			rotation: 0.0d
+			width: 5.4288407163053725d
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			height: 2.0d
+			hover: ["炼金术大锅"]
+			image: "atm:textures/questpics/iron_spells/spells_cauldron.png"
+			rotation: 0.0d
+			width: 2.106776180698152d
+			x: -8.5d
+			y: 3.0d
+		}
+		{
+			height: 2.0d
+			hover: ["&a奥术砧&f"]
+			image: "atm:textures/questpics/iron_spells/spells_anvil.png"
+			rotation: 0.0d
+			width: 1.9232409381663114d
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			height: 2.0d
+			hover: ["卷轴锻造台"]
+			image: "atm:textures/questpics/iron_spells/spells_scroll.png"
+			rotation: 0.0d
+			width: 2.3376623376623376d
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			height: 4.0d
+			hover: ["&a死树木&f之王"]
+			image: "atm:textures/questpics/iron_spells/spells_king.png"
+			rotation: 0.0d
+			width: 2.3363914373088686d
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			height: 3.0d
+			hover: ["死灵法师"]
+			image: "atm:textures/questpics/iron_spells/spells_necromancer.png"
+			rotation: 0.0d
+			width: 1.7410714285714288d
+			x: 16.0d
+			y: 6.5d
+		}
+		{
+			height: 3.0d
+			hover: ["远古骑士"]
+			image: "atm:textures/questpics/iron_spells/spells_knight.png"
+			rotation: 0.0d
+			width: 2.070567986230637d
+			x: 14.0d
+			y: 6.5d
+		}
+		{
+			height: 2.5d
+			hover: ["山岳高塔"]
+			image: "atm:textures/questpics/iron_spells/spells_mountaintower.png"
+			rotation: 0.0d
+			width: 4.444444444444445d
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			height: 2.5d
+			hover: ["烈焰法师塔"]
+			image: "atm:textures/questpics/iron_spells/spells_pyromancertower.png"
+			rotation: 0.0d
+			width: 4.444444444444445d
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			height: 2.5d
+			hover: ["红树林小屋"]
+			image: "atm:textures/questpics/iron_spells/spells_magrovehut.png"
+			rotation: 0.0d
+			width: 4.444444444444445d
+			x: 10.5d
+			y: -4.5d
+		}
+		{
+			height: 2.5d
+			hover: ["唤魔者堡垒"]
+			image: "atm:textures/questpics/iron_spells/spells_evokerfort.png"
+			rotation: 0.0d
+			width: 4.444444444444445d
+			x: -4.5d
+			y: -4.5d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&e法术书&r!你还能把&3法术&r放哪？\\n\\n你可以通过将两者放入&a编写桌&f来将&3卷轴&r添加到&e法术书&r中.它们有固定的容量,但不再需要担心稀有度.\\n\\n当&3卷轴&r添加到你的&e法术书&r时,它们不会被消耗,而是消耗魔力."]
+			hide_dependent_lines: true
+			id: "615C3E012B2DECD3"
+			rewards: [
+				{
+					count: 3
+					id: "231B5B9731B07E53"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6502D0124314BF25"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			title: "&e法术书&r!"
+			x: 7.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["一个可制作的&e&a法术书&f&r... 是的,制作起来不容易.\\n\\n最难获得的是破损的书,你可以在&9远古城市&r的箱子中找到.&4&a血瓶&f&r可以通过将生物(甚至你自己)放入营火上方的炼药锅或&a炼金术大锅&f中获得.&5闪电瓶&r来自在闪电苦力怕身上使用瓶子.\\n\\n一旦你完成这些,你就可以制作&a古代法典&f.它的12个&3法术&r槽非常有用!"]
+			id: "7408CCF998D9CD37"
+			rewards: [
+				{
+					id: "4A55C808BAC88ECE"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6F0B2D8E0F4A8F27"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:netherite_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a古代法典&f"
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7408CCF998D9CD37"]
+			description: ["在&a锻造台&f中将&a古代法典&f与&aATM锭&f和模板结合.\\n\\n你可以通过在&9远古城市&r中刷可疑的粘土获得模板."]
+			id: "445C21949ADA1FE3"
+			rewards: [
+				{
+					id: "5016E225DFFE4510"
+					item: "allthemodium:allthemodium_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "12B17D5093655F19"
+					item: {
+						Count: 1
+						id: "allthewizardgear:allthemodium_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 13
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e全钚矿&r &a法术书&f"
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["445C21949ADA1FE3"]
+			description: ["在&a锻造台&f中将Allthemodium金属 (Allthemodium) &e&a法术书&f&r与&a振金锭&f和模板结合.\\n\\n这个模板可以通过在堡垒遗迹中刷可疑的&a灵魂沙&f获得."]
+			id: "3DCD38634176BD92"
+			rewards: [
+				{
+					id: "7799ADC405111DE6"
+					item: "allthemodium:vibranium_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6BA92364768B8CD4"
+					item: {
+						Count: 1
+						id: "allthewizardgear:vibranium_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 14
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&3振金&r &a法术书&f"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3DCD38634176BD92"]
+			description: ["你能想象的最好的&e&a法术书&f&r!15个&3法术&r槽!真的有15个&3法术&r吗？!？!哦等等,是的,有15个,不算太多...\\n\\n像之前一样做:前一个书、锭和模板."]
+			id: "27CF1A2587321A2C"
+			rewards: [
+				{
+					id: "7A6B5A61207C8054"
+					item: "allthemodium:unobtainium_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7DDFBD15D58978B9"
+					item: {
+						Count: 1
+						id: "allthewizardgear:unobtainium_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 15
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&5难以获得锭&r &a法术书&f"
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["最基本的&e法术书&r,也是最便宜的!\\n\\n它只能容纳总共5个&3法术&r."]
+			id: "67A587F4BAD76C70"
+			rewards: [
+				{
+					id: "0181CA7B3448C53C"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6077B2E430D01066"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:copper_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 5
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "脆弱的日志"
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["比脆弱的那个好不了多少...\\n\\n这可以比脆弱的日志多容纳一个&3法术&r!那就是多一个非常强大的&3法术&r随时可用!"]
+			id: "6CE7115DA2B23776"
+			rewards: [
+				{
+					id: "4B016E7BB94B93F9"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "34EBDAAB54DEC7D7"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:iron_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 6
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "铁装日志"
+			x: 5.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["另一本可制作的&e法术书&r,这个造价稍高!需要猪灵兽皮(由赤足兽掉落).\\n\\n此书可容纳8个&3法术&r,数量仍偏少但比之前更好!"]
+			id: "66762A4743104157"
+			rewards: [
+				{
+					id: "7CF77C5B3E6D55F7"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "4A1F6C4CC2624031"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:gold_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 8
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "学徒的&a法术书&f"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["另一个可合成的 &e&a法术书&f&r,按照这个模式,这个更贵.它需要奥术衣物、金锭和一本 &a附魔书&f.不挑剔哪本书,只要是附魔的!\\n\\n它有10个 &3法术槽&r 并给予巨大的 &a魔力提升&f!"]
+			id: "4407BD7B5F033765"
+			rewards: [
+				{
+					id: "17E703890863C286"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7040BF1C496C2185"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:diamond_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "附魔 &a法术书&f"
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["它在这里!它在那里!它无处不在,而且是腐烂的!你可以在大多数箱子中找到它们.\\n\\n它们可以容纳8个 &3法术&r,但给予你较少的法术抗性."]
+			hide_dependent_lines: true
+			id: "1CAEC4C273EDDB99"
+			rewards: [
+				{
+					id: "7BA21F76F1D1563F"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "463614EE1B9E0590"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:rotten_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 8
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "腐烂 &a法术书&f"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["&a唤魔者&r 是Minecraft中强大而致命的小Boss.所以当然 &lIron&r 添加了一个更强大更致命的版本!是的,这本 &e书&r 是两者的稀有掉落物!\\n\\n它有10个法术槽,但3个已被占用.&a尖牙打击&r、&a尖牙护盾&r 和 &a召唤恼鬼群&f&r 都附带在这本 &e书&r 上,无法移除.\\n\\n还提升 &a&l唤魔&r 效果!"]
+			id: "4E3355FDCB65BB63"
+			rewards: [
+				{
+					id: "158AAA21F5E6260C"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2C2307F605F18979"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:evoker_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [
+									{
+										id: "irons_spellbooks:fang_strike"
+										index: 0
+										level: 6
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:fang_ward"
+										index: 1
+										level: 4
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:summon_vex"
+										index: 2
+										level: 4
+										locked: 1b
+									}
+								]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a唤魔术书&f"
+			x: 3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["要获得这本特殊的 &a法术书&f,你需要击杀 &4&l死亡之王&r!\\n\\n它有10个 &3法术槽&r,但4个已被占用.&4血斩&r、&4血步&r、&4虹吸射线&r 和 &4烈焰风暴&r 已经附带在上面,无法移除."]
+			id: "48C68664319B0294"
+			rewards: [
+				{
+					id: "3980F859732CFA37"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "63FB8946440CCEDB"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:necronomicon_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [
+									{
+										id: "irons_spellbooks:blood_slash"
+										index: 0
+										level: 5
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:blood_step"
+										index: 1
+										level: 5
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:ray_of_siphoning"
+										index: 2
+										level: 5
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:blaze_storm"
+										index: 3
+										level: 5
+										locked: 1b
+									}
+								]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "死灵之书"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["这本 &e&a法术书&f&r 是 &c烈焰人&r 的稀有掉落物.我记得这个,因为当我从我的 &c烈焰人&r 农场得到一个时,我很困惑.\\n\\n它提升 &c火焰法术&r 效果并有10个 &3法术槽&r."]
+			id: "1A0368CB49B8CBFF"
+			rewards: [
+				{
+					id: "017C87162F328470"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "093FE39726FF986E"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:blaze_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&c烈焰人指导手册&f"
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["这个需要一些时间解释,所以请耐心.\\n\\n首先,找到一个 &a唤魔者堡垒&r. \\n接下来,找到一本隐藏其中的 &a研究手册&f.然后,让一个被囚禁在 &a堡垒&r 中的商人翻译它.(就像我们的人质任务翻译者!) \\n一旦翻译完成,把它带到 &e村庄&r 中的 &e&l牧师&r 那里,换取 &e&a法术书&f&r!\\n\\n它提升 &e神圣法术&r 效果,别担心,人质商人非常非常稀有,继续寻找!"]
+			id: "73D6B980D35082A0"
+			rewards: [
+				{
+					id: "3BA65ACBDE632A92"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "0C83BA739BAA08DA"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:villager_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e村民圣经&f"
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1CAEC4C273EDDB99"]
+			description: ["&2&l自然的&r &e&a法术书&f&r.\\n\\n它有10个 &3法术&r 并提升 &2自然法术&r 效果!\\n\\n不过你需要一本腐烂 &a法术书&f 来合成它..."]
+			id: "78AA7BFABBFB9973"
+			rewards: [
+				{
+					id: "35475D285361ED90"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3861A10D8E2EF77B"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:druidic_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&2德鲁伊典籍&f"
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["615C3E012B2DECD3"]
+			description: ["另一个需要破损书来合成的.你可以在 &9远古城市&r 的箱子中找到破损书.\\n\\n你还需要龙皮,它从 &d&a末影龙&f&r 掉落!\\n\\n它将有12个 &3法术槽&r 并提升 &d末影法术&r 效果!"]
+			id: "652A14E17DDE97E6"
+			rewards: [
+				{
+					id: "7BB7AECDA4A62E3D"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5D6DCB8FCAC5B1C6"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:dragonskin_spell_book"
+						tag: {
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&d龙皮 &a法术书&f"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"非常重要且常见的方块!可合成或在多数&l钢铁魔法&r结构中找到.\\n\\n用于在&e&a法术书&f&r中添加或移除&3卷轴&r!将&e&a法术书&f&r放入书籍槽,&3卷轴&r置于下方.若需&a移除&f&3卷轴&r,点击后从右侧取回至物品栏."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_table_gui.png width:150 height:100 align:center}"
+			]
+			id: "2A787B99A8B0C767"
+			rewards: [
+				{
+					count: 3
+					id: "70AB901751BE0F43"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6EAC7D1EB04B2686"
+					item: "irons_spellbooks:inscription_table"
+					type: "item"
+				}
+			]
+			x: -2.75d
+			y: 0.5d
+		}
+		{
+			description: [
+				"&a奥术砧&f是&l钢铁魔法&r中用途最广的方块.\\n\\n可合并同色墨水的&3法术&r进行升级.\\n能将&3卷轴&r融合至武器(如剑)中使用.\\n还可通过升级宝珠为戒指设置属性亲和,或为武器装备添加升级宝珠."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_anvil_gui.png width:100 height:100 align:center}"
+			]
+			id: "551A4916F032ACCF"
+			rewards: [
+				{
+					count: 3
+					id: "12BF12853B302708"
+					item: "irons_spellbooks:upgrade_orb"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7A0BAF69F0AEE0AE"
+					item: "irons_spellbooks:arcane_anvil"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -0.25d
+		}
+		{
+			description: [
+				"卷轴锻台,顾名思义!\\n\\n用于制作&3卷轴&r!\\n\\n添加墨水设定稀有度,放入纸张生成&3卷轴&r,再加入对应&3法术&r类型的物品(&c&a烈焰棒&f&r对应&c&l火焰&r,&2毒马铃薯&r对应&2&l自然&r等).最后选择想要的&3法术&r即可生成!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_scroll_gui.png width:150 height:100 align:center}"
+			]
+			id: "69838E3F12218D68"
+			rewards: [
+				{
+					count: 3
+					id: "20EDABAC9A96258A"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6FC286A3EC91DE9F"
+					item: "irons_spellbooks:scroll_forge"
+					type: "item"
+				}
+			]
+			x: -1.25d
+			y: 0.5d
+		}
+		{
+			description: [
+				"绝对优于普通 Minecraft 炼药锅!\\n\\n&a炼金术士&f 炼药锅可:\\n1. 通过烹煮生物或玩家获得&4血液&r.\\n2. 制作与升级药水.\\n3. 有50%概率从卷轴中获得墨汁.\\n4. 将四个同稀有度墨汁合成为更高稀有度."
+				""
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_cauldron.png width:100 height:100 align:center}"
+			]
+			id: "3E8077AB45C79E6A"
+			rewards: [
+				{
+					id: "4065C90A9423D9A9"
+					item: "irons_spellbooks:oakskin_elixir"
+					type: "item"
+				}
+				{
+					id: "54B576CCD81B30BF"
+					item: "irons_spellbooks:invisibility_elixir"
+					type: "item"
+				}
+				{
+					id: "047CA47141F8B998"
+					item: "irons_spellbooks:evasion_elixir"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7DE683FE83AE2C19"
+					item: "irons_spellbooks:alchemist_cauldron"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 1.25d
+		}
+		{
+			id: "541446863A72B96C"
+			rewards: [
+				{
+					count: 2
+					id: "18ABCBE38C93164A"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3508E0BECB5DD919"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			title: "&7普通&r 墨水"
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			id: "637C87D8968CD51A"
+			rewards: [
+				{
+					count: 2
+					id: "5D16DACA6D6E8EA2"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "718C6E669D17F0C0"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			title: "&a罕见&r 墨水"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			id: "60FAD8BF235E381B"
+			rewards: [
+				{
+					count: 2
+					id: "0DF72CE9CA1693CD"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "38691751D6156791"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+			]
+			title: "&b稀有&r 墨水"
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "06F8EDF7513F8611"
+			rewards: [
+				{
+					count: 2
+					id: "1EEABD789960AC05"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1C60DB6E320883DF"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+			]
+			title: "&b史诗&r 墨水"
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "67D40A1A9332C03D"
+			rewards: [
+				{
+					count: 2
+					id: "2AC73A86B874938C"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4948A54224513853"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			title: "&b传奇&r 墨水"
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["驾驭&5闪电&r!&5&l闪电&r专注于运用电能消灭敌人并支撑自身.部分攻击甚至能化作真正的&5闪电&r!\\n\\n&5&l闪电&r的核心材料是&5闪电瓶&r,可通过对闪电苦力怕使用&a空瓶&f获得.你需要用&5闪电&r制造更多&5闪电&r!\\n\\n其&5卷轴&r为&7灰色&r配&b&a淡蓝色&f&r文字."]
+			id: "36F87173D8CD1D68"
+			rewards: [
+				{
+					count: 4
+					id: "3B60CA662CF4E48E"
+					item: "irons_spellbooks:lightning_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "0DCF8CD129263225"
+					item: "irons_spellbooks:lightning_rune"
+					type: "item"
+				}
+			]
+			title: "&5&l闪电"
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			description: ["&7符文&r 是我们制作职业及其部件的方式.要获得一个 &7&a空白符文&f&r,你可以杀死 &4&l死灵之王&r 或用净化石清除一个已刻符文.\\n\\n有8种不同的职业(1个秘密职业),每种都有其自己的 &3卷轴&r、焦点材料、升级和服装."]
+			id: "639531AB27DCD267"
+			rewards: [
+				{
+					count: 3
+					id: "22A13BA6CFA84533"
+					item: "irons_spellbooks:blank_rune"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3D0E50F79BBFB8E2"
+					item: "irons_spellbooks:blank_rune"
+					type: "item"
+				}
+			]
+			title: "&l职业"
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["36F87173D8CD1D68"]
+			id: "05DBDD86FCFF3BA8"
+			rewards: [
+				{
+					id: "6E3D432F89004AF6"
+					item: "irons_spellbooks:lightning_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "659F1A7D0E67F23E"
+					item: "irons_spellbooks:lightning_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&5闪电&r 升级宝珠"
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["&c&l火焰&r 显然与 &c火焰&r 相关.大多数卷轴都涉及使用 &c火焰&r 来燃烧和伤害事物.\\n\\n&c&l火焰&r 的焦点材料是 &c&a烈焰棒&f&r.你可以制作 &c火焰符文&r 或通过杀死 &c&l火焰法师&r 来获得它们.\\n\\n它的 &c卷轴&r 是 &c浅红色&r 的,带有 &8灰色&r 的文字."]
+			id: "69763C2E2F454A73"
+			rewards: [
+				{
+					count: 4
+					id: "4D17EFD179403504"
+					item: "irons_spellbooks:fire_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "634698E023224876"
+					item: "irons_spellbooks:fire_rune"
+					type: "item"
+				}
+			]
+			title: "&c&l火焰&r "
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["&b&l冰&r 专注于冬季法术.使用 &b冰&r 和 &b雪&r 来冻结和伤害敌人.\\n\\n&b&l冰&r 的焦点材料是 &b&a冷冻骨头&f&r,这是从 &b流浪者&r 身上掉落的.你可以用它们来制作 &b冰符文&r 或杀死 &b&l冰霜法师&r 来获得它.\\n\\n它的 &b卷轴&r 是 &b&a淡蓝色&f&r 的,带有 &9深蓝色&r 的文字."]
+			id: "7C79BCE482A06199"
+			rewards: [
+				{
+					count: 4
+					id: "47BE12E5770D5DDF"
+					item: "irons_spellbooks:ice_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "54D2968A39335B94"
+					item: "irons_spellbooks:ice_rune"
+					type: "item"
+				}
+			]
+			title: "&b&l冰"
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["&d&l末影&r 用于获取 &d末影人&r 和 &d&a末影龙&f&r 的所有力量,并将其用于我们自己. &d传送&r、 &d火球&r 和 &d&a龙息&f&r 只是其中的一部分!\\n\\n&d&l末影&r 的焦点材料是 &d&a末影珍珠&f&r.\\n\\n它的 &d卷轴&r 是 &5紫色&r 的,带有 &d粉色&r 的文字."]
+			id: "0EED5D755D2C866A"
+			rewards: [
+				{
+					count: 4
+					id: "395F8BF373AC047E"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4C392FED43CE3A79"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+			]
+			title: "&d&l末影"
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["&e&l神圣&r 是为所有医疗/支援玩家设计的.它主要用于 &a愈合&f 和帮助.\\n\\n&e&l神圣&r 的焦点材料是 &e神圣珍珠&r,这是通过合成获得的.你可以用它们制作符文或杀死 &e&l牧师&r 来获得 &e神圣符文&r.\\n\\n&e神圣卷轴&r 是 &f白色&r 的,带有 &e金色&r 的文字."]
+			id: "7270A37E31A70C91"
+			rewards: [
+				{
+					count: 4
+					id: "332785208A140301"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "76FE9CD7C301AD3B"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+			]
+			title: "&e&l神圣"
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["这个职业单枪匹马地将我们从E10评级提升到青少年评级. &4&l血&r 专注于为了你自己的 &c生命值&r 而击杀敌人!大多数攻击会为你恢复生命值.\\n\\n&4&l血&r 的焦点材料是 &4&a血瓶&f&r,你可以通过在锅中烹饪生物或玩家来获得它.\\n\\n它的 &4卷轴&r 是棕色的(没有棕色对应的颜色),带有 &4&a暗红色&f&r 的文字."]
+			id: "24150DE600C2D761"
+			rewards: [
+				{
+					count: 4
+					id: "547550452D865205"
+					item: "irons_spellbooks:blood_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "46FE75ED07A456F7"
+					item: "irons_spellbooks:blood_rune"
+					type: "item"
+				}
+			]
+			title: "&4&l血"
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["&n&a唤魔:&r\\n召唤灵魂或神灵.\\n\\n&a&l唤魔&r 专注于 &a唤魔者&r 所做的事情,主要是召唤.无论是 &a尖牙&r 还是 &a恼鬼&r,如果它是被召唤的,那很可能是一个 &a唤魔&r 效果.\\n\\n&a&l唤魔&r 的焦点材料是 &a绿宝石&r.你可以制作符文或从 &a&l大唤魔师&r 那里获得它.\\n\\n&a唤魔卷轴&r 是 &f白色&r 的,带有 &0黑色&r 的文字."]
+			id: "1BE69992D2C5085B"
+			rewards: [
+				{
+					count: 4
+					id: "41C19F9FA3187DBA"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "79C97582AC678CBF"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			title: "&a&l唤魔"
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["639531AB27DCD267"]
+			description: ["&2&l自然&r旨在利用大地优势,通过&2中毒&r和&2虚弱&r效果削弱敌人!就像大企业对地球所做的那样!\\n&2&l自然&r的核心材料是&2毒马铃薯&r.\\n\\n其&2卷轴&r为&a&a淡绿色&f&r配&2&a碧绿色&f&r文字."]
+			id: "000C1ECD781F3F81"
+			rewards: [
+				{
+					count: 4
+					id: "545B0278B6FE8509"
+					item: "irons_spellbooks:nature_rune"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "638387342D93E886"
+					item: "irons_spellbooks:nature_rune"
+					type: "item"
+				}
+			]
+			title: "&2&l自然"
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["69763C2E2F454A73"]
+			id: "32D2CE292E088939"
+			rewards: [
+				{
+					id: "128A56F15DBD0BBC"
+					item: "irons_spellbooks:fire_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "17BDD679028814A2"
+					item: "irons_spellbooks:fire_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&c火焰&r升级宝珠"
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7C79BCE482A06199"]
+			id: "76558D23A70AFF78"
+			rewards: [
+				{
+					id: "2926EE1DDA1EAE25"
+					item: "irons_spellbooks:ice_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1363286BCB4D1B2F"
+					item: "irons_spellbooks:ice_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&b寒冰&r升级宝珠"
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0EED5D755D2C866A"]
+			description: ["为什么它是湿的？它是在湖里吗？"]
+			id: "2BB910B217DF3A12"
+			rewards: [
+				{
+					id: "760BB6C069D24785"
+					item: "irons_spellbooks:ender_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "739EFE9E68204C8E"
+					item: "irons_spellbooks:ender_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&d末地&r升级宝珠"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7270A37E31A70C91"]
+			id: "401BB95B740385B7"
+			rewards: [
+				{
+					id: "04F75F97A70D4F92"
+					item: "irons_spellbooks:holy_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5C06B792E65671B7"
+					item: "irons_spellbooks:holy_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&e神圣&r升级宝珠"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["24150DE600C2D761"]
+			id: "2E6F1C8718EB8C66"
+			rewards: [
+				{
+					id: "6883DD602681DE95"
+					item: "irons_spellbooks:blood_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "51A955F8266388C0"
+					item: "irons_spellbooks:blood_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&4鲜血&r升级宝珠"
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1BE69992D2C5085B"]
+			id: "0CE1F6DE5FD6A6D9"
+			rewards: [
+				{
+					id: "61833CFDCEF0E599"
+					item: "irons_spellbooks:evocation_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "445AFFA43D663E2E"
+					item: "irons_spellbooks:evocation_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&a唤魔&r升级宝珠"
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["000C1ECD781F3F81"]
+			id: "4104ABDC0E577350"
+			rewards: [
+				{
+					id: "64D833B66910C00A"
+					item: "irons_spellbooks:nature_upgrade_orb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2827F04FDE7E2EFF"
+					item: "irons_spellbooks:nature_upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "&2自然&r升级宝珠"
+			x: 7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["69763C2E2F454A73"]
+			description: [
+				"希望你不是从&c&l纵火法师&r那儿偷来的——他可是个好人!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_outfit_pyromancer.png width:50 height:100 align:center}"
+			]
+			id: "06F2C42E6408149E"
+			rewards: [
+				{
+					count: 10
+					id: "4FB4692B0380ECAF"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "15A5A3E9B5E7408D"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "16B174CC92560C1D"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "773A7DAC74D1129E"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3DD0EAF67B234245"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&c火焰法师套装"
+			x: -1.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7C79BCE482A06199"]
+			description: [
+				"既然他很恶劣,那你偷拿也无所谓."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_outfit_cryomancer.png width:50 height:100 align:center}"
+			]
+			id: "489833A2A6C39151"
+			rewards: [
+				{
+					count: 10
+					id: "7A8AA6AD4583AD31"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "074C34798C780717"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cryomancer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "16E1EA352F3AE603"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cryomancer_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6902B4D88C5D1D9E"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cryomancer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02A8F765C44A7CD6"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cryomancer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&b寒冰法师套装"
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["36F87173D8CD1D68"]
+			description: [
+				"这个内容何时会更新到模组里？"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_outfit_electromancer.png width:50 height:100 align:center}"
+			]
+			id: "4CCA1E2AAA9AB9D9"
+			rewards: [
+				{
+					count: 10
+					id: "05611EF761E22078"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "648C0C5589A1EBF8"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:electromancer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64556EDCE8DFDC01"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:electromancer_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "17B2E0E42C9E7FD4"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:electromancer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E5E043729B00A2F"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:electromancer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&5电磁法师套装"
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0EED5D755D2C866A"]
+			description: ["{image:atm:textures/questpics/iron_spells/spells_outfit_shadow.png width:60 height:100 align:center}"]
+			id: "19542103E042BDB5"
+			rewards: [
+				{
+					count: 10
+					id: "556A75A230A7FB7F"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "45EA8BAA78E35A59"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:shadowwalker_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3390FC17DC27AE44"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:shadowwalker_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F42DE6255FA2EC5"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:shadowwalker_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "79BA11CC61AFF789"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:shadowwalker_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&d暗影行者套装"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7270A37E31A70C91"]
+			description: [
+				"听说现在上网课就能成为认证法师了."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_outfit_priest.png width:60 height:100 align:center}"
+			]
+			id: "24BAC1C0392E950E"
+			rewards: [
+				{
+					count: 10
+					id: "3234598909E89E39"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "180047D663C0E520"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:priest_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A7FA15862290EB5"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:priest_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4666D04D6F72D4EF"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:priest_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42915369150F71AC"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:priest_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6祭司套装"
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["24150DE600C2D761"]
+			description: ["{image:atm:textures/questpics/iron_spells/spells_outfit_cultist.png width:60 height:100 align:center}"]
+			id: "5DE863C3FB6492BE"
+			rewards: [
+				{
+					count: 10
+					id: "7E0AB4E3643616E9"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "31E9928D9D8E56B1"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cultist_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B58AA5A37681F95"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cultist_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0DE64C8F5E57D530"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cultist_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "51AF0872134A9438"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cultist_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&4邪教徒套装"
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1BE69992D2C5085B"]
+			description: [
+				"他或许邪恶,但依旧时髦."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
+			]
+			id: "0E594BC58CC7476F"
+			rewards: [
+				{
+					count: 10
+					id: "030656069DF2B656"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4C54C4B0BEA37C43"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:archevoker_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "103B9A33981DA57E"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:archevoker_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12462F1FBEF40EC7"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:archevoker_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6DD1859E412EDD24"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:archevoker_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a高阶唤魔师套装"
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["000C1ECD781F3F81"]
+			description: [
+				"万圣节期间特别受欢迎!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_outfit_plagued.png width:60 height:100 align:center}"
+			]
+			id: "6D232F6D8E8DA546"
+			rewards: [
+				{
+					count: 10
+					id: "1C626523F443307E"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5F3591F891E97AE9"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:plagued_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12A9B2F2883A2B64"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:plagued_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2E4C5DDFBAF2E7F1"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:plagued_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "795A76F0EDCF55DD"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:plagued_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&2瘟疫使者套装"
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3009018DEC1EC952"]
+			description: [
+				"&l铁魔咒&r模组中规模最大、难度最高的结构.\\n\\n这些是类似于试炼大厅的深层地下结构,也可使用迷途指南针协助定位!\\n\\n内部存在大量刷怪笼、&a试炼刷怪笼&f及战利品.\\n\\n最核心的区域是王座厅,抵达时&4&l亡者之王&r的骸骨将会复苏!(若未触发可尝试点击它)"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_catacombs.png width:200 height:100 align:center}"
+			]
+			icon: "minecraft:stone_bricks"
+			id: "6DB5732177AABB87"
+			rewards: [
+				{
+					count: 8
+					id: "5393F61EE3C9DEF3"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "58BDC26BCCADEC22"
+					structure: "irons_spellbooks:catacombs"
+					type: "structure"
+				}
+			]
+			title: "&4地下墓穴"
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6DB5732177AABB87"]
+			description: [
+				"王座上安眠着昔日&4&l君王&r的遗骸.但当你靠近触碰时,他将再度苏醒——&4&l君王&r死而复生!唯有杀戮能延续他的存在...而你是最近在眼前的活物.\\n\\n&4&l&a死树木&f君王&r是最难对付的Boss,拥有400点&c生命值&r,且是唯一具备真正Boss血条(与背景音乐)的存在.他能施展各学派&3法术&r,从&2自然系&r的&2毒箭&r到&6神圣系&r的&6枯萎术&r,甚至&a咒法系&r的&a獠牙攻击&r!还可传送、召唤亡灵,并用&4血法杖&r攻击.\\n\\n击败后掉落各类&3卷轴&r、&7&a空白符文&f&r,并有概率获得&4血法杖&r与死灵之书."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "0436DF3308681913"
+			rewards: [
+				{
+					count: 5
+					id: "03C23C77EF25C4C0"
+					item: "irons_spellbooks:blank_rune"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					entity: "irons_spellbooks:dead_king"
+					id: "0578D51FAF53123E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&4&l&a死树木&f 王"
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3009018DEC1EC952"]
+			description: [
+				"重兵把守的&a要塞&r是&a&l大咒术师&r及其追随者的据点.\\n其标志性特征为巨型&a云杉木墙&f与内部石质&a堡垒&r.\\n\\n城墙与&a要塞&r内可见卫道士、&a唤魔者&r、劫掠兽等敌对生物.突破防线后沿阶梯上行,通过跑酷抵达屋顶,即可面见顶层的&a&l要塞统领&r.\\n\\n这座重镇内自然藏有大量战利品."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_evokerfort.png width:200 height:100 align:center}"
+			]
+			icon: "minecraft:dark_oak_log"
+			id: "641888DC7BC40AA9"
+			rewards: [
+				{
+					count: 8
+					id: "0A507F7F42EA3B4A"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "15B0574265D66F03"
+					structure: "irons_spellbooks:evoker_fort"
+					type: "structure"
+				}
+			]
+			title: "&a唤魔者堡垒"
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["641888DC7BC40AA9"]
+			description: [
+				"&a要塞&r顶端坐落着&a&l大咒术师&r的所在.仅对玩家及攻击者怀有敌意.\\n\\n他拥有60点生命值,具备常规&a唤魔者&r攻击模式及额外技能:&a烟花喷射&r、&a护盾生成&r与&a飓风冲击&r!\\n\\n击败后掉落奥术精华、墨汁、&a咒法符文&r、&a咒法卷轴&r,并有小概率获得&a咒法秘典&r!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_evoker.png width:100 height:200 align:center}"
+			]
+			icon: "minecraft:totem_of_undying"
+			id: "68B44B9E939F4228"
+			rewards: [
+				{
+					count: 3
+					id: "0984DAB8E3603A83"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					entity: "irons_spellbooks:archevoker"
+					id: "057705B366878174"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&a&l高阶唤魔师"
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3009018DEC1EC952"]
+			description: [
+				"在泥泞的&a红树林沼泽&f深处,隐居着名为&2&l炼药隐士&r的生物.\\n\\n周遭人迹罕至,唯见其炼药所需之物散布四处.\\n\\n可在其&2小屋&r中找到&2&l炼药隐士&r.\\n\\n屋内还设有装有药水的炼药锅与酿造台!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_magrovehut.png width:200 height:100 align:center}"
+			]
+			icon: "minecraft:mangrove_log"
+			id: "6963EC8A71D66AE3"
+			rewards: [
+				{
+					count: 8
+					id: "1AD3F48A00B9856F"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "60894C5B3A6E9DC1"
+					structure: "irons_spellbooks:mangrove_hut"
+					type: "structure"
+				}
+			]
+			title: "&2红树林小屋"
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6963EC8A71D66AE3"]
+			description: [
+				"如同&2&l炼药师&r所模仿的猪灵,他也属于中立生物.但他不像猪灵同胞那样在意&e金锭&r,只会在被攻击时反击.\\n\\n你可与他交易:用绿宝石或药水材料换取药水、药水原料及&2自然卷轴&r.\\n\\n若想击杀他(60心生命值),他会用药水和&2自然法术&r攻击你.受伤时他会用药水治疗(我猜他真的很喜欢药水).\\n\\n击败后将掉落奥术精华、墨囊、&2自然符文&r和&2自然卷轴&r!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_apotheocarist.png width:100 height:200 align:center}"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "healing"
+				}
+			}
+			id: "548F85EE6B6F1811"
+			rewards: [
+				{
+					count: 3
+					id: "4EBAE4CBE310C358"
+					item: "irons_spellbooks:nature_rune"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					entity: "irons_spellbooks:apothecarist"
+					id: "24CB88A2AB1614D2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&2&l药剂师"
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3009018DEC1EC952"]
+			description: [
+				"&c&l烈焰法师&r的&c焦灼之塔&r.据说当你近到能看见&c高塔&r时,便能感受到它散发的灼热.\\n\\n这座&c烈焰法师塔&r主要由石质材料构成,内部采用云杉木与橡木建造.附近还有第二栋附属建筑.\\n\\n塔顶可见烟雾源头及一个&5盔甲堆&r.\\n\\n若要寻找&c&l烈焰法师&r,需冒险进入地下室!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_pyromancertower.png width:200 height:100 align:center}"
+			]
+			icon: "minecraft:blackstone"
+			id: "30B7AF815D9D7553"
+			rewards: [
+				{
+					count: 8
+					id: "2AA4DDD3E70D6C51"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "461BA0C4C9389E1D"
+					structure: "irons_spellbooks:pyromancer_tower"
+					type: "structure"
+				}
+			]
+			title: "&c火焰法师塔"
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["30B7AF815D9D7553"]
+			description: [
+				"&c&l烈焰法师&r(注意不是派浪漫者)是&l铁魔咒&r新增的中立生物.他可能会点燃周围的生物...\\n\\n可用所有&c火焰&r相关物品、墨囊甚至&c火焰卷轴&r与他交易.\\n\\n若想冒着烧焦全身毛发风险挑战他(60心生命值),他绝对会用&c火焰法术&r点燃你.\\n\\n击败后将掉落奥术精华、墨囊、&c火焰符文&r和&c火焰卷轴&r!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_pyromancer.png width:100 height:200 align:center}"
+			]
+			icon: "minecraft:fire_charge"
+			id: "59E68086A8B99EA7"
+			rewards: [
+				{
+					count: 3
+					id: "7FEA8FCAF3452395"
+					item: "irons_spellbooks:fire_rune"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					entity: "irons_spellbooks:pyromancer"
+					id: "7954F2F744B999C4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&c&l火焰法师"
+			x: 11.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3009018DEC1EC952"]
+			description: [
+				"群山之巅、云海之上矗立着另一座&b冰霜高塔&r,令人脊背发凉.\\n\\n该塔由石材、&a深色橡木&f及深板岩构成,侧翼延伸出第二座塔楼.外部阶梯通往首层,内部阶梯可抵达卧室或副塔.\\n\\n亦可沿阶梯后方梯子潜入地下室,&b&l冰霜法师&r通常在此驻守.\\n\\n塔内可找到&a编写桌&f、紫水晶簇和&a战利品箱子&f!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_mountaintower.png width:200 height:100 align:center}"
+			]
+			icon: "minecraft:packed_ice"
+			id: "13F77C38AC015E9F"
+			rewards: [
+				{
+					count: 8
+					id: "68D4B581ECCF20B7"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2E3B052C7DDEC133"
+					structure: "irons_spellbooks:mountain_tower"
+					type: "structure"
+				}
+			]
+			title: "&b山脉之塔"
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["13F77C38AC015E9F"]
+			description: [
+				"你不该闯入&b冰霜高塔&r——&b&l冰霜法师&r敌视玩家.\\n\\n他会立即用&b冰霜法术&r攻击你,甚至驱使动物作战!为取胜不惜献祭动物,当真冷血无情!\\n\\n击败后将掉落奥术精华、墨囊、&b寒冰符文&r和&b冰霜卷轴&r."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_cryomancer.png width:100 height:200 align:center}"
+			]
+			icon: "minecraft:snowball"
+			id: "555ED1E39131D91B"
+			rewards: [
+				{
+					count: 3
+					id: "6DA1755FA3A0E77F"
+					item: "irons_spellbooks:ice_rune"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					entity: "irons_spellbooks:cryomancer"
+					id: "7B5566E59E84B1FE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&b&l寒冰法师"
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["72AB70FD8D8FABBF"]
+			description: [
+				"&5古战场&r仅是往昔的残片.\\n\\n无人知晓过往真相.\\n\\n无人知晓谁与谁交战.如今唯余断壁残垣与这些&5盔甲堆&r,不妨用镐开采带走."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_battleground.png width:200 height:100 align:center}"
+			]
+			icon: "minecraft:deepslate_tiles"
+			id: "7FC54AF87CBDD222"
+			rewards: [
+				{
+					id: "68D7E0E5F683B522"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "5663C7A9B9DB0F11"
+					structure: "irons_spellbooks:ancient_battleground"
+					type: "structure"
+				}
+			]
+			title: "&5古战场"
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7FC54AF87CBDD222"]
+			description: [
+				"当我试图收获&5盔甲堆&r时,它们仿佛重获生机,好似有躯体在操控这些盔甲.\\n\\n它们拥有60颗心的生命值,与其他首领不同之处在于不施展法术——我认为它们更像是魔法造物.这些盔甲会运用剑进行攻击,或是挥砍,或是&a蓄能突刺&f.\\n\\n据我观察,它们会攻击视线内除其他&5&l骑士&r外的一切目标!\\n\\n击败后会掉落&a下界合金碎片&f与灰烬精髓,这些绝对是珍贵材料!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_knight.png width:100 height:200 align:center}"
+			]
+			icon: "irons_spellbooks:armor_pile"
+			id: "395A33977B18B9AD"
+			rewards: [
+				{
+					count: 5
+					id: "09AA886DDCA0ECD2"
+					item: "irons_spellbooks:cinder_essence"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					entity: "irons_spellbooks:citadel_keeper"
+					id: "02CDD36D03E62071"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&5&l古代骑士"
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			description: ["&l铁&r给我们带来了一个精彩且非常有趣的魔法模组!&l铁的法术与法术书!&r\\n\\n&l铁的法术&r全是关于制作和使用&3法术&r!每个&3法术&r都有稀有度、等级和类别!它们都可以在法术书中使用.\\n\\n你不能只用&7铁&r和&c红石&r制作任何你想要的东西,你需要行动起来,去冒险和战斗!"]
+			id: "300F2E45D185A9A1"
+			rewards: [
+				{
+					count: 10
+					id: "5BEC54791A7352FB"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "4E7FDA9DE2071EE5"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			title: "&l铁的法术与法术书"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3009018DEC1EC952"]
+			description: [
+				"几乎每个&6村庄&r都可能存在&6&l祭司&r,包括模组新增的&6村庄&r.\\n\\n他们通常在&6村庄&r中心区域活动,比如集市附近.但并非所有村庄都配备祭司."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_village.png width:200 height:100 align:center}"
+			]
+			icon: "minecraft:oak_log"
+			id: "01119871B1D5C576"
+			rewards: [
+				{
+					count: 8
+					id: "21F4BD3CC3708E34"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "1758F9A1E399448B"
+					structure: "#minecraft:village"
+					tags: ["village"]
+					type: "structure"
+				}
+			]
+			title: "&6村庄"
+			x: 11.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["01119871B1D5C576"]
+			description: [
+				"这位&a中立型&f的&6村庄&r守护者会攻击所有附近的&a敌对生物&f.虽然类似&a铁傀儡&f,但总觉眼熟...莫非是熟人穿着戏服？\\n\\n可用&a治疗药水&f和绿宝石与他交易获得卷轴地图,该地图将用于对抗&a唤魔者要塞&r!\\n\\n若试图击杀,他会持续用&6神圣法术&r反击,并在生命值低下时自我治疗.\\n\\n击败后会掉落奥术精髓、墨囊、&6神圣符文&r及&6神圣卷轴&r."
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_priest.png width:100 height:200 align:center}"
+			]
+			icon: "minecraft:golden_apple"
+			id: "7F85669FEA41CD97"
+			rewards: [
+				{
+					count: 3
+					id: "061AE7083D11867A"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					entity: "irons_spellbooks:priest"
+					id: "25BF2D52BEB024B3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6&l祭司"
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			description: ["在&2主世界&r中有6个结构,首领可以在其中生成!(还有第7个,但里面还没有首领(目前))."]
+			icon: "minecraft:grass_block"
+			id: "3009018DEC1EC952"
+			rewards: [
+				{
+					id: "2D116FDCEA070CBA"
+					item: "minecraft:map"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "08BA6518F2BBDD85"
+					type: "dimension"
+				}
+			]
+			title: "&l冒险时间!"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			description: ["&c&a地狱&f&r!"]
+			icon: "minecraft:netherrack"
+			id: "72AB70FD8D8FABBF"
+			shape: "octagon"
+			size: 1.2d
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "10B368D0D52F377B"
+					type: "dimension"
+				}
+			]
+			title: "在通往...的高速公路上"
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"这些生物会生成在任何&2原版&a敌对生物&f生成处,虽非首领但更具威胁!\\n\\n它们拥有25点&c生命值&r,掌握多种攻击:如&a唤魔者&r般召唤地刺,还能发射&b雪球&r.\\n\\n亦可召唤穿戴盔甲的僵尸与骷髅助战(这些召唤物无掉落).\\n\\n击败本体可获得奥术精髓,偶尔还会掉落&3法术卷轴&r!"
+				""
+				"{image:atm:textures/questpics/iron_spells/spells_necromancer.png width:100 height:200 align:center}"
+			]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:tarnished_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "204B969DA081056A"
+			rewards: [
+				{
+					id: "008A3E406FB09885"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:tarnished_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "irons_spellbooks:necromancer"
+					id: "1CC0E97BB8DC4F35"
+					type: "kill"
+					value: 5L
+				}
+			]
+			title: "死灵法师"
+			x: 15.5d
+			y: 1.0d
+		}
+		{
+			description: ["有一个最终的&3法术&r类别我忘了提到.嗯,所有这些&9法术&r的知识都被遗忘了,所以不只是我.\\n\\n为了恢复记忆,我们需要安静地沿着记忆之路走下去.这恰好是&9古城&r."]
+			icon: "minecraft:sculk_sensor"
+			id: "5ED368C926E5F32C"
+			rewards: [
+				{
+					id: "37DB5B8BEB5F094E"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:swift_sneak"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					biome: "minecraft:deep_dark"
+					id: "6D7DD99A02A8F451"
+					type: "biome"
+				}
+			]
+			title: "&a上一次&f类别..."
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5ED368C926E5F32C"]
+			description: ["你可以在&9古城&r的箱子中找到散布的&a古代知识&f碎片.\\n\\n你还需要&9&a回响碎片&f&r来 1. 组合碎片以了解&9法术&r和 2. 实际制作&9法术&r."]
+			hide_details_until_startable: true
+			id: "5B013A3A37D6902B"
+			rewards: [
+				{
+					count: 3
+					id: "218DA9B1217C1CBE"
+					item: "irons_spellbooks:ancient_knowledge_fragment"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					id: "45C1F9BF5C0EAE0A"
+					item: "irons_spellbooks:ancient_knowledge_fragment"
+					type: "item"
+				}
+			]
+			title: "进入古城"
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5B013A3A37D6902B"]
+			description: ["当你最终组合&a古代知识&f碎片时,你会得到... &9诡异手稿&r!那就是最后一个类别!\\n\\n&9诡异&r是最后一个类别,是所有&3法术&r中最强大的.它们是用&9&a回响碎片&f&r制作的,并且需要从&9手稿&r中学习才能使用.每个&9手稿&r只能使用一次."]
+			hide_details_until_startable: true
+			id: "2B901ECF97FFA181"
+			rewards: [
+				{
+					id: "0B7A3F07EDA98210"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3D0B1A6B945A87B5"
+					item: "irons_spellbooks:eldritch_manuscript"
+					type: "item"
+				}
+			]
+			title: "&9&l诡异"
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作,用于AllTheMods整合包."
+				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经明确授权,此任务不得用于任何非&eAllTheMods团队&r发布的公开整合包."
+				""
+				""
+				""
+				"此任务被故意隐藏,若你看到此说明,说明你正处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "68A3904EDA48FF76"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "748281267C747571"
+					title: "ATM任务"
+					type: "checkmark"
+				}
+				{
+					id: "086FD18B34727A13"
+					title: "ATM任务"
+					type: "checkmark"
+				}
+			]
+			x: 5.5d
+			y: 3.5d
+		}
+	]
+	title: "&d铁之法术与法术书 (Iron's Spells 'n Spellbooks)&f"
+}

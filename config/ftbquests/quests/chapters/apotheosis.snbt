@@ -1,0 +1,1174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apotheosis"
+	group: "02FE661031A105D8"
+	icon: "minecraft:enchanting_table"
+	id: "282448C70744895F"
+	images: [
+		{
+			click: "https://allthemods.github.io/alltheguides/atm9/apotheosis/"
+			height: 1.0d
+			hover: ["atm9.quest.enchant.img.guide"]
+			image: "minecraft:block/enchanting_table_side"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/apotheosis.png"
+			rotation: 0.0d
+			width: 7.324503311258278d
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/enchant_nether.png"
+			rotation: 0.0d
+			width: 4.607843137254902d
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/enchant_ocean.png"
+			rotation: 0.0d
+			width: 4.0201005025125625d
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			height: 1.7d
+			image: "atm:textures/questpics/apotheosis/enchant_hell.png"
+			rotation: 0.0d
+			width: 2.7818181818181817d
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			height: 1.7d
+			image: "atm:textures/questpics/apotheosis/enchant_sea.png"
+			rotation: 0.0d
+			width: 2.9659574468085106d
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			height: 1.7d
+			image: "atm:textures/questpics/apotheosis/enchant_seadeep.png"
+			rotation: 0.0d
+			width: 2.8899999999999997d
+			x: 6.5d
+			y: 10.0d
+		}
+		{
+			height: 1.7d
+			image: "atm:textures/questpics/apotheosis/enchant_helldeep.png"
+			rotation: 0.0d
+			width: 2.1788732394366197d
+			x: 6.5d
+			y: 7.5d
+		}
+		{
+			height: 1.7d
+			image: "atm:textures/questpics/apotheosis/enchant_end.png"
+			rotation: 0.0d
+			width: 2.739669421487603d
+			x: 10.0d
+			y: 8.5d
+		}
+		{
+			height: 1.7d
+			image: "atm:textures/questpics/apotheosis/enchant_perfect.png"
+			rotation: 0.0d
+			width: 3.65d
+			x: 14.0d
+			y: 8.5d
+		}
+		{
+			height: 0.75d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.1042944785276072d
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			height: 0.75d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.1042944785276072d
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			height: 0.75d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 35.0d
+			width: 1.1042944785276072d
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			height: 0.75d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: -35.0d
+			width: 1.1042944785276072d
+			x: 8.0d
+			y: 9.5d
+		}
+		{
+			height: 0.75d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 1.1042944785276072d
+			x: 12.0d
+			y: 8.5d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&d神化 (Apotheosis)&f模组改变了附魔机制.简而言之,15个书架已不够用.现在&a附魔台&f可搭配新型书架实现更多功能,本任务将助你掌握新体系."]
+			id: "0EB5B926E1FBAF0E"
+			rewards: [
+				{
+					count: 6
+					id: "71CBD6EA1A5B7930"
+					item: "minecraft:book"
+					type: "item"
+				}
+				{
+					id: "25651AB4DA8964CF"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "apotheosis:apoth_chronicle"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3B857C698A419BC0"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+			]
+			title: "&d神化 (Apotheosis)&f附魔系统"
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0EB5B926E1FBAF0E"]
+			description: ["普通书架只是起点,绝非终点.仅用普通书架最高只能获得&a位阶&r(最高15级).(位阶系统详解稍后说明)"]
+			icon: "minecraft:bookshelf"
+			id: "7F042DED357DEF3C"
+			rewards: [
+				{
+					count: 9
+					id: "02A49326EC0332F9"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1CC9EA4FD2BF3DB0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:bookshelves"
+						}
+					}
+					title: "任意#forge:书架"
+					type: "item"
+				}
+			]
+			title: "原版上限仅是起点"
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1D06097B6206BA60"]
+			description: ["&4地狱书架&r是&c量子化&r系统的入门组件,提供&c3％量子化&r与&a1.5位阶&r.优于普通书架对吗？下一步骤至少需要6个."]
+			id: "50EEDDDE129D2742"
+			rewards: [
+				{
+					count: 5
+					id: "6CBFD79D421FDEA7"
+					item: "apotheosis:hellshelf"
+					type: "item"
+				}
+				{
+					id: "4B4D03F018866CED"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 10L
+					id: "4511597A84EF2A40"
+					item: "apotheosis:hellshelf"
+					type: "item"
+				}
+			]
+			title: "&4地狱书架"
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1D06097B6206BA60"]
+			description: ["&b海洋书架&r是&5阿卡那&r系统的入门组件,提供&52％阿卡那&r与&a1.5位阶&r.优于普通书架对吗？下一步骤至少需要6个."]
+			id: "5B3CC3F66F2C3DE5"
+			rewards: [
+				{
+					count: 5
+					id: "66E35FA659A0A347"
+					item: "apotheosis:seashelf"
+					type: "item"
+				}
+				{
+					id: "2A2C64A263534254"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 10L
+					id: "01AAFC6ADF0C8844"
+					item: "apotheosis:seashelf"
+					type: "item"
+				}
+			]
+			title: "&b海洋书架"
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1D06097B6206BA60"]
+			description: ["&5阿卡那&r是重要属性,可增加附魔数量并提高稀有附魔出现率.例如在剑类附魔中,亡灵杀手较常见而掠夺更稀有.&5阿卡那&r默认值为&50％&r,上限为&5100％&r."]
+			id: "4F4B2A6997F25A5A"
+			rewards: [
+				{
+					id: "7557646AD28E0AD7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "6F1DF7232ED9BA44"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "604BADA98AB8F19B"
+					item: "apotheosis:seashelf"
+					type: "item"
+				}
+			]
+			title: "&5阿卡那"
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1D06097B6206BA60"]
+			description: ["&a位阶&r 用于设定附魔等级,决定可获取的附魔类型.默认等级为 &a0&r,最高可达 &a50&r."]
+			id: "353C7440B32F0A5E"
+			rewards: [
+				{
+					id: "48B69C4ED2286CE3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "15C336B8F822FFB6"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1ADAC994F5D57FE1"
+					item: "apotheosis:dormant_deepshelf"
+					type: "item"
+				}
+			]
+			title: "&a位阶"
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1D06097B6206BA60"]
+			description: ["&c量子化&r 决定附魔结果的随机程度.其效果受 &e修正值&r 影响:当 &c量子化&r 较高而 &e修正值&r 较低时,更容易获得负面附魔与诅咒.默认 &c量子化 15％&r,上限 &c100％&r；&e修正值&r 默认 &e0％&r,上限 &e100％&r."]
+			id: "7234CB42AEF6C941"
+			rewards: [
+				{
+					id: "0D2CF41C05F65061"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2F3E8DDE9F2BD8E6"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "533AE884035F8511"
+					item: "apotheosis:hellshelf"
+					type: "item"
+				}
+			]
+			title: "&c量子化"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50EEDDDE129D2742"]
+			description: [
+				"要获得更高的最大附魔等级,你需要灌注地狱书架.制作需要&a22.5 位阶&r和&c30%% 量子化&r,最佳方案是15个普通书架搭配&45个地狱书架&r."
+				"{image:atm:textures/questpics/apotheosis/enchant_hell.png width:100 height:100 align:1}"
+			]
+			id: "218803812A9C332B"
+			rewards: [
+				{
+					count: 2
+					id: "0161A1B6EDB7214F"
+					item: "apotheosis:infused_hellshelf"
+					type: "item"
+				}
+				{
+					id: "45221C96DB22ACFE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 5L
+					id: "6AA52E3ABC6B3EE1"
+					item: "apotheosis:infused_hellshelf"
+					type: "item"
+				}
+			]
+			title: "&4&a灌注下界书架&f"
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5B3CC3F66F2C3DE5"]
+			description: [
+				"若要提升&a位阶&r和&5阿卡那&r,需使用灌注海洋书架.至少需要&a22.5 位阶&r、&c15%% 量子化&r和&510%% 阿卡那&r,推荐用15个书架加&b5个海洋书架&r(&c15%% 量子化&r为默认值,无需&4地狱书架&r)."
+				"{image:atm:textures/questpics/apotheosis/enchant_sea.png width:100 height:100 align:1}"
+			]
+			id: "076DFB0B39A4259F"
+			rewards: [
+				{
+					count: 2
+					id: "6F52525D50A230D4"
+					item: "apotheosis:infused_seashelf"
+					type: "item"
+				}
+				{
+					id: "735A3489B5B5D2CF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 5L
+					id: "44BA467C008ACDEB"
+					item: "apotheosis:infused_seashelf"
+					type: "item"
+				}
+			]
+			title: "&b&a灌注海洋书架&f"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7F042DED357DEF3C"]
+			description: ["灌注是特殊附魔形式(讽刺的是它能获得更强效果).当 &a位阶&r、&c量子化&r 和 &5阿卡那&r 达到特定数值时将触发灌注.(具体需求可通过JEI或任务指引查看)"]
+			icon: "minecraft:enchanting_table"
+			id: "1D06097B6206BA60"
+			rewards: [
+				{
+					id: "62BEA9EB0C5B1D25"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "0EE3A88719BB0221"
+					title: "灌注"
+					type: "checkmark"
+				}
+			]
+			title: "&a灌注附魔&f"
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["076DFB0B39A4259F"]
+			description: ["&e修正值&r 与 &c量子化&r 协同作用,决定附魔品质优劣.&e修正值&f &a越高&f,附魔效果越佳.追求顶级装备者必备属性."]
+			id: "001B11C3773022DE"
+			rewards: [
+				{
+					id: "39226132585B50DF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1EFAEC3A3DC32971"
+					item: "apotheosis:rectifier"
+					type: "item"
+				}
+				{
+					id: "177529E5546E2043"
+					item: "apotheosis:rectifier_t2"
+					type: "item"
+				}
+				{
+					id: "1ADE62474D302F6C"
+					item: "apotheosis:rectifier_t3"
+					type: "item"
+				}
+			]
+			title: "&e修正值"
+			x: 3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["218803812A9C332B"]
+			description: ["您可曾耗费三月研读星界符文,却发现 &a附魔台&f 文字纯属胡言乱语？&9附魔线索&r 正是破译附魔线索.每条线索能在实际附魔前揭示1项附魔效果."]
+			id: "12F4980CB3BFCE0D"
+			rewards: [
+				{
+					id: "0F9B9AC5B4AB3949"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "125517255CFAF0EE"
+					item: "apotheosis:sightshelf"
+					type: "item"
+				}
+				{
+					id: "448DFB347B07F8C6"
+					item: "apotheosis:sightshelf_t2"
+					type: "item"
+				}
+			]
+			title: "&9附魔线索"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["076DFB0B39A4259F"]
+			description: [
+				"&b晶化海洋书架&r是&b&a灌注海洋书架&f&r的升级版,适合普通附魔但无法提供下一次灌注所需的&5阿卡那&r,仍是常规附魔的优质选择."
+				"{image:atm:textures/questpics/apotheosis/enchant_seadeep.png width:200 height:150 align:1}"
+			]
+			icon: "apotheosis:crystal_seashelf"
+			id: "751189465F91B353"
+			rewards: [
+				{
+					id: "44903EA29CF32B52"
+					item: "apotheosis:dormant_deepshelf"
+					type: "item"
+				}
+				{
+					id: "3892A2FF910199A4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 9L
+					id: "5FE3BF20BB4ABFFB"
+					item: {
+						Count: 9
+						id: "apotheosis:crystal_seashelf"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "398CE6B12CC89712"
+					item: {
+						Count: 2
+						id: "apotheosis:heart_seashelf"
+					}
+					type: "item"
+				}
+			]
+			title: "&b水晶海书架"
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["218803812A9C332B"]
+			description: ["&4炽焰地狱书架&r 是 &4&a灌注下界书架&f&r 的升级版,将 &a位阶&r 上限提升至 &a30&r.其携带的负面附魔线索对常规附魔不利,但能优化灌注效果."]
+			id: "6C76AB8A6110C0C7"
+			rewards: [
+				{
+					id: "46322209C889C939"
+					item: "apotheosis:blazing_hellshelf"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4EE21647F4434CB5"
+					item: "apotheosis:blazing_hellshelf"
+					type: "item"
+				}
+			]
+			title: "&4炽焰地狱书架"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["218803812A9C332B"]
+			description: [
+				"&4炽焰地狱书架&r是&4&a灌注下界书架&f&r的强化版,可提升最大&a位阶&r但非附魔所需属性,仍适用于常规附魔."
+				"{image:atm:textures/questpics/apotheosis/enchant_helldeep.png width:150 height:100 align:1}"
+			]
+			id: "0F77A9AD1F422537"
+			rewards: [
+				{
+					id: "3F1F721FF89CC457"
+					item: "apotheosis:dormant_deepshelf"
+					type: "item"
+				}
+				{
+					id: "4EF873AFFBF02D37"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 10L
+					id: "0396FE7CF6AAF222"
+					item: "apotheosis:glowing_hellshelf"
+					type: "item"
+				}
+			]
+			title: "&4地狱辉光书架"
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"0F77A9AD1F422537"
+				"751189465F91B353"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&9深暗书架&r(非休眠态)是附魔进阶的关键,需通过灌注激活.要求:30 &a位阶&r、&c40％ 量子化&r 及 &540％ 阿卡那&r.可通过 &45个炽焰地狱书架&r 与 &b4个心铸海晶书架&r 达成."]
+			id: "62B2C1A24AE245EA"
+			rewards: [
+				{
+					count: 2
+					id: "55441430DA2F0963"
+					item: "apotheosis:deepshelf"
+					type: "item"
+				}
+				{
+					id: "6E2C2C8D98E2A77C"
+					item: {
+						Count: 1
+						id: "naturescompass:naturescompass"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "5A8355C756B5E870"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "639976E0D4F898DD"
+					item: "apotheosis:deepshelf"
+					type: "item"
+				}
+			]
+			title: "&9深暗书架"
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C596CB7C7C24615"]
+			description: ["惊喜的是无需灌注!只需击败原版最强Boss即可获得.&9潜影书架&r 将 &a位阶&r 上限提升至 &a40&r,为下阶段灌注铺路."]
+			id: "10C527C66EE4E95A"
+			rewards: [
+				{
+					id: "6EAD8EAE57E2CDCF"
+					item: "apotheosis:warden_tendril"
+					type: "item"
+				}
+				{
+					id: "2E0651E7E24C3406"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2AE7BBE870F24DCB"
+					item: "apotheosis:soul_touched_sculkshelf"
+					type: "item"
+				}
+			]
+			title: "&9幽触潜影书架"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["405369118613F935"]
+			description: ["或许需击杀数名监守者,但 &d神化 (Apotheosis)&f 效果可降低难度!此书架主攻 &5阿卡那&r 增幅,同时全属性增益显著,是下一阶段灌注必需品."]
+			id: "606780E5B8CF83BE"
+			rewards: [
+				{
+					id: "6DE67336822BDF19"
+					item: "apotheosis:warden_tendril"
+					type: "item"
+				}
+				{
+					id: "072059C3C10C6FF7"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1C69BDCD5499805F"
+					item: "apotheosis:echoing_sculkshelf"
+					type: "item"
+				}
+			]
+			title: "&9回响潜影书架"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["62B2C1A24AE245EA"]
+			description: ["作为强化版 &4地狱书架&r,&9幽触深暗书架&r 大幅提升 &c量子化&r 并将 &a位阶&r 上限增至 &a37.5&r,意味着更强附魔效果!"]
+			id: "0C596CB7C7C24615"
+			rewards: [
+				{
+					count: 3
+					id: "20ADFE3645681379"
+					item: "minecraft:sculk"
+					type: "item"
+				}
+				{
+					id: "558354240B7221DE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2E5979DF454E401A"
+					item: "apotheosis:soul_touched_deepshelf"
+					type: "item"
+				}
+			]
+			title: "&9幽触深暗书架"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["62B2C1A24AE245EA"]
+			description: ["造价稍高但效果远胜 &b海晶书架&r.(注:附魔进阶需击杀大量监守者...早该提醒你的)同时将 &a位阶&r 上限提升至 &a37.5&r."]
+			id: "405369118613F935"
+			rewards: [
+				{
+					count: 4
+					id: "73B27D65679D4399"
+					item: "minecraft:sculk"
+					type: "item"
+				}
+				{
+					id: "55B9F36D4DDFDA23"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "47499C2393356F89"
+					item: "apotheosis:echoing_deepshelf"
+					type: "item"
+				}
+			]
+			title: "&9回响深暗书架"
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"606780E5B8CF83BE"
+				"10C527C66EE4E95A"
+			]
+			description: [
+				"最终需要&d末影书架&r,需通过灌注龙息获取.要求至少&a40%% 位阶&r、&c15%%-25%% 量子化&r和&560%% 阿卡那&r.量子化需控制在&c15%%-25%%&r,可尝试&9个回响幽匿书架&r加4个西瓜架,或&92个回响幽匿书架&r配&b10个心铸海洋书架&r."
+				"{image:atm:textures/questpics/apotheosis/enchant_end.png width:100 height:100 align:1}"
+			]
+			icon: "apotheosis:infused_breath"
+			id: "21EE522DDBF0BF72"
+			rewards: [
+				{
+					id: "366AFCAB92AF9E96"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6436AFC23A51F495"
+					item: "apotheosis:endshelf"
+					type: "item"
+				}
+				{
+					id: "1D07057D04625570"
+					item: "apotheosis:infused_breath"
+					type: "item"
+				}
+			]
+			title: "&d末地书架"
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"7234CB42AEF6C941"
+				"4F4B2A6997F25A5A"
+				"353C7440B32F0A5E"
+			]
+			description: ["某些灌注需要极其精确数量的&a位阶&r、&c量子化&r或&5阿卡那&r,为此你可能需要这些架子之一.每个架子会降低其对应类型的数量."]
+			id: "5C56452BE7879D0A"
+			rewards: [
+				{
+					id: "60C10E70BC5915DD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7E31D14888399F7F"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "437272DA5D788836"
+					item: "apotheosis:melonshelf"
+					type: "item"
+				}
+				{
+					id: "64B547185F213F62"
+					item: "apotheosis:beeshelf"
+					type: "item"
+				}
+				{
+					id: "36AD2AE569D8F729"
+					item: "apotheosis:stoneshelf"
+					type: "item"
+				}
+			]
+			title: "负数量"
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1D06097B6206BA60"]
+			description: ["不只是书架可以被灌注!"]
+			id: "44D1B410550B6C28"
+			rewards: [
+				{
+					count: 9
+					id: "0E193F344F6CFC60"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 3L
+					id: "1ACDB5822E2F5713"
+					item: {
+						Count: 3
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			title: "其他灌注物品"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["44D1B410550B6C28"]
+			description: [
+				"护符是拥有&d神化 (Apotheosis)&f特性的新部件,可大幅延长&a药水效果&f持续时间.灌注后变为不可破坏,需要&a50 位阶&r、&c8.5%%&r至&c13.5%% 量子化&r以及&532.5%%&r到&537.5%% 阿卡那&r.配方:&d5个龙息末影架&r、&46个炽焰地狱架&r、&41个燃焰地狱架&r、&b1个心铸海洋架&r加2个西瓜架(注:仅&d神化 (Apotheosis)&f护符可灌注,部分任务物品无法不可破坏化)."
+				"{image:atm:textures/questpics/apotheosis/enchant_charm.png width:100 height:100 align:1}"
+			]
+			icon: {
+				Count: 1
+				id: "apotheosis:potion_charm"
+				tag: {
+					Damage: 0
+					Potion: "potionsmaster:allthemodium_sight"
+				}
+			}
+			id: "12282CBB658F1132"
+			rewards: [
+				{
+					count: 12
+					id: "076A8F095CFA80BC"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5A01C349DB7F396C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "curios:charm"
+						}
+					}
+					title: "任意#curios:护符"
+					type: "item"
+				}
+			]
+			title: "制作&d神化 (Apotheosis)&f护符使其不可破坏"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21EE522DDBF0BF72"]
+			description: ["&d珠光末影书架&r是综合性能最佳的书架.它提供最高&a位阶&r&a45&r,但并非我们构建完美配置所需的目标书架."]
+			id: "4A59DF02128DA9F3"
+			rewards: [
+				{
+					id: "6DC65D64AFC9FB86"
+					item: "minecraft:dragon_head"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7AB6761EB41B1E07"
+					item: "apotheosis:pearl_endshelf"
+					type: "item"
+				}
+			]
+			title: "&d珠光末影书架&r"
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21EE522DDBF0BF72"]
+			description: ["&d龙息末影书架&r是达成完美配置所需的终极书架.虽然仅提供&a位阶&r,但其拥有最高&a位阶&r上限&a50&r."]
+			id: "6244032FE2E5F1E1"
+			rewards: [
+				{
+					id: "361E51B63206BF0A"
+					item: "apotheosis:draconic_endshelf"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1F41FD294030AE04"
+					item: "apotheosis:draconic_endshelf"
+					type: "item"
+				}
+			]
+			title: "&d龙息末影书架&r"
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6244032FE2E5F1E1"]
+			description: [
+				"追求完美附魔？此配置可实现100%%全属性:&95个回响幽匿架&r加&95个触魂幽匿架&r配&d1个龙息架&r,可得&a50 位阶&r、&c100%% 量子化&r、&5100%% 阿卡那&r与&96条附魔线索&r；&e3个末影融合修正架&r提供&e100%% 修正&r；&6秘宝深潜架&r最终赋予&6宝藏附魔&r."
+				"{image:atm:textures/questpics/apotheosis/enchant_perfect.png width:200 height:100 align:1}"
+			]
+			icon: "apotheosis:treasure_shelf"
+			id: "4C446F22771E2B53"
+			rewards: [
+				{
+					id: "13E4A3BF1FB727B5"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					count: 5L
+					id: "288C65CA52CA78B9"
+					item: "apotheosis:echoing_sculkshelf"
+					type: "item"
+				}
+				{
+					id: "1ED6ED03BCF4B5F5"
+					item: "apotheosis:draconic_endshelf"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2E6B0A322132B9FC"
+					item: "apotheosis:rectifier_t3"
+					type: "item"
+				}
+				{
+					id: "78831B3CE3EE431C"
+					item: "apotheosis:treasure_shelf"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "00BB332C3BC31EF3"
+					item: "apotheosis:soul_touched_sculkshelf"
+					type: "item"
+				}
+			]
+			title: "&6最佳附魔配置"
+			x: 12.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"44D1B410550B6C28"
+				"314E41B84C8DD464"
+			]
+			description: [
+				"&a亚历山大图书馆&f是强化版&a附魔储备台&f,仅扩展存储容量.需灌注&a附魔储备台&r制作,要求精确&a50 位阶&r、&c45%%-50%% 量子化&r与&5100%% 阿卡那&r,可用&97个回响幽匿架&r加&d2个龙息架&r达成."
+				"{image:atm:textures/questpics/apotheosis/enchant_library.png width:150 height:100 align:1}"
+			]
+			id: "5FD4F40CEC37D9FD"
+			rewards: [
+				{
+					id: "2651F1CE1044AC2B"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:sharpness"
+									lvl: 5s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "21E8F3E04CA2BA93"
+					item: "apotheosis:ender_library"
+					type: "item"
+				}
+			]
+			title: "&a亚历山大图书馆&f"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["44D1B410550B6C28"]
+			description: [
+				"&d神化 (Apotheosis)&f深知三叉戟的获取多么令人头疼,因此他们让这个过程变得简单了些……算是吧.现在你可以制作一个&a惰性三叉戟&f并通过灌注获得普通三叉戟.&a三叉戟头&f需要&a20-30位阶&r、&c20%%-50%%量子化&r以及至少&535%%阿卡那&r.你可以通过&94个回响潜声架&r或&b2个晶化海鞘架&r加&b6个心铸海鞘架&r来获得."
+				"{image:atm:textures/questpics/apotheosis/enchant_trident.png width:100 height:100 align:1}"
+			]
+			id: "24526FFBA093805A"
+			rewards: [
+				{
+					id: "60BFDFEDBA2E930C"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:impaling"
+									lvl: 5s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2C0F85A4868C5C20"
+					item: "apotheosis:inert_trident"
+					type: "item"
+				}
+			]
+			title: "制作真正的三叉戟"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			description: ["这无疑是&d神化 (Apotheosis)&f新增的核心方块之一——&a附魔储备台&f.放入书籍后将随时间自动充能,且可随时取出.注意:1.存在存储上限(虽较高但仍有上限)2.无论存入数量,仅能取出当前最高等级的书籍."]
+			id: "314E41B84C8DD464"
+			rewards: [
+				{
+					id: "54020DF00D36132E"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:smite"
+									lvl: 5s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "324CAB864D37604A"
+					item: "apotheosis:library"
+					type: "item"
+				}
+			]
+			title: "&a附魔储备台&f"
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作,专用于AllTheMods整合包."
+				"因所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经&eAllTheMods团队&r明确授权,禁止在任何非官方公开整合包中使用此任务."
+				""
+				""
+				""
+				"此任务默认隐藏,若您看到本提示,说明您正处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "238556F4074D52B2"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "68EBBA284DFE0E53"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+				{
+					id: "726CDC928AF8CE05"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+			]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["076DFB0B39A4259F"]
+			description: ["&b心铸海晶书架&r是&b&a灌注海洋书架&f&r的进阶版.造价稍高但能提供灌注及后续附魔所需的&5奥术能量&r.其负面效果&e修正&r会略微削弱常规附魔效果,但对获取优质魔咒至关重要."]
+			icon: "apotheosis:heart_seashelf"
+			id: "5FD95ABA63C56BD5"
+			rewards: [
+				{
+					count: 2
+					id: "354026304732BC41"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "01254EDBBAC8A7BE"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+			]
+			title: "&b心铸海晶书架&r"
+			x: 4.5d
+			y: 5.5d
+		}
+	]
+	title: "&d神化 (Apotheosis)&f 附魔"
+}

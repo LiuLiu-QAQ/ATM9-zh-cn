@@ -1,0 +1,40 @@
+{
+	chapter_groups: [
+		{
+			id: "2084F3F6FB861C5B"
+			title: "主线任务"
+		}
+		{
+			id: "22FB35B0FEF1343D"
+			title: "工具与武器"
+		}
+		{
+			id: "1AC60211DE7427FC"
+			title: "存储系统"
+		}
+		{
+			id: "35A88CA0DDED1092"
+			title: "物流运输"
+		}
+		{
+			id: "6614EE2378B8AFB9"
+			title: "资源获取"
+		}
+		{
+			id: "2B51AC12041E3F89"
+			title: "科技模组"
+		}
+		{
+			id: "1DA67E79B40AB130"
+			title: "&d格雷科技 (GregTech CEu)&f™"
+		}
+		{
+			id: "02FE661031A105D8"
+			title: "魔法模组"
+		}
+		{
+			id: "752CDE464613A1ED"
+			title: "探索冒险"
+		}
+	]
+}

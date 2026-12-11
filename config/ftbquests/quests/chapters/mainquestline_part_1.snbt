@@ -1,0 +1,3060 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mainquestline_part_1"
+	group: "2084F3F6FB861C5B"
+	icon: "minecraft:crafting_table"
+	id: "732824E03978A934"
+	images: [
+		{
+			height: 1.0d
+			image: "waystones:item/warp_stone"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.97d
+			y: 9.0d
+		}
+		{
+			height: 3.0d
+			image: "atm:textures/questpics/gettingstarted/titleimage1.png"
+			order: -1
+			rotation: 0.0d
+			width: 13.671d
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			height: 0.01d
+			image: "ftbquests:textures/shapes/square/outline.png"
+			rotation: 0.0d
+			width: 15.4d
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			height: 2.0d
+			image: "integrateddynamics:aspect/read/list/inventory/itemstacks"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			height: 1.5d
+			image: "farmersdelight:item/hamburger"
+			rotation: 0.0d
+			width: 1.5d
+			x: -3.0d
+			y: 9.0d
+		}
+		{
+			height: 1.0d
+			image: "tombstone:item/bag_of_seeds"
+			order: -1
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: 9.23d
+		}
+		{
+			height: 1.0d
+			image: "tombstone:item/bag_of_seeds"
+			order: -1
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.573d
+			y: 9.23d
+		}
+		{
+			height: 1.0d
+			image: "mysticalagriculture:item/awakened_supremium_essence"
+			order: -1
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			image: "sophisticatedbackpacks:item/advanced_magnet_upgrade"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			height: 4.0d
+			image: "atm:textures/questpics/gettingstarted/sniffer3.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 2.5d
+			y: 12.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/torchflower"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: 14.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/torchflower"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: 13.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/torchflower"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.6845d
+			y: 13.8523d
+		}
+		{
+			height: 1.0d
+			image: "ftbquests:tasks/input_only"
+			order: -1
+			rotation: 45.0d
+			width: 1.0d
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			height: 0.75d
+			image: "apotheosis:items/gem_dust"
+			rotation: 0.0d
+			width: 0.75d
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			height: 0.5d
+			image: "irons_spellbooks:item/rotten_spell_book"
+			rotation: 0.0d
+			width: 0.5d
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:item/upgrade_orb_fire"
+			order: -1
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			height: 0.75d
+			image: "ironfurnaces:block/iron_furnace_front_on_smoke"
+			rotation: 0.0d
+			width: 0.75d
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			height: 0.5d
+			image: "alltheores:item/iron_dust"
+			rotation: 0.0d
+			width: 0.5d
+			x: 6.25d
+			y: 2.0d
+		}
+		{
+			height: 0.5d
+			image: "alltheores:item/iron_dust"
+			rotation: 0.0d
+			width: 0.5d
+			x: 4.75d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/gettingstarted/wither2.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 26.5d
+			y: 7.5d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/gettingstarted/enderdragon.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 21.5d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/gettingstarted/warden_roar.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 21.5d
+			y: 12.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/torchflower"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: 14.0d
+		}
+		{
+			alpha: 200
+			height: 1.25d
+			image: "allthemodium:block/fluid/atm_molten_still"
+			rotation: 45.0d
+			width: 1.25d
+			x: 13.5d
+			y: 9.0d
+		}
+		{
+			alpha: 200
+			height: 1.25d
+			image: "allthemodium:block/fluid/atm_molten_still"
+			rotation: 0.0d
+			width: 1.25d
+			x: 13.5d
+			y: 9.0d
+		}
+		{
+			height: 1.5d
+			image: "chipped:block/deepslate/ctm/cut_deepslate_column_ctm/0"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: 13.5d
+			y: 9.0d
+		}
+		{
+			height: 1.5d
+			image: "chipped:block/deepslate/ctm/cut_deepslate_column_ctm/0"
+			order: -1
+			rotation: 45.0d
+			width: 1.5d
+			x: 13.5d
+			y: 9.0d
+		}
+		{
+			height: 3.0d
+			image: "gtceu:block/overlay/machine/overlay_pipe_out"
+			rotation: 0.0d
+			width: 3.0d
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			height: 8.0d
+			image: "atm:textures/questpics/gettingstarted/confused1.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -9.0d
+			y: 3.5d
+		}
+		{
+			alpha: 200
+			height: 1.5d
+			image: "ars_nouveau:block/source_still"
+			rotation: 0.0d
+			width: 1.5d
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			alpha: 200
+			height: 1.5d
+			image: "sophisticatedstorage:block/gold_barrel_bottom"
+			rotation: 0.0d
+			width: 1.5d
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			height: 1.5d
+			image: "naturesaura:block/blast_furnace_booster_top"
+			rotation: 0.0d
+			width: 1.5d
+			x: 3.0d
+			y: 3.0d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"ATM9是一个&a厨房水槽&r包,意味着你可以自由地以任何方式探索和游玩这个模组包!\\n\\n然而,有一个终局目标:制作&e&aATM之星&f&r!\\n\\n这个任务线是所有玩家的指南,无论你是Minecraft的新手还是玩过之前的ATM包.它还会引导你制作星星.\\n\\n就像几乎每个模组包一样,收集一些木头来开始吧!"
+				""
+				""
+			]
+			id: "5CF320E9C4C1B1E1"
+			rewards: [
+				{
+					count: 8
+					id: "64451D3624C2085E"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "1902B7E64709494A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "5C8109AE8C1BAD29"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					icon: "minecraft:oak_log"
+					id: "285A53DB9D54595D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					title: "收集木材"
+					type: "item"
+				}
+			]
+			title: "&e欢迎来到入门章节&r!"
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5CF320E9C4C1B1E1"]
+			description: ["存储物品可能是游戏初期最令人沮丧的部分.\\n\\n在这个包中,有无数种方法让它变得容易得多!想了解更多关于存储的信息？查看&a基础存储&r任务线!"]
+			hide_dependency_lines: true
+			id: "0752E680F9DE4039"
+			rewards: [
+				{
+					id: "7D6D1B0CB60B90B8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					icon: "minecraft:chest"
+					id: "1AFA45D4934626C6"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:chests/wooden"
+						}
+					}
+					title: "箱子"
+					type: "item"
+				}
+			]
+			title: "&a存储"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CF320E9C4C1B1E1"]
+			description: ["你在冒险中需要的最重要的物品之一是&2食物&r!\\n\\n有许多新型植物可以创建农场,所以出去开始寻找种子吧!"]
+			hide_dependency_lines: true
+			id: "681E89DB12A21A09"
+			rewards: [
+				{
+					id: "688CFEFDE7244290"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					icon: "minecraft:apple"
+					id: "3D4DC59D56174F6D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:crops"
+						}
+					}
+					title: "食物"
+					type: "item"
+				}
+			]
+			title: "&2食物与农业"
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0752E680F9DE4039"]
+			description: ["&a功能性存储 (Functional Storage)&r添加了&2抽屉&r,可以容纳多个物品堆叠.这些可以升级以容纳更多堆叠!\\n\\n这对于你大量获得的物品非常有用,比如圆石或种子!"]
+			icon: "functionalstorage:oak_1"
+			id: "5EE945A1185E8336"
+			optional: true
+			rewards: [
+				{
+					id: "2F26494429A38E0C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3650502ECF1ACC45"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "636C3AC34EFAEF52"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3B1F1A7CAC8B7BC7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "functionalstorage:drawer"
+						}
+					}
+					title: "任意功能存储抽屉"
+					type: "item"
+				}
+			]
+			title: "&a功能性存储 (Functional Storage)"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0752E680F9DE4039"]
+			description: ["&a&a精妙背包 (Sophisticated Backpacks)&f&r添加了一些Minecraft中最有用的背包!\\n\\n这些背包可以升级到更高等级,并且可以装备特定升级来整体提升背包性能!"]
+			id: "00BD90363CA2D893"
+			optional: true
+			rewards: [
+				{
+					id: "2A88291C5526A88C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32F7C36CDCDE8984"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D1E29C1E57C456E"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63C2682DA7129BE1"
+					item: {
+						Count: 1
+						id: "sophisticatedbackpacks:backpack"
+						tag: {
+							inventorySlots: 27
+							upgradeSlots: 1
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a&a精妙背包 (Sophisticated Backpacks)&f"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0752E680F9DE4039"]
+			description: ["&2&d精妙存储 (Sophisticated Storage)&f&r添加了箱子、桶和潜影盒,这些可以升级到更高等级以获得更多存储空间.它还允许装备升级来提升功能!\\n\\n注意:一旦你获得一些铁,你将能够直接将你的原版箱子升级为铁箱,而不是制作一个基础版本."]
+			id: "7A0602AC493D8356"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7DCF0C367757E68E"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48485C13A7991D52"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69A5DCFFD9CE2C9A"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "sophisticatedstorage:basic_tier_upgrade"
+								}
+								{
+									Count: 1b
+									id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+								}
+							]
+						}
+					}
+					title: "箱子升级"
+					type: "item"
+				}
+			]
+			title: "&2&d精妙存储 (Sophisticated Storage)&f"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["681E89DB12A21A09"]
+			description: ["&a植物盆&r为自动种植作物与树苗提供解决方案.只需放入泥土和种子/树苗,即可在1格空间内见证植物生长!\\n\\n可升级至&e漏式植物盆&r实现全自动种植,作物将自动输出至盆下方的容器中."]
+			id: "709344CCB273856F"
+			rewards: [
+				{
+					id: "0FA5EFB87AE17336"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A19E9653246A939"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					icon: "botanypots:terracotta_botany_pot"
+					id: "34E3533D501B867B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "botanypots:all_botany_pots"
+						}
+					}
+					title: "&a&a植物盆&f&r"
+					type: "item"
+				}
+			]
+			title: "室内农场"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5CF320E9C4C1B1E1"]
+			description: ["当然,你可以在物品栏中使用2x2合成网格进行合成,但这不会让你走得太远.我们需要通过制作一个工作台来升级!"]
+			id: "282CE3A088AE5CFB"
+			rewards: [
+				{
+					id: "7A8E604C248E9E0B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "746C44D800F4E4FB"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+			]
+			title: "合成在Minecraft中"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0752E680F9DE4039"]
+			description: ["&c储物袋&r是外出采矿时保持物品栏整洁的好选择.\\n\\n基础储物袋可以容纳每种物品的几个堆叠,并且可以设置为自动拾取它存储的物品.你可以使用&ao&r键来更改拾取模式!"]
+			id: "5F2FC6FAF9E8BF0E"
+			optional: true
+			rewards: [
+				{
+					id: "6605AE7CCB68D0C9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "087D260DF4F1DC51"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "50A3B9089650D222"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7FF8E7BFE4AB1B90"
+					item: "dankstorage:dank_1"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&c储物袋"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["282CE3A088AE5CFB"]
+			description: [
+				"无论你是经验丰富的模组玩家,还是Minecraft的完全新手,每个人都必须制作一把&2木镐&r.\\n\\n镐允许你破坏大多数石头和金属方块.这把木镐不会持久,所以确保用它收集一些&3圆石&r!"
+				""
+			]
+			id: "7975C7145572C438"
+			rewards: [
+				{
+					id: "1551FD138B9B3813"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48D4CB09DCF1E607"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5CA7453233441165"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "我们的第一把镐"
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["282CE3A088AE5CFB"]
+			description: [
+				"个人而言,我讨厌为了合成而跑去一个方块.这就是&2&a手持工作台&f&r的用武之地!\\n\\n这个物品充当&a&a便携式工作台&f&r!\\n\\n提示:你也可以将它放入你的&aCurios&r槽位,并设置一个&b快捷键&r来打开它!"
+				""
+				""
+			]
+			id: "378BF828DC931F0C"
+			optional: true
+			rewards: [
+				{
+					id: "78B689AE8463620A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4756A216A6E6860C"
+					item: "crafting_on_a_stick:crafting_table"
+					type: "item"
+				}
+			]
+			title: "手持工作台"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7975C7145572C438"]
+			description: [
+				"用我们的木镐破坏石头应该不是问题!\\n\\n&3圆石&r解锁了进度的下一部分,通过用它制作熔炉来熔炼我们的矿石.\\n\\n你还会想将镐升级为石镐来开采更好的矿石,如&b铁&r!"
+				""
+				""
+			]
+			icon: "minecraft:furnace"
+			id: "7D38BC3DB3406F51"
+			rewards: [
+				{
+					id: "36A9FD7873103E63"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					icon: "minecraft:cobblestone"
+					id: "10DFD79E9CE6DB61"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:cobblestone"
+						}
+					}
+					title: "任意圆石"
+					type: "item"
+				}
+				{
+					id: "4701BCBA5EA024F2"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "石器时代"
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["051E0C85E7B71CE0"]
+			description: ["用我们的新金属,我们可以使用模组&a&d更多熔炉&f&r来升级熔炉!\\n\\n&d更多熔炉&f(来自模组本身的熔炉,不仅仅是铁制版本)允许你添加&a增强&r来升级其速度、改变熔炉的功能等等!\\n\\n这些熔炉通过允许你使用界面左侧的配置从侧面自动拉取或推送物品,使自动化更容易."]
+			id: "2AEBE3F28996A6ED"
+			rewards: [
+				{
+					id: "668CE42B421B64D8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7C88F80D05E62AC7"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ironfurnaces:copper_furnace"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:iron_furnace"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:upgrade_copper"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:upgrade_iron"
+								}
+							]
+						}
+					}
+					title: "熔炉升级"
+					type: "item"
+				}
+			]
+			title: "&a熔炉升级&r!"
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7D38BC3DB3406F51"]
+			description: [
+				"煤炭在熔炉中作为燃料很好用,但你会很快发现它很容易用完.\\n\\n与其使用你必须外出开采的煤炭,不如熔炼&2原木&r来变成木炭!这和煤炭一样好用,但来自可再生资源.\\n\\n想更高效吗？将木炭分解成&3&a小块木炭&f&r,每块熔炼一个物品.不再浪费木炭!"
+				""
+				""
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:block/furnace_front_on"
+				}
+			}
+			id: "18F88DE24EFBA7A7"
+			rewards: [
+				{
+					id: "19BC35D05B4369D3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "73F491DD08E2D06C"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "01BFB9EB89580A42"
+					item: "utilitix:tiny_charcoal"
+					type: "item"
+				}
+			]
+			title: "熔炉的燃料"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7D38BC3DB3406F51"]
+			description: ["我猜你一直在采矿吧？毕竟这游戏叫MINE(矿)craft嘛.\\n\\n你会发现许多令人困惑的新矿石,但初期坚持使用原版材料即可!\\n\\n铜矿储量丰富且用途广泛,比如制作&a矿锤&r或&e抽屉升级组件&r,记得多挖些!\\n\\n铁矿石可能是每次遇到都必挖的重要资源,模改MC的世界几乎全靠铁来运转."]
+			id: "051E0C85E7B71CE0"
+			rewards: [
+				{
+					id: "3A97D5B2AE8AEF50"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1332B608BF4AE9FB"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "38BA6B3FF1EC9185"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "2E116AC5F25650BE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			title: "&9金属&r时代"
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["051E0C85E7B71CE0"]
+			description: ["进阶的下一步是制作&a铁镐&f.\\n\\n这把镐能开采游戏中某些稀有矿石,包括钻石!"]
+			id: "698A959C9E449592"
+			rewards: [
+				{
+					id: "77D1205EEAD47367"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40D1A85DBA8BF5DC"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "03005DEF00AB48F3"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "一把&a铁镐&r"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["698A959C9E449592"]
+			description: ["有了基础铁器,你就能通过&e&d新生魔艺 (Ars Nouveau)&f&r模组开启&d魔法&r新篇章.\\n\\n制作这本&2新手法术书&r可习得入门法术,例如发射弹丸采矿或攻击生物.\\n\\n想深入了解该模组？快去完成&e&d新生魔艺 (Ars Nouveau)&f&r任务线吧!"]
+			id: "40D9387C5AC664E0"
+			rewards: [
+				{
+					id: "61A817F82F1C6DFD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "761C021A73C2F48F"
+					table_id: 7708276966210401484L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6A1F976746D85288"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+			]
+			title: "&a探索&r&d魔法奥秘"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["698A959C9E449592"]
+			description: ["小知识:将原版工具放回工作台可制成&a&d寂静装备 (Silent Gear)&f工具&r.\\n\\n这类工具可升级且耐久归零不会损毁,用&2&a修理工具包&f&r即可修复!\\n\\n想深入了解？快去完成&9&d寂静装备 (Silent Gear)&f&r任务线!"]
+			id: "680F2CB6905F08AD"
+			rewards: [
+				{
+					id: "2C52336368ACAE77"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "629F4296DDD32604"
+					item: {
+						Count: 1
+						id: "silentgear:pickaxe"
+						tag: {
+							Damage: 0
+							SGear_Data: {
+								Construction: {
+									Parts: [
+										{
+											ID: "silentgear:pickaxe_head"
+											Item: {
+												Count: 1b
+												id: "silentgear:pickaxe_head"
+												tag: {
+													Damage: 0
+													Materials: [
+														{
+															ID: "silentgear:iron"
+														}
+													]
+												}
+											}
+										}
+										{
+											ID: "silentgear:rod"
+											Item: {
+												Count: 1b
+												id: "silentgear:rod"
+												tag: {
+													Materials: [
+														{
+															ID: "silentgear:wood"
+														}
+													]
+												}
+											}
+										}
+									]
+								}
+								Properties: {
+									LockStats: 0b
+									ModVersion: "3.5.0"
+									Stats: {
+										"silentgear:attack_reach": 3.0f
+										"silentgear:attack_speed": -2.8f
+										"silentgear:charging_value": 0.7f
+										"silentgear:durability": 250.0f
+										"silentgear:enchantment_value": 14.0f
+										"silentgear:harvest_level": 2.0f
+										"silentgear:harvest_speed": 6.0f
+										"silentgear:magic_damage": 1.0f
+										"silentgear:melee_damage": 3.0f
+										"silentgear:rarity": 20.0f
+										"silentgear:repair_efficiency": 1.0f
+									}
+									Traits: [
+										{
+											Level: 3b
+											Name: "silentgear:malleable"
+										}
+										{
+											Level: 1b
+											Name: "silentgear:magnetic"
+										}
+										{
+											Level: 2b
+											Name: "silentgear:flexible"
+										}
+									]
+								}
+								Rendering: {
+									Model: 3
+									ModelKey: "pickaxe:pickaxe_head{iron},rod{wood},"
+								}
+							}
+							SGear_UUID: [I;
+								2053226576
+								840254061
+								-1565882294
+								1308565543
+							]
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a&d寂静装备 (Silent Gear)&f工具"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["698A959C9E449592"]
+			description: ["拥有铁镐或更高级镐后,就能开采&c红石&r.\\n\\n红石将带你走进科技模组世界,实现发电或制造精密装置.\\n\\n这可是需求量巨大的资源!"]
+			hide_dependency_lines: false
+			hide_until_deps_visible: false
+			id: "4DE1158931F84F22"
+			rewards: [
+				{
+					id: "2C46B4017AC5F3AE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18A505CF00AA26D6"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					count: 4L
+					id: "73F9C130378195B9"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			title: "&c红石"
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["698A959C9E449592"]
+			description: ["钻石不仅是顶级工具材料,还能开启新维度旅程——比如前往&a下界&f!"]
+			id: "76406EFFF8CBA6B4"
+			rewards: [
+				{
+					id: "5631B3158B9642FB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "197F4FAA40D360D9"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "17B9A643AFD7EB39"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:gems/diamond"
+						}
+					}
+					title: "任意#forge:gems/diamond"
+					type: "item"
+				}
+			]
+			title: "我们挖到&b钻石&r了!"
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["76406EFFF8CBA6B4"]
+			description: [
+				"钻石品级镐可开采&d黑曜石&r,用于建造通往&c下界&r的传送门.\\n\\n传送门框架支持多种尺寸,主流采用基础的'门型'结构——最少需要10块黑曜石构成4x5中空框架(角落区块可不使用黑曜石)."
+				""
+				"{image:atm:textures/questpics/gettingstarted/example_netherportal.png width:175 height:201 align:1}"
+			]
+			id: "0F3D51FFD2FE8DCB"
+			min_width: 300
+			rewards: [
+				{
+					id: "196D91EFBD3EBC2F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55D84560988395F7"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 10L
+					id: "6206DC761D4CDDFE"
+					item: {
+						Count: 10
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					advancement: "minecraft:story/enter_the_nether"
+					criterion: ""
+					id: "6FF63A559722919C"
+					title: "进入 &a下界&f"
+					type: "advancement"
+				}
+			]
+			title: "&c&a向下界进发&f&r!"
+			x: 13.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4DE1158931F84F22"]
+			description: ["当你收集到一些红石后,就可以开始制造能源了!根据模组不同有多种能源类型,但大多数模组使用RF或FE作为单位.\\n\\n你可以选择多种产生FE的机器作为起点,例如:\\n\\n- &a发电机增强组件&r:可将&a铁熔炉&f模组中的熔炉转换为将物品熔炼成能源的设备.查看JEI了解每个物品产生的能量!\\n\\n- &aRF工具 (RFTools)的&r &a燃煤发电机&f:基础机器,能将煤炭等物品直接燃烧转化为能源,并可向连接的机器输出能源.\\n\\n- &9Powah：能量 (Powah) 的&r 熔炉发生器:Powah：能量 (Powah)提供多种能源选项,该设备是初始选择之一,可将煤炭或木材等物品燃烧转化为能源."]
+			hide_dependent_lines: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "industrialforegoing:block/generators/generator_side_magmatic"
+				}
+			}
+			id: "2D879A34A5788CCC"
+			min_width: 400
+			rewards: [
+				{
+					id: "2C9E98C328385885"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E36C0A090FD73E0"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7C383FCA495D1CAB"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_generator"
+								}
+								{
+									Count: 1b
+									id: "rftoolspower:coalgenerator"
+								}
+								{
+									Count: 1b
+									id: "powah:furnator_starter"
+								}
+							]
+						}
+					}
+					title: "初级能源方案"
+					type: "item"
+				}
+			]
+			title: "&c初始能源"
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["051E0C85E7B71CE0"]
+			description: ["在初期熔炼原矿是必要的,但你错过了额外的资源!\\n\\n有几种方法可以使每块原矿的产出翻倍,但最简单的方法之一是制作并使用一把&e矿锤&r.\\n\\n这会将1块原矿分解成2份粉末,这些粉末可以熔炼成锭,从而有效地使你的锭产出翻倍!\\n\\n想要每块原矿产出更多？查看模组&5&d神秘学 (Occultism)&f&r!"]
+			id: "4E5238F00CEED8B2"
+			rewards: [
+				{
+					id: "5C1B39677C047DEA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70212285EF3ED4FB"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1869893A4F8E9E9C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "alltheores:ore_hammers"
+						}
+					}
+					title: "矿石锤"
+					type: "item"
+				}
+			]
+			title: "&e基础 &a两倍矿&f"
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2D879A34A5788CCC"]
+			description: ["想要飞行但不想去&a末地&f寻找鞘翅？制作一个&a喷气背包&r!\\n\\n基础等级是&2木质&r,但可以升级以更快、存储更多能量,并最终阻止你缓慢下降.\\n\\n别忘了,你需要一些东西来给它充电!"]
+			id: "4EDD67D5C6823344"
+			rewards: [
+				{
+					id: "58BD4F4CDF1B551D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "042A4ECF7974E406"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "55FE958734110229"
+					item: {
+						Count: 1
+						id: "ironjetpacks:jetpack"
+						tag: {
+							Id: "ironjetpacks:wood"
+							Throttle: 1.0d
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a游戏早期&f 飞行"
+			x: 17.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4E9229FBA875C0BE"]
+			description: ["有一些有用的命令可以使用,比如/home或/rtp,但这些有很长的冷却时间.然而,有许多模组添加了在你的世界中创建传送点的方法!\\n\\n如果你冒险到一个村庄,留意一个&e路标石&r.这些可以被收集并放置,以便你在其他路标石之间传送!\\n\\n提示:你还可以制作一个&d&a传送石&f&r,以便从你的物品栏中传送到你的路标石网络!"]
+			id: "79494986A7957292"
+			rewards: [
+				{
+					id: "1422464FC1F1F0DC"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					id: "2E9E9049F5B2CACE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B2155D7B3E916DD"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					icon: "waystones:waystone"
+					id: "7B33B2A7945A2C9D"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "waystones:waystone"
+								}
+								{
+									Count: 1b
+									id: "waystones:mossy_waystone"
+								}
+								{
+									Count: 1b
+									id: "waystones:sandy_waystone"
+								}
+							]
+						}
+					}
+					title: "路标石"
+					type: "item"
+				}
+			]
+			title: "&d传送 &a四处"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2D879A34A5788CCC"]
+			description: ["电缆只能延伸那么远,这意味着你最终会想要无线传输你的能源.\\n\\n有几种方法可以做到这一点!你可以使用来自模组&9Powah：能量 (Powah)&r的&a&a玩家供电仪&f&r来给你的物品栏中的物品充电.如果你想了解更多关于它如何工作,一定要查看&9Powah：能量 (Powah)&r的任务线!\\n\\n如果你想建立无线能源网络,进入模组&a&d通量网络 (Flux Networks)&f&r绝对是值得的.&e&a通量控制器&f&r可以用来连接到你的网络并无线给你的物品充电,甚至跨维度!&a&a通量接入点&f&r可以连接到你的发电机,允许你在任何地方放置&a&a通量接出点&f&r来接入那个能源."]
+			id: "7D12B3ECC3E3AC7B"
+			min_width: 350
+			rewards: [
+				{
+					id: "5EAF138F285E39E3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48CD5113435D21D5"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "74AD72BE7CA6FEA0"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "fluxnetworks:flux_plug"
+								}
+								{
+									Count: 1b
+									id: "fluxnetworks:flux_point"
+								}
+								{
+									Count: 1b
+									id: "powah:player_transmitter_starter"
+								}
+								{
+									Count: 1b
+									id: "fluxnetworks:flux_controller"
+								}
+							]
+						}
+					}
+					title: "无线能源方案"
+					type: "item"
+				}
+			]
+			title: "无线能源"
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2D879A34A5788CCC"]
+			description: ["有许多方法存储能源!\\n\\n&9Powah：能量 (Powah)&r提供使用&a&a能量单元&f&r的出色存储,这些可以升级,或者你总是可以选择使用&a&dRF工具 (RFTools)箱&f&r的多方块风格,使用&a能量单元&r!选择权在你.\\n\\n注意:你只需要制作其中一个物品来完成这个任务."]
+			id: "672134A1A620EEAB"
+			rewards: [
+				{
+					id: "18EEB670636B9671"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2061A5D3182DE1CE"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3C95552D03C16F3D"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "rftoolspower:dimensionalcell_simple"
+								}
+								{
+									Count: 1b
+									id: "enderio:basic_capacitor_bank"
+								}
+								{
+									Count: 1b
+									id: "rftoolspower:cell1"
+								}
+								{
+									Count: 1b
+									id: "powah:energy_cell_starter"
+								}
+								{
+									Count: 1b
+									id: "mekanism:basic_energy_cube"
+								}
+							]
+						}
+					}
+					title: "&a能量存储&f 方案"
+					type: "item"
+				}
+			]
+			title: "&a能量存储&f"
+			x: 15.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["681E89DB12A21A09"]
+			description: ["以超级强大而闻名,&2&d神秘农业 (Mystical Agriculture)&f&r允许你在游戏中种植几乎任何东西的作物.想种植钻石？种一个&a钻石种子&f!\\n\\n要了解更多关于这个模组的信息,查看&2&d神秘农业 (Mystical Agriculture)&f&r的任务线!"]
+			id: "427E7112ED0978FB"
+			rewards: [
+				{
+					id: "4C1E6FBDD27DF4EF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E1C0978EB897124"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "26A2FFCD2BC34175"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+			]
+			title: "&2&d神秘农业 (Mystical Agriculture)&f"
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["681E89DB12A21A09"]
+			description: ["想知道一个小秘密吗？\\n\\n如果你把面包放进熔炉烹饪,它会变成&2吐司&r.这是游戏初期的绝佳食物!\\n\\n现在它不再是秘密了."]
+			id: "2114BABF547A0E2A"
+			rewards: [
+				{
+					id: "6BC6FF38041DD59C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "194D8E694665B35A"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "08D68241A798A476"
+					item: "croptopia:toast"
+					type: "item"
+				}
+			]
+			title: "吐司"
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4E9229FBA875C0BE"]
+			description: [
+				"&a强化&f &d神化 (Apotheosis)&f&r 对《我的世界》中大量物品和系统进行了全面革新,带来更浓厚的RPG体验.\\n\\n首先您会注意到部分物品具有&d稀有度&r属性,这将赋予它们不同的数值或特殊能力.这些物品可能还带有&b&a空插槽&f&r,您可以通过&a锻造台&f镶嵌旅途中发现的&6宝石&r.\\n\\n关于&d神化 (Apotheosis)&f的更多信息,请查阅指南书&6&a阴影编年史&f&r."
+				""
+				""
+				"{image:atm:textures/questpics/gettingstarted/apoth_exampleitem.png width:170 height:86 align:1}"
+			]
+			id: "780DE5A24ED53F60"
+			rewards: [
+				{
+					id: "27BF0B80ADD17159"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "apotheosis:apoth_chronicle"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35C3A016DF3C9389"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B68EE62B54DDB37"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&d神化 (Apotheosis)&f"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/root"
+					criterion: ""
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "apotheosis:items/mythic_material"
+						}
+					}
+					id: "1FBEC3A36CAAA8EA"
+					title: "找到 &d&d神化 (Apotheosis)&f&r 附魔物品"
+					type: "advancement"
+				}
+			]
+			title: "找到 &d&d神化 (Apotheosis)&f&r 附魔物品"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4E9229FBA875C0BE"]
+			description: [
+				"&d铁魔咒与法术书&r 为《我的世界》注入经典RPG法术幻想!\\n\\n您将迎战&3死灵法师&r等更危险的生物,收集全新资源,最重要的是:&6施放强力法术&r!\\n\\n初期需要从战利品中随机寻找&b&a施法卷轴&f&r.这些卷轴是单次使用的施法物品,但可通过&2&a编写桌&f&r装入&d法术书&r实现无限次施放!\\n\\n当然,前提是您拥有足够的&9法力值&r."
+				""
+				""
+				""
+				""
+				"{image:atm:textures/questpics/gettingstarted/ironspells_example.png width:199 height:125 align:1}"
+			]
+			id: "58541EEDCB2C7CEE"
+			min_width: 350
+			rewards: [
+				{
+					id: "7C07DA5E6B18DF1F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A14755142DBFA79"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5A21FAE40A7E734E"
+					item: "irons_spellbooks:scroll"
+					match_nbt: false
+					title: "铁's &a施法卷轴&f"
+					type: "item"
+				}
+			]
+			title: "&d法术&r &a卷轴"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7975C7145572C438"]
+			description: ["探索是&eATM&r整合包的重要组成部分!\\n\\n通过大量冒险模组,你将邂逅众多新结构、生物、Boss,最重要的是:&c&l战&e&l&e&lo&a&lo&9&lt!"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:textures/entity_icon/horse/horse_chestnut.png"
+				}
+			}
+			id: "4E9229FBA875C0BE"
+			rewards: [
+				{
+					id: "7C5F26262FE9B032"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "03BCD8CA1FF84420"
+					title: "冒险时刻!"
+					type: "checkmark"
+				}
+			]
+			title: "&9探索之时!"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["681E89DB12A21A09"]
+			description: ["原版村民操作体验较差,交易轮换不易,职业处理有时也很麻烦.\\n\\n&a&a简易村民 (Easy Villagers)&f&r模组让这一切变得简单!首先,可通过潜行&a右击&f拾取村民,然后可轻松放置在世界中或该模组的特定方块内!\\n\\n在JEI中搜索&d@EasyVillagers&r查看模组提供的方块!"]
+			id: "28E60192912BEBAD"
+			rewards: [
+				{
+					id: "6502F8AB0033CC29"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7CCFFBC576CC4D3E"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7F265D92FDA70DFA"
+					item: "easy_villagers:villager"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a&a简易村民 (Easy Villagers)&f"
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2D879A34A5788CCC"]
+			description: ["从你的发电机传输能量可能是个好主意,但你怎么做呢？\\n\\n首先,你可以使用来自 &a管道模组 (Pipez)&r 模组的 &c&a能量管道&f&r,或者如果你已经开始使用那个模组,可以使用 &9Powah：能量 (Powah)&r 的 &c&a能量管道&f&r.\\n\\n或者如果你想要怀旧,这个整合包有 &e&d末影接口 (Ender IO)&f&r,你可以使用其中的 &e能量导管&f&r."]
+			id: "4869C413646CC4CC"
+			rewards: [
+				{
+					id: "583B550C6F1EDACC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "140701E3E5D975AF"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1960B985B54B9FBD"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "enderio:energy_conduit"
+								}
+								{
+									Count: 1b
+									id: "pipez:energy_pipe"
+								}
+								{
+									Count: 1b
+									id: "powah:energy_cable_starter"
+								}
+								{
+									Count: 1b
+									id: "mekanism:basic_universal_cable"
+								}
+							]
+						}
+					}
+					title: "基础能源线缆"
+					type: "item"
+				}
+			]
+			title: "能量管道"
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			description: ["一旦你收集了足够的 &a末影珍珠&f 和 &a烈焰粉&f,你可以前往主世界中的 &a末地传送门&f.\\n\\n为此,制作一些 &d末影之眼&f 并 &a右击&f 将它们扔向天空.这些会指向最近的 &a末地传送门&f 的方向.\\n\\n前往要塞,找到 &a末地传送门&f,并使用末影之眼完成框架以创建通往 &d&a结束&f&r 的传送门."]
+			hide_until_deps_visible: false
+			icon: "minecraft:end_portal_frame"
+			id: "61C49BC2B384FB80"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E92832FCABBF64B"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 10L
+					id: "2BF525CB7074AF2A"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:story/follow_ender_eye"
+					criterion: ""
+					icon: "minecraft:end_portal_frame"
+					id: "2014E320BFF51D62"
+					title: "&d寻找 &a要塞&f&r"
+					type: "advancement"
+				}
+			]
+			title: "&a寻找&r &d&a终末之地&f"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["61C49BC2B384FB80"]
+			description: ["在 &d&a结束&f&r 中,你会找到原版Minecraft的最终Boss:&5&a末影龙&f&r.\\n\\n在每个黑曜石柱的顶部,你会发现一个 &a末影水晶&f,它会治疗末影龙.确保先摧毁它们!它们也会造成大量伤害,所以确保保持一些距离!\\n\\n一旦击败它,一个 &d&a龙蛋&f&r 会在出口传送门顶部生成.它不能像普通方块那样挖掘,但会受到重力影响."]
+			hide_until_deps_visible: false
+			icon: "minecraft:dragon_head"
+			id: "6EE5BE5693E8ACE4"
+			rewards: [
+				{
+					id: "56A277BC5DE71CA9"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08DE61A4378573A1"
+					table_id: 5564196992594175882L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "minecraft:story/enter_the_end"
+					criterion: ""
+					id: "4E47E0E49057195E"
+					title: "&d前往 &a终末之地&f&r"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:end/root"
+					criterion: ""
+					icon: "minecraft:dragon_head"
+					id: "2F96969419E7C767"
+					title: "&a&5末地&f&r"
+					type: "advancement"
+				}
+				{
+					id: "3EC9DF0765694A7E"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+			]
+			title: "&5&a终末之地&f"
+			x: 19.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["76406EFFF8CBA6B4"]
+			description: ["这个任务只需要你制作一个钻石工具或护甲部件,但最好获得一套完整的!\\n\\n钻石工具具有高耐久度,护甲整体提供很好的保护.\\n\\n要制作游戏中更好的工具和护甲,你需要钻石物品作为基础!"]
+			id: "2EC9668ED4EA47CB"
+			rewards: [
+				{
+					id: "22A34BE659C7BC6D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B5B59A44117F6E4"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3209E46C9B05C163"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:diamond_sword"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_pickaxe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_axe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_shovel"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_chestplate"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_leggings"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_boots"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "&b钻石&r &a装备&r"
+					type: "item"
+				}
+			]
+			title: "&9&a整装待发&f"
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			description: ["在1.20版本中,创建下界合金工具和护甲的方式已经改变.你需要在堡垒内部的箱子中找到 &e下界合金 &a锻造模板&f&r.\\n\\n这些可以与一个 &c下界合金&r 锭和一个钻石工具或护甲在 &a&a锻造台&f&r 中结合,将其升级为 &c下界合金&r.\\n\\n提示:不要一次性用完所有模板!你可以使用配方来创建副本."]
+			id: "1E1EB7DC19DDCFB7"
+			rewards: [
+				{
+					id: "59B9C8F5AB1E300A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4338BE89D5F22F9B"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "363806ECF99CBE88"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "&e下界合金锻造模板&f"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2EC9668ED4EA47CB"
+				"1E1EB7DC19DDCFB7"
+				"5E799B92358A8732"
+			]
+			description: ["&d下界合金&r物品整体更优越,且不会在熔岩中燃烧!但即使穿着盔甲你仍会燃烧,请勿尝试.\\n\\n这些物品可用于制作游戏中最顶级的工具和盔甲."]
+			id: "0F026D5A17CCCF51"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "29C76CDC2D4EE385"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+				{
+					id: "45F5DBB95E35764C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "0AFA64F1025569A2"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:netherite_sword"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_pickaxe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_shovel"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_axe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_chestplate"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_leggings"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_boots"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "&d下界合金&r &a装备&r"
+					type: "item"
+				}
+			]
+			title: "&d下界合金&r &a工具与盔甲"
+			x: 10.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["051E0C85E7B71CE0"]
+			description: ["&2考古学&r是MC v1.20的全新功能,允许玩家在&a可疑的&r方块如沙子和沙砾中找到物品.\\n\\n这些方块可以在各种结构中找到,如暖水&a海底废墟&f、&a沙漠神殿&f、沙漠水井和全新的&e古迹废墟&r.\\n\\n要从可疑方块中揭露物品,你需要制作一个&a刷子&r来刷掉方块以揭示物品."]
+			hide_dependency_lines: true
+			hide_until_deps_visible: false
+			id: "3ADCAD65EA6900BA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E0E59B27422F16E"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+				{
+					id: "122D5ED8BE887D6A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1993EF1788F53759"
+					item: {
+						Count: 1
+						id: "minecraft:brush"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&2考古学&r!"
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			description: ["在&c下界&r中,你会遇到&e&a远古残骸&f&r.这可以被熔炼成碎片,然后与金结合来制作&e&a下界合金锭堆&f&r,这是一种用于制作游戏中一些最强工具和盔甲的终局金属."]
+			id: "5E799B92358A8732"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3AA95C89CCD4545E"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "43762D6B09E48291"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+				{
+					id: "4346DAC18183627E"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			title: "&d&a古代金属&f"
+			x: 13.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5CF320E9C4C1B1E1"]
+			description: ["这个生物群系在荒野更新中被引入!\\n\\n小心!你可能会意外召唤一个新朋友.\\n\\n附注 - 他不友好."]
+			hide_dependency_lines: true
+			id: "6EDAB29FBD3C60A3"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					biome: "minecraft:deep_dark"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "minecraft:block/sculk_shrieker_can_summon_inner_top"
+						}
+					}
+					id: "1D48B6FC70F5C745"
+					title: "&6探索&r &d&a深暗之域&f&r!"
+					type: "biome"
+				}
+			]
+			title: "&e访问&r &d&a深暗之域&f&r!"
+			x: 16.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"0F026D5A17CCCF51"
+				"78DDD2CA8E7E2507"
+				"1FD4C32B3937E1C7"
+			]
+			description: ["&eAllthemodium金属 (Allthemodium)&r物品开启你成为超强的旅程!\\n\\n首先,所有工具和盔甲物品都是&d不可破坏的&r,意味着无需担心它们损坏或修复!\\n\\n这些工具也非常快,并且具有高基础伤害,能造成强力打击."]
+			id: "4E178CCAC7F85F54"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5FA13C02E33371F1"
+					table_id: 7025454341029952768L
+					type: "loot"
+				}
+				{
+					id: "69F8DF0EE9D6D751"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0CE818D1D451E7C4"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_boots"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_leggings"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_chestplate"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_helmet"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_sword"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_pickaxe"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_axe"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_shovel"
+								}
+							]
+						}
+					}
+					title: "&6Allthemodium金属 (Allthemodium)工具与盔甲&r"
+					type: "item"
+				}
+			]
+			title: "&eAllthemodium金属 (Allthemodium)&r &d工具和盔甲"
+			x: 10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3ADCAD65EA6900BA"]
+			description: ["要制作&eAllthemodium金属 (Allthemodium)&r工具和盔甲,你需要找到&eAllthemodium金属 (Allthemodium) &a锻造模板&f&r.\\n\\n这可以通过在&d古城&r中刷&a可疑的粘土&r来找到."]
+			id: "78DDD2CA8E7E2507"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E97ECDECA567F5A"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+				{
+					id: "004934D0BB0CA78C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "19266B8811F0A712"
+					item: "allthemodium:allthemodium_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "&eAllthemodium金属 (Allthemodium) &a锻造模板&f"
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3ADCAD65EA6900BA"]
+			description: ["&a&a锻造模板&f&r是用于为你的盔甲添加纹饰的全新物品!这可以在&a锻造台&f中进行.\\n\\n虽然它们有配方,但大多数纹饰是从战利品箱或考古挖掘中稀有的发现.一旦你找到一个,你可以使用配方来复制模板以制作更多!"]
+			id: "7741905EA8380B25"
+			rewards: [
+				{
+					id: "78458A2A58EEEAAF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B9B88680EA3D6F4"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1693B07767081FB3"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:trim_templates"
+						}
+					}
+					title: "饰纹模板"
+					type: "item"
+				}
+			]
+			title: "&d&a护甲夹板&f"
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3ADCAD65EA6900BA"]
+			description: ["要找到这个蛋,你需要在暖水&a海底废墟&f中刷掉&a可疑的沙子&r.\\n\\n你可以将蛋放置在世界中,它会慢慢孵化成&d嗅探兽幼崽&r.这通常需要大约20分钟孵化,但如果放在苔藓方块上,可以加倍孵化速度,只需10分钟孵化.\\n\\n嗅探兽幼崽最终会长成成年&d嗅探兽&r,当它们在可以挖掘的方块上徘徊时,能嗅出物品如&2火把花种子&r或&2瓶子草荚果&r.\\n\\n你可以使用火把花来繁殖两只成年嗅探兽."]
+			id: "72989212DD45DC10"
+			rewards: [
+				{
+					id: "2071EEC4C3305EC6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A8D767945327347"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "heart"
+			subtitle: "Scruff McGruff的远房表亲"
+			tasks: [
+				{
+					id: "070A5475DB3F6E6C"
+					item: "minecraft:sniffer_egg"
+					type: "item"
+				}
+			]
+			title: "&a嗅探兽&r"
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6EDAB29FBD3C60A3"]
+			description: ["&d监守者&r可以通过触发一个靠近&3&a幽匿尖啸体&f&r的&5&a潜声传感器&f&r来召唤,该传感器至少&a可用 3 次&f.\\n\\n有趣的事实:&a看守兽&f是盲的!它只能通过听到你来找到你,所以要么飞行要么潜行!\\n\\n提示:无论你使用远程还是近战攻击,因为它会找到你.而且它会打你.如果你走得太远,它会钻入地下并在你旁边出现!祝你好运 :D"]
+			hide_until_deps_visible: false
+			id: "6D09511D64DDC282"
+			rewards: [
+				{
+					id: "7949A3E032C67EB5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31A8DCBFC72CA085"
+					table_id: 5564196992594175882L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "minecraft:warden"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ftbchunks:textures/faces/minecraft/warden.png"
+						}
+					}
+					id: "6CAD0E4CF3577BEB"
+					title: "&5击杀&a看守兽&f&r"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&5杀死 &a看守兽&f"
+			x: 19.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"6EDAB29FBD3C60A3"
+				"5E799B92358A8732"
+			]
+			description: ["&e全合金&r是ATM包中最强的金属之一.然而,在主世界找到这种矿石极其罕见.\\n\\n你只能在&d&a深暗之域&f&r生物群系的墙壁和天花板上找到它.这种矿石需要下界合金等级或更高的镐来挖掘.\\n\\n提示:在&a挖矿维度&f中,这种矿石要常见得多."]
+			id: "1FD4C32B3937E1C7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2CD0D7A5833ACDD9"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+				{
+					id: "01F45EB4D3DB2A93"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4F5479637B945F88"
+					item: "allthemodium:raw_allthemodium"
+					type: "item"
+				}
+			]
+			title: "&aATM矿石&f"
+			x: 13.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4A4C71C43519D5FE"]
+			description: ["&5凋灵&r是Minecraft中最难击杀的Boss之一.主要是因为它会飞.还会爆炸.而且速度很快.你懂的.\\n\\n要召唤它,放置4个&a灵魂沙&f成T字形.在T的顶部放置3个&a凋灵骷髅头颅&f,&5凋灵&r就会生成.\\n\\n提示:它会爆炸.经常爆炸.别在你的基地附近做这个."]
+			hide_dependency_lines: false
+			hide_until_deps_visible: false
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:textures/entity_icon/wither/wither_invulnerable.png"
+				}
+			}
+			id: "69A517AB8A801939"
+			rewards: [
+				{
+					id: "1C1320B4266DCB86"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06D66F00886663C4"
+					table_id: 5564196992594175882L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "minecraft:textures/entity_icon/wither/wither_invulnerable.png"
+						}
+					}
+					id: "76C41881A02F2098"
+					title: "&6击杀&r &5凋灵&r"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e击杀&r &5凋灵&f"
+			x: 19.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2AEBE3F28996A6ED"]
+			description: ["&a增强&r是熔炉的升级,可以改变或提升熔炉的功能.\\n\\n- 高炉化:将熔炉转换为只允许高炉配方\\n\\n- 烟熏:将熔炉转换为只允许烟熏配方\\n\\n- 工厂化:将熔炉转换为使用能量而非燃料,并将其升级为工厂,允许同时熔炼多个物品.这会根据熔炉的等级而增加.\\n \\n - 速度:加倍熔炉的速度,但消耗双倍燃料.\\n\\n- &a燃料效率&f: 每单位燃料熔炼的物品数量加倍,但速度降低25%."]
+			id: "7EC01E7DB045DB05"
+			min_width: 350
+			optional: true
+			rewards: [
+				{
+					id: "535A39E4C6E7F4AD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3BEA6C6A41D5ABEA"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_blasting"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_smoking"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_factory"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_speed"
+								}
+								{
+									Count: 1b
+									id: "ironfurnaces:augment_fuel"
+								}
+							]
+						}
+					}
+					title: "熔炉&a增强装置&r"
+					type: "item"
+				}
+			]
+			title: "熔炉 &a增强&f"
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["681E89DB12A21A09"]
+			description: ["如果使用种子种植钻石不是你的菜,&e&d资源蜜蜂 (Productive Bees)&f&r添加了新的蜜蜂来满足你所有的资源需求.\\n\\n你可能会在冒险时发现一些飞行的蜜蜂!要开始使用这个模组,请务必查看&e资源蜜蜂 (Productive Bees)&r的任务线!"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "productivebees:textures/item/all_bees.png"
+				}
+			}
+			id: "086A3E80E57D46BE"
+			rewards: [
+				{
+					id: "48D2664438A581AB"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "206DD38C65ABF884"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "60FF61DC3AA3A12E"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:honeycomb"
+								}
+								{
+									Count: 1b
+									id: "minecraft:honey_bottle"
+								}
+							]
+						}
+					}
+					title: "蜂蜜"
+					type: "item"
+				}
+				{
+					id: "2DE41EE12F6432B5"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:hives"
+						}
+					}
+					title: "蜂箱"
+					type: "item"
+				}
+			]
+			title: "&e&d资源蜜蜂 (Productive Bees)&f"
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2D879A34A5788CCC"]
+			description: ["钻石还允许我们创建一些酷炫的小工具,通过模组&a&d建筑小帮手 (Building Gadgets 2)&f&r来帮助我们建造.\\n\\n这些是帮助你建造更大基地或使用&a破坏小帮手&f清理空间的绝佳工具."]
+			id: "7A514E27E1A7FE32"
+			optional: true
+			rewards: [
+				{
+					id: "71D231672C274C17"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D44B1DE7B009082"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "47A1F59A538E3C4B"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "buildinggadgets2:gadget_building"
+								}
+								{
+									Count: 1b
+									id: "buildinggadgets2:gadget_exchanging"
+								}
+								{
+									Count: 1b
+									id: "buildinggadgets2:gadget_copy_paste"
+									tag: { }
+								}
+								{
+									Count: 1b
+									id: "buildinggadgets2:gadget_cut_paste"
+									tag: {
+										pastereplace: 1b
+									}
+								}
+								{
+									Count: 1b
+									id: "buildinggadgets2:gadget_destruction"
+								}
+							]
+						}
+					}
+					match_nbt: false
+					title: "&d建筑小帮手 (Building Gadgets 2)&f"
+					type: "item"
+				}
+			]
+			title: "&a&d建筑小帮手 (Building Gadgets 2)&f"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			description: ["要召唤&a下界&f的Boss,我们需要先收集一些物品.\\n\\n我们需要至少获得3个&5&a凋灵骷髅头颅&f&r.这些是通过击杀&7&a凋灵骷髅&f&r的稀有掉落物,或者可以用更常见的掉落物&3&a凋灵骷髅头颅碎片&f&r合成.\\n\\n你还需要至少4块&a灵魂沙&f,可能还需要一些相当好的盔甲."]
+			hide_until_deps_visible: false
+			icon: "minecraft:wither_skeleton_skull"
+			id: "4A4C71C43519D5FE"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 3L
+					id: "178C4C3288503A66"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "14C0350713AC4214"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+			]
+			title: "&5凋灵骷髅头颅&f"
+			x: 16.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4E9229FBA875C0BE"]
+			description: ["我们都喜欢掠夺,而&dLootr箱子&r正好帮助我们做到这一点.\\n\\n这些战利品箱子有每玩家的战利品,意思是你和你的朋友可以掠夺它们而不会互相偷窃战利品!\\n\\n你还会在里面找到名为&e&d奇异饰品&f&r的稀有物品,这些可以放在你的&bCurios&r槽位中获得独特效果或能力!\\n\\n提示:你可以通过潜行时挖掘来破坏一个Lootr箱子!"]
+			icon: "lootr:lootr_chest"
+			id: "5B95C5B5B3A9CB2E"
+			rewards: [
+				{
+					id: "29ECF9DB6CC61534"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AC7559ACB3E63E0"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7DD48BFCA238430A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "artifacts:artifacts"
+						}
+					}
+					title: "&d奇异饰品&f"
+					type: "item"
+				}
+			]
+			title: "&d&a战利品箱子&f"
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["76406EFFF8CBA6B4"]
+			description: [
+				"既然已获得&b钻石&r,现在可以创建通往&d&d暮色森林 (Twilight Forest)&f&r维度的传送门!\\n\\n建造2x2的水池,边缘用花朵围绕.完成后投入钻石即可激活传送门!\\n\\n了解更多模组内容,请查看&d&d暮色森林 (Twilight Forest)&f&r任务线!"
+				""
+				"{image:atm:textures/questpics/gettingstarted/twilight_portal.png width:241 height:180 align:1}"
+			]
+			id: "23CA641A3D3BE22F"
+			min_width: 300
+			rewards: [
+				{
+					id: "61AB892E58B3E5AE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					dimension: "twilightforest:twilight_forest"
+					id: "082FD4018EA92767"
+					title: "&d&d暮色森林 (Twilight Forest)&f&r"
+					type: "dimension"
+				}
+			]
+			title: "&d&d暮色森林 (Twilight Forest)&f"
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0F3D51FFD2FE8DCB"]
+			description: [
+				"当您探索过&a下界&f,获取&a烈焰棒&f和若干&a末影珍珠&f后,便可制作&d矿石透视药水&r.\\n\\n此药水可赋予特定矿石X射线视觉!首先需要制作&a研钵&f,将&a末影珍珠&f研磨成&a末影粉尘&f.\\n\\n将&a研钵和研杵&f与&a末影粉尘&f及目标金属锭混合,可制成可熔炼粉末,用于酿造矿石透视药水."
+				""
+				"{@pagebreak}"
+				""
+				"此为制作&a铁粉&f的示例."
+				""
+				"{image:atm:textures/questpics/gettingstarted/iron_powder.png width:217 height:69 align:1}"
+				""
+				"通过&a酿造&f将煅烧粉末加入平凡药水来制作矿石透视药水"
+				""
+				"{image:atm:textures/questpics/gettingstarted/iron_potions.png width:217 height:105 align:1}"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "potionsmaster:allthemodium_sight"
+				}
+			}
+			id: "732A45CE74B8971C"
+			min_width: 300
+			rewards: [
+				{
+					id: "126C7766C2476F51"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46C6CE411021BEEC"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "28D8E7A8C2004419"
+					item: "potionsmaster:tile_mortar"
+					type: "item"
+				}
+				{
+					id: "294687FFA242DA9C"
+					item: "potionsmaster:pestle"
+					type: "item"
+				}
+				{
+					id: "7CD4EE36E1614FEC"
+					item: "potionsmaster:ender_powder"
+					type: "item"
+				}
+				{
+					id: "07E0A5D3F4546624"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "potionsmaster:coal_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:diamond_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:emerald_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:gold_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:iron_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:lapis_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:redstone_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:uranium_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:platinum_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:allthemodium_powder"
+								}
+								{
+									Count: 1b
+									id: "potionsmaster:netherite_powder"
+								}
+							]
+						}
+					}
+					title: "矿石粉末"
+					type: "item"
+				}
+			]
+			title: "&d矿石视野药水"
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1FD4C32B3937E1C7"]
+			description: ["&eAllthemodium金属 (Allthemodium)&r允许制作&d&a传送基座&f&r前往三个新维度:&a采矿维度&f、异界与超越之境.\\n\\n前往&a采矿维度&f需在主世界放置&a传送基座&f并空手潜行&a右击&f,双手必须为空.\\n\\n前往异界需在下界放置&a传送基座&f并空手潜行&a右击&f.\\n\\n前往超越之境需在末地放置&a传送基座&f并空手潜行&a右击&f."]
+			id: "7B74D36B9C69B63E"
+			rewards: [
+				{
+					id: "4E0E7E5434500C8F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F283B11A18641D8"
+					table_id: 5564196992594175882L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "016C79FEE71EC9FE"
+					item: "allthemodium:teleport_pad"
+					type: "item"
+				}
+			]
+			title: "&e&a传送基座&f"
+			x: 13.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7B74D36B9C69B63E"]
+			description: ["&a挖矿维度&r 是采矿的好地方.谁知道呢？\\n\\n这是一个平坦的世界,有几层深.在这里,你可以找到各种矿石,包括主世界、下界和末地的矿石,都在一个地方.\\n\\n注意:振金和难得素矿石无法在这里找到."]
+			icon: "allthemodium:alloy_pick"
+			id: "3FDB414F277C8BC1"
+			rewards: [
+				{
+					id: "08BF439E888E659B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "allthemodium:mining"
+					id: "3632A1D25278EEC4"
+					title: "&a访问&r &d采矿&r &a维度&r"
+					type: "dimension"
+				}
+			]
+			title: "&a挖矿维度&f"
+			x: 14.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["7B74D36B9C69B63E"]
+			description: ["&d异界&r 是几个地牢的家园,里面装满了战利品和刷怪笼.你还可以找到ATM包的首领,&5猪灵王&r.祝你好运击败这家伙!"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "allthemodium:item/piglich_heart"
+				}
+			}
+			id: "515E7703BA1F55FB"
+			rewards: [
+				{
+					id: "7F3E7C67AB056EAA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "allthemodium:the_other"
+					id: "3472C376356CADEE"
+					type: "dimension"
+				}
+			]
+			title: "&a异界维度&f"
+			x: 12.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["7B74D36B9C69B63E"]
+			description: ["位于 &a末地&f 边缘之外的是超越维度,对于那些想要大量清晰区域工作的建造者来说,这是一个完全不可避免的空间.\\n\\n类似于主世界->下界,&a末地&f->超越维度 的方块比例为1:50."]
+			icon: "voidtotem:totem_of_void_undying"
+			id: "4D160570DC0C8898"
+			rewards: [
+				{
+					id: "4D320FE983E58193"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "allthemodium:the_beyond"
+					id: "3F76760927159DF0"
+					type: "dimension"
+				}
+			]
+			title: "&a超越维度&f"
+			x: 13.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["4E178CCAC7F85F54"]
+			description: ["一旦你有一些 &eAllthemodium金属 (Allthemodium)&r,下一个升级需要 &d振金&r.\\n\\n你可以在 &a下界&f Y64以上,在任何生物群系的天花板和墙壁上找到这种稀有矿石.\\n\\n你也可以在异界的任何生物群系中,Y0到Y40之间,沿着洞穴墙壁和天花板找到它.\\n\\n注意:&a矿石&f 只会暴露在空气中被发现!"]
+			id: "56A5C102BDD74ED8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2F60D92333BD6A57"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+				{
+					id: "7D418AF91CB716B9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "6F222A2906776DFE"
+					item: "allthemodium:raw_vibranium"
+					type: "item"
+				}
+			]
+			title: "&a振金矿石&f"
+			x: 9.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4E178CCAC7F85F54"]
+			description: ["振金的东西很酷,但你可以做得更好.\\n\\n下一个升级需要 &d难得素矿石&r,这是一种极其稀有的矿石,只能在 &a末地&f 的高地生物群系中找到."]
+			id: "17FCF0E1AA82E296"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4BF82D303CC74EE1"
+					table_id: 5564196992594175882L
+					type: "loot"
+				}
+				{
+					id: "1286386E3AF87098"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2D04277650830C69"
+					item: "allthemodium:raw_unobtainium"
+					type: "item"
+				}
+			]
+			title: "&d&a难得素矿石&f"
+			x: 10.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4E178CCAC7F85F54"]
+			description: ["要升级一个 &eAllthemodium金属 (Allthemodium)&r 工具或盔甲部件,你需要为它们获取全新的 &a&a锻造模板&f&r.\\n\\n&d振金&r &a锻造模板&f 可以在 &a下界&f 的 &5堡垒&r 中找到.寻找 &a可疑的 &a灵魂沙&f&r 并刷出模板!\\n\\n对于 &d难得素矿石&r &a锻造模板&f,你需要前往 &d异界&r.找到地牢并前往图书馆.在这里,你会发现有几率包含模板的战利品箱."]
+			id: "4C2E9478545AAB38"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "17826C2D2F6A4488"
+					table_id: 5564196992594175882L
+					type: "loot"
+				}
+				{
+					id: "3DC03EDFFE7D7305"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "15A688893DFADCBC"
+					item: "allthemodium:vibranium_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "534DF8CF9B8A0012"
+					item: "allthemodium:unobtainium_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "&d升级Allthemodium金属 (Allthemodium)&f"
+			x: 11.5d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"69A517AB8A801939"
+				"6D09511D64DDC282"
+				"6EE5BE5693E8ACE4"
+				"2D879A34A5788CCC"
+			]
+			description: ["一旦你击败了MC的主要首领,创建了一些基本力量,并希望找到一些 &eAllthemodium金属 (Allthemodium)&r,是时候迈出旅程的下一步了."]
+			icon: "allthetweaks:atm_star"
+			id: "585502BC014E420F"
+			rewards: [
+				{
+					id: "50EF2FE79AC5FB74"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "pentagon"
+			size: 3.0d
+			subtitle: "解锁第二章"
+			tasks: [
+				{
+					id: "4EBF6B68ED8C9B40"
+					title: "&6前往&aATM之星&f&r!"
+					type: "checkmark"
+				}
+			]
+			title: "&e前往&aATM之星&f&r!"
+			x: 22.5d
+			y: 7.5d
+		}
+		{
+			can_repeat: false
+			description: [
+				"此任务由 &eATM团队&r 或 &2社区贡献者&r 创作,用于ATM整合包."
+				"由于所有 &eATM&r 整合包均根据 &e保留所有权利&r 许可,未经明确许可,此任务不得用于任何非 &eATM团队&r 发布的公共整合包."
+				""
+				""
+				""
+				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "48EAD15A211C3087"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "20D6D248995ED9EB"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+				{
+					id: "493C6AAD521D5A1E"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+			]
+			x: -5.0d
+			y: 3.0d
+		}
+	]
+	title: "&a第一章&r：&b开端"
+}

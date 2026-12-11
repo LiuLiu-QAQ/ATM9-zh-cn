@@ -1,0 +1,1517 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: "752CDE464613A1ED"
+	icon: "cataclysm:the_incinerator"
+	id: "59395B6806F2A98A"
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["689F32883C4E9502"]
+			description: ["并非所有灾厄地牢都像金字塔那样易于发现,特殊的指引之眼将助您定位.每种异色之眼会引导至对应建筑群,且不必担心损毁——其耐久极为罕见."]
+			id: "18EB86F91CBBCCC6"
+			rewards: [
+				{
+					count: 3
+					id: "4212990D5B6F9247"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "648E89CEF275D455"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+			]
+			title: "洞察之眼!"
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["&4&a机械之眼&f&r将指引您前往&4远古工厂&r挑战&4&a先驱者&f"]
+			id: "775AB10F8196F27B"
+			rewards: [
+				{
+					id: "2891A088FD613B60"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_regeneration"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "23B2C8BA85A59929"
+					item: "cataclysm:mech_eye"
+					type: "item"
+				}
+			]
+			title: "&4&a机械之眼&f"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["&b&a火焰之眼&f&r将指引您前往&b燃烧竞技场&r挑战&b伊格尼斯"]
+			id: "43A5B83862D9E94C"
+			rewards: [
+				{
+					id: "579ED982EEBD8D8B"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_strength"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3A18B988A59BE186"
+					item: "cataclysm:flame_eye"
+					type: "item"
+				}
+			]
+			title: "&b&a火焰之眼&f"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["&d&a虚空之眼&f&r将指引您前往&d荒芜要塞&r挑战&d&a末影守卫&f"]
+			id: "62C32905C33E2D88"
+			rewards: [
+				{
+					id: "3587D800DDF74D5C"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_slow_falling"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "41D397FD467CCBD1"
+					item: "cataclysm:void_eye"
+					type: "item"
+				}
+			]
+			title: "&d&a虚空之眼&f"
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["&c&a恶兽之眼&f&r将指引您前往&c灵魂铁匠铺&r挑战&c下界合金巨怪"]
+			id: "7C848C7011726470"
+			rewards: [
+				{
+					id: "0A9E745422DB3BE6"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_fire_resistance"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "40208E5FC2BBFAEA"
+					item: "cataclysm:monstrous_eye"
+					type: "item"
+				}
+			]
+			title: "&c&a恶兽之眼&f"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["&5&a深渊之眼&f&r将指引您前往&5&a沉没之城&f&r挑战&5利维坦"]
+			id: "3E8C7D92F99496BE"
+			rewards: [
+				{
+					id: "7DA676C4472E397D"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_water_breathing"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E1B52E024B7A6F8"
+					item: "cataclysm:abyss_eye"
+					type: "item"
+				}
+			]
+			title: "&5深渊之眼"
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["&e&a沙漠之眼&f&r将指引您前往&e&a诅咒金字塔&f&r挑战&e&a远古遗魂&f"]
+			id: "2542D8A6894816C6"
+			rewards: [
+				{
+					id: "7CD940DCF052F4C4"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_swiftness"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7C31D3E8DF8C47C5"
+					item: "cataclysm:desert_eye"
+					type: "item"
+				}
+			]
+			title: "&e&a沙漠之眼&f"
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["689F32883C4E9502"]
+			description: ["&a此维度&f以猪灵、烈焰人与凋灵骷髅闻名,如今更添两位劲敌供您挑战!"]
+			icon: "minecraft:netherrack"
+			id: "565376084F05ED6E"
+			rewards: [
+				{
+					id: "5549E168BE8B4485"
+					type: "xp"
+					xp: 2
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "0B67D1F6E147566B"
+					type: "dimension"
+				}
+			]
+			title: "&4下界&r:双雄之地"
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["689F32883C4E9502"]
+			description: ["难道还需要向您解释&2主世界&r？"]
+			icon: "minecraft:grass_block"
+			id: "0496E8E786262464"
+			rewards: [
+				{
+					id: "4906AE0DC2D9A5FC"
+					type: "xp"
+					xp: 1
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					id: "0F998B5ABA5A3DE8"
+					type: "dimension"
+				}
+			]
+			title: "&2主世界&r:三巨头之境"
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["689F32883C4E9502"]
+			description: ["&5末地&r的荒芜废土迎来新住民.当然&a末影龙&f除外."]
+			icon: "minecraft:end_stone"
+			id: "392EAE8BE71510C1"
+			rewards: [
+				{
+					id: "696BE7282379FD54"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "580603D270DF4193"
+					type: "dimension"
+				}
+			]
+			title: "&5末地&r:孤王领域"
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1C5EA7D62BAF2108"]
+			description: ["&5&a利维坦&f&r乃深海恐惧之源.它拥有12000颗心值的生命、利齿与强韧触手,可撕咬目标、触手重击,或将目标禁锢后喷射哥斯拉式射线.半血后射线使用更频繁且危险,会环绕周身散射并随机口吐光束.成功击杀后将获得潮汐之爪、深渊蛋,并可能掉落音乐唱片:无尽风暴."]
+			icon: "cataclysm:music_disc_the_leviathan"
+			id: "746DE905D45A396C"
+			rewards: [
+				{
+					id: "3BDD5292CD16B0DA"
+					item: "cataclysm:music_disc_the_leviathan"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "043F030DD013235B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&5&a利维坦&f"
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7AED8FD7FB023AD8"]
+			description: ["&4&a先驱者&f&r的力量源自&a下界之星&f.它会盘旋发射&a凋灵飞弹&f施加凋零效果,亦可使用激光枪、加特林射线及巨口光束.虽拥有7800心值生命,但红石驱动的EMP装置可重创其周围机械.击败后将掉落凋灵合金块,并可能获得音乐唱片:怪物之战."]
+			icon: "cataclysm:music_disc_the_harbinger"
+			id: "17CA9D80D8EC3EF7"
+			rewards: [
+				{
+					id: "65320376D49EF1C3"
+					item: "cataclysm:music_disc_the_harbinger"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "212643C57CFE4F25"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&4&a先驱者&f"
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0B7F2B63D867D221"]
+			description: ["&e远古沙灵&f是沙域之主,拥有4000点生命值,具备多种攻击方式:利爪挥击、震地攻击、制造将玩家卷至高空的沙暴,还会发起冲锋并用全身重量猛击.其攻击模式在整个战斗过程中保持不变,需注意&e沙灵仆从&r的粘附攻击.击败后会掉落其头颅、瓶装沙暴,并有概率获得专属音乐唱片《统治之沙》."]
+			icon: "cataclysm:music_disc_ancient_remnant"
+			id: "33B1D3FD4C0B5514"
+			rewards: [
+				{
+					id: "68EA8EA231B394B6"
+					item: "cataclysm:music_disc_ancient_remnant"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ancient_remnant"
+					id: "331CDAB944917322"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&e远古沙灵&f"
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0F8F0F7880235BA2"]
+			description: ["&c&a下界合金巨兽&f&r如其名所示,是由下界合金与熔岩构成的巨兽,拥有15000点生命值.攻击方式较为单一:近身时重踏地面,远距离则喷射熔岩(会生成熔岩源方块).仅有一个阶段,略显单调.击败后掉落&a炼狱锻锤&f、&a恶兽犄角&f,并有几率获得音乐唱片:vs泰坦."]
+			icon: "cataclysm:music_disc_netherite_monstrosity"
+			id: "53154550397E9704"
+			rewards: [
+				{
+					id: "69D3447996CBCB78"
+					item: "cataclysm:music_disc_netherite_monstrosity"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:netherite_monstrosity"
+					id: "1FFD677F6F52F10B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&c&a下界合金巨兽&f"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7F4963FCAE5337EC"]
+			description: ["在烈焰祭坛使用&a炽燃余烬&f后将召唤&b炽炎战神&r.其拥有6750点生命值,手持巨剑与盾牌.盾牌可格挡伤害,巨剑刺中会使你无法移动(仅能攻击).它还会猛扑或投掷火球.生命值减半后进入第二阶段:全身变为&a淡蓝色&f,剑盾攻击方式大幅增强,且对你造成的伤害均会转化为自身治疗.击败后掉落1个炽炎矿(可锻造其武器仿制品),并有几率获得音乐唱片:烈焰神谕."]
+			icon: "cataclysm:music_disc_ignis"
+			id: "7D57A14810BC0CBE"
+			rewards: [
+				{
+					id: "1A37B0DA71EDFFBD"
+					item: "cataclysm:music_disc_ignis"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ignis"
+					id: "5A6C5151B3A21A3E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&b炽炎战神"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21A0FD474FBB49F7"]
+			description: ["&d&a末影守卫&f&r是由末地石、紫珀块与黑曜石构成的庞然巨物,拥有4995点生命值,分两阶段.第一阶段会进行拳击、冲刺、发射潜影贝导弹、用&a虚空符文&f轰击并造成眩晕连击.生命值减半时头盔碎裂露出真容,进入第二阶段:先震碎竞技场地板显露下层空间,随后在将你拉近的同时使用原有招式(注意:其免疫箭矢,请备好利剑!).击败后掉落&a守卫者护手&f,并有几率获得音乐唱片:位阶l."]
+			icon: "cataclysm:music_disc_ender_guardian"
+			id: "2B115519A21F9CB7"
+			rewards: [
+				{
+					id: "0A022A5C1627FD66"
+					item: "cataclysm:music_disc_ender_guardian"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ender_guardian"
+					id: "56CD54E84D962527"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&d&a末影守卫&f"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["565376084F05ED6E"]
+			description: ["&c&a生物灵魂&f熔炉&r坐落于&a下界&f&r.切勿误认为堡垒废墟——此地凶险百倍.此处可寻获下界合金及&c&a下界合金巨兽&f&r.无需任何激活条件,你的现身即是战书."]
+			icon: "minecraft:polished_blackstone_bricks"
+			id: "0F8F0F7880235BA2"
+			rewards: [
+				{
+					count: 3
+					id: "6F6DE8F3A7C4AAD2"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7EDD3301703FD7E5"
+					structure: "cataclysm:soul_black_smith"
+					type: "structure"
+				}
+			]
+			title: "&c灵魂熔炉&r:&c&a下界合金巨兽&f巢穴"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["565376084F05ED6E"]
+			description: ["不必担心误认成堡垒——&b焚焰斗技场&r除&b&a燃魂&f&r与烈焰祭坛外空无一物.击杀&b&a燃魂&f&r可获得..."]
+			icon: "minecraft:nether_bricks"
+			id: "50C9CB8FB16E453D"
+			rewards: [
+				{
+					count: 3
+					id: "0CE0C5ABCDC10CD2"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "28EA523F9834EB02"
+					structure: "cataclysm:burning_arena"
+					type: "structure"
+				}
+			]
+			title: "&b焚焰斗技场&r:&b炽炎战神&r巢穴"
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["392EAE8BE71510C1"]
+			description: ["这座&d荒芜城堡&r为荒凉的&5末地&r增添了新的建筑.不必担心——它坐落在地面上!其中可见&d末影螳螂&r、&d末影傀儡&f以及虚空祭坛.幸运的是,召唤&d末影守卫&f无需献祭任何物品,只需抵达虚空祭坛即可."]
+			icon: "minecraft:purpur_block"
+			id: "21A0FD474FBB49F7"
+			rewards: [
+				{
+					count: 3
+					id: "4A35B50EB4F8A550"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "20930238A87763FA"
+					structure: "cataclysm:ruined_citadel"
+					type: "structure"
+				}
+			]
+			title: "&d荒芜城堡&r:&d末影守卫&f的巢穴"
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0496E8E786262464"]
+			description: ["&e这座&a诅咒金字塔&f&r生成于沙漠中,其庞大的金字塔结构和入口处的巨型立柱令人难以忽视.内部布满陷阱、尸壳战利品!抵达底层后,你将遭遇大量&e骷髅守卫&r和沉睡的巨人.唤醒它需要..."]
+			icon: "minecraft:sandstone"
+			id: "70CDA5F1593DB4B2"
+			rewards: [
+				{
+					count: 3
+					id: "1782568B675839C9"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "397BEEBF069AE7BF"
+					structure: "cataclysm:cursed_pyramid"
+					type: "structure"
+				}
+			]
+			title: "&e&a诅咒金字塔&f&r:&e&a远古遗魂&f的巢穴"
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0496E8E786262464"]
+			description: ["&5这座&a沉没之城&f&r是囚禁&5深潜者&r、&5珊瑚巨像&r和&5&a利维坦&f&r的地牢.它生成于...没错,就在海洋中.整座建筑由&a石砖&f构成,规模宏大.突破防御后,你将见到深渊祭坛,由此开启..."]
+			icon: "minecraft:stone_bricks"
+			id: "45FBEABEBA7CC09E"
+			rewards: [
+				{
+					count: 3
+					id: "2F3B0C7B10ACE0A6"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "78AFAE165BEF2155"
+					structure: "cataclysm:sunken_city"
+					type: "structure"
+				}
+			]
+			title: "&5&a沉没之城&f&r:&5&a利维坦&f的巢穴"
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0496E8E786262464"]
+			description: ["&4&a远古木工厂&f&r深藏于主世界&2&a主世界&r地底.内部布满红石机械装置,包括&4&a侦测器&f&r、&4&a潜匿之首&f&r和&4&a先驱者&f&r.你还会发现EMP装置——当用红石供能时,将对周围造成伤害."]
+			icon: "minecraft:redstone_block"
+			id: "747B62A955D0C629"
+			rewards: [
+				{
+					count: 3
+					id: "7B7DE982627D9378"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1D372E69BEEA8873"
+					structure: "cataclysm:ancient_factory"
+					type: "structure"
+				}
+			]
+			title: "&4远古木工厂&r:&4&a先驱者&f的巢穴"
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["70CDA5F1593DB4B2"]
+			description: ["当你抵达&e&a诅咒金字塔&f&r底层时,或许注意到&e&a远古遗魂&f&r毫无动静.这是因为你需要沙漠项链来复活巨兽.寻找项链需在金字塔内&e&a刷扫可疑的沙砾&f&r.(希望你在深入底层前看到这条提示)"]
+			id: "0B7F2B63D867D221"
+			subtitle: "复活&a远古遗魂&f"
+			tasks: [
+				{
+					id: "4A5A607229B4F242"
+					item: "cataclysm:necklace_of_the_desert"
+					type: "item"
+				}
+			]
+			title: "&a沙漠项链&f"
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["50C9CB8FB16E453D"]
+			description: ["既然单挑&b伊格尼斯&r还不够艰难,你必须先击败&b&a燃魂&f&r才能获取&a炽燃余烬&f.得到余烬后,将其置于火焰祭坛即可召唤&b伊格尼斯&r."]
+			id: "7F4963FCAE5337EC"
+			subtitle: "重燃伊格尼斯"
+			tasks: [
+				{
+					id: "57450A930AC4C581"
+					item: "cataclysm:burning_ashes"
+					type: "item"
+				}
+			]
+			title: "&a炽燃余烬&f"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["45FBEABEBA7CC09E"]
+			description: ["为迎战&5&a利维坦&f&r,你需要准备特定祭品——深渊献祭.需收集鹦鹉螺壳、&a海洋之心&f、阿萨迈匕首和晶化珊瑚.这些物品皆可从&5&a沉没之城&f&r获取.其他方块则未必.将祭品放入深渊祭坛后——轰然巨响中&5利维坦&r降临!"]
+			id: "1C5EA7D62BAF2108"
+			subtitle: "唤醒&a利维坦&f"
+			tasks: [
+				{
+					id: "7E6867522EE80BE7"
+					item: "cataclysm:abyssal_sacrifice"
+					type: "item"
+				}
+			]
+			title: "深渊献祭"
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["747B62A955D0C629"]
+			description: ["为激活&4&a先驱者&f&r,你需要&a下界之星&f——通过击败凋灵获得.此属原版机制,恕不赘述."]
+			id: "7AED8FD7FB023AD8"
+			subtitle: "为先驱者供能"
+			tasks: [
+				{
+					id: "44C13A2789671FD7"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			title: "&a下界之星&f"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53154550397E9704"]
+			description: ["&a炼狱锻锤&f由&c&a下界合金巨兽&f&r掉落,严格而言并非武器而是镐!可开采至下界合金层级,故能挖掘玄矿.&a右键&f使用时将发动范围攻击,重击地面震伤周围所有生物.(可附加剑与镐的附魔)"]
+			hide_dependent_lines: true
+			id: "2A196974431FCC42"
+			rewards: [
+				{
+					id: "67D702C81DD763CC"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:efficiency"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1FA495218EEB8C0B"
+					item: {
+						Count: 1
+						id: "cataclysm:infernal_forge"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a炼狱锻锤&f"
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["746DE905D45A396C"]
+			description: ["&a潮汐利爪&f已确认为&5&a利维坦&f&r的掉落物.拥有两种模式:攻击与钩爪.左键攻击,&a右键&f发射钩爪.攻击时会射出贯穿最多5个生物的利爪,造成伤害并附加持续侵蚀的深渊诅咒.钩爪模式类似,但会拉拽范围内的目标.无耐久损耗,永久畅享!"]
+			id: "46CC8E7ED59F51D2"
+			rewards: [
+				{
+					id: "5AAE1A0330006A17"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "evilcraft:life_stealing"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6EEB24B8CF4BC0BC"
+					item: "cataclysm:tidal_claws"
+					type: "item"
+				}
+			]
+			title: "&a潮汐利爪&f"
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["17CA9D80D8EC3EF7"]
+			description: ["凋灵合金是&4先驱者&f的掉落物,每次必定掉落1个方块,可分解为9个锭.用于制作3种武器和&a机械融合砧&f."]
+			id: "6ED61438A8A1EAA4"
+			rewards: [
+				{
+					count: 3
+					id: "73F405771124CD0A"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+			]
+			subtitle: "=凋灵合金"
+			tasks: [
+				{
+					count: 9L
+					id: "30D591AD26B6E40E"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+			]
+			title: "凋灵+下界合金=？"
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["53154550397E9704"]
+			description: ["通过组合下界合金升级模板、&a下界合金头盔&f和&a恶兽犄角&f可制作&a恶兽头盔&f.该头盔属性更强,当生命值减半时会对周围生物造成击退效果并提升防御属性."]
+			id: "6FC4146E534C51DA"
+			rewards: [
+				{
+					id: "7D257DC5FDE48336"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:protection"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "441555E3052F2EAF"
+					item: {
+						Count: 1
+						id: "cataclysm:monstrous_helm"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a恶兽头盔&f"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["746DE905D45A396C"]
+			description: ["&5&a利维坦&f&r被击杀时也有概率掉落深渊之卵——显然你杀了一只怀孕的利维坦.放置此卵等待片刻即可孵化幼年利维坦.它会像母亲一样攻击海洋生物,但不会主动攻击玩家."]
+			id: "7CBEBBCB9D95D11A"
+			rewards: [
+				{
+					id: "6C1E31C41BEFA573"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2AFECDD5BEFC5ADC"
+					item: "cataclysm:abyssal_egg"
+					type: "item"
+				}
+			]
+			title: "深渊之卵"
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6ED61438A8A1EAA4"]
+			description: ["激光加特林是由凋灵合金制成的武器.消耗红石可发射激光,每颗红石可激发50道激光,造成伤害并引燃目标."]
+			id: "5EDB5A2D744CE415"
+			rewards: [
+				{
+					count: 10
+					id: "32B1AF2230BCD42B"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			subtitle: "辐射系列经典武器"
+			tasks: [
+				{
+					id: "6CECFDF3DCC27679"
+					item: {
+						Count: 1
+						id: "cataclysm:laser_gatling"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a激光加特林&f"
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6ED61438A8A1EAA4"]
+			description: ["&a绞肉锯&f是由凋灵合金制成的近战武器.有两种攻击模式:单击左键可像斧头中距离劈砍；长按左键则启动链锯近距离持续切割,造成高频伤害."]
+			id: "04B40BB107F14330"
+			rewards: [
+				{
+					id: "268561922FEE8B43"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:smite"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "辐射3匹兹堡DLC经典武器"
+			tasks: [
+				{
+					id: "73D8510344655F06"
+					item: "cataclysm:meat_shredder"
+					type: "item"
+				}
+			]
+			title: "&a绞肉锯&f"
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6ED61438A8A1EAA4"]
+			description: ["&a凋灵突击肩炮&f(W.A.S.W.)是凋灵合金终极武器.可发射两种弹药:按住&a右键&f发射&a凋灵飞弹&f(冷却短)；shift+&a右键&f发射&a凋灵榴弹&f(冷却长),造成范围伤害并生成凋灵效果区域."]
+			hide_dependent_lines: true
+			id: "445C9117198936B6"
+			rewards: [
+				{
+					id: "2F7F1475CA827AD7"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6A510114AEC33021"
+					item: "cataclysm:wither_assault_shoulder_weapon"
+					type: "item"
+				}
+			]
+			title: "W.A.S.W.(&a凋灵突击肩炮&f)"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6ED61438A8A1EAA4"]
+			description: ["制作虚空系列与融合武器必需&a机械融合砧&f.摆放方式同普通铁砧,但无耐久损耗."]
+			id: "683C260C854C5AA3"
+			rewards: [
+				{
+					id: "4469946C8CF65D59"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					id: "100B82B7AB9DADCD"
+					item: "cataclysm:mechanical_fusion_anvil"
+					type: "item"
+				}
+			]
+			title: "&a机械融合砧&f"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"683C260C854C5AA3"
+				"2A196974431FCC42"
+			]
+			description: ["&a虚空锻锤&f属性同&a炼狱锻锤&f(攻击力/速度/挖掘等级相同),但攻击时会召唤&a虚空符文&f.合成配方:在&a机械融合砧&f中用&a炼狱锻锤&f与&a虚空核心&f组合."]
+			id: "6BC3CF8937DEDE89"
+			rewards: [
+				{
+					id: "28A2EFA8365C43F2"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "apotheosis:miners_fervor"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "29537CE0D9AC9F93"
+					item: {
+						Count: 1
+						id: "cataclysm:void_forge"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a虚空锻锤&f"
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"683C260C854C5AA3"
+				"445C9117198936B6"
+			]
+			description: ["&a虚空突击肩炮&f(V.A.S.W.)是凋灵肩炮的强化版,仅发射&a虚空榴弹&f.造成更高伤害并在爆炸区域生成地面虚空符文,代价是较长冷却时间.合成配方:在机械融合砧中用WASW与&a虚空核心&f融合."]
+			id: "74ACCEB6DC9EF6F7"
+			rewards: [
+				{
+					id: "44E1BD43B6BFAAC1"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					id: "0297FDAF038E1ACB"
+					item: "cataclysm:void_assault_shoulder_weapon"
+					type: "item"
+				}
+			]
+			title: "V.A.S.W.(&a虚空突击肩炮&f)"
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"683C260C854C5AA3"
+				"4D644A9829C240CB"
+				"2CD58FC229BC0C28"
+			]
+			description: ["&a壁垒护手&f功能特殊:按住&a右键&f可击退生物并施加&a炽热烙印&f,松开&a右键&f触发常规冲锋.合成配方:在&a机械融合砧&f中用&a守卫者护手&f与烈焰壁垒融合."]
+			id: "1D56D3B444A4B2D4"
+			rewards: [
+				{
+					id: "13571F7B5EE6A68A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					id: "40327827EAA920D4"
+					item: "cataclysm:gauntlet_of_bulwark"
+					type: "item"
+				}
+			]
+			title: "&a壁垒护手&f"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7D57A14810BC0CBE"]
+			description: ["焚焰矿获取难度远高于下界合金,&b伊格尼斯&r仅掉落1个.可用于升级下界合金盔甲或制作两种武器."]
+			id: "291C76140DE97E3C"
+			rewards: [
+				{
+					count: 2
+					id: "688F51283B57AE99"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "比下界合金更强？!？!？!"
+			tasks: [
+				{
+					id: "71E5AA7065D681E9"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+			]
+			title: "焚焰矿"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["291C76140DE97E3C"]
+			description: ["喜欢&b伊格尼斯之盾&r？现在您可以用燃铁矿打造自己的护盾.&a烈焰护盾&f不仅具备普通盾牌功能,还拥有特殊效果:按住&a右键&f并潜行后释放,会像山羊般向前突进.被击中的目标将受到伤害,若被顶在墙上还会陷入眩晕状态,绝对是值得拥有的装备!"]
+			hide_dependent_lines: true
+			id: "4D644A9829C240CB"
+			rewards: [
+				{
+					id: "75CD0F8655ADF316"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "apotheosis:shield_bash"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3521C86AC06247C4"
+					item: "cataclysm:bulwark_of_the_flame"
+					type: "item"
+				}
+			]
+			title: "&a烈焰护盾&f"
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["291C76140DE97E3C"]
+			description: ["我最喜欢的,也是最强大的之一.&a炎葬&f可以像普通剑一样使用和附魔.但当按住&a右击&f时,它会做一些普通剑做不到的事.当你按住并松开&a右击&f几秒钟后,巨大的火焰会从你注视的方向的地面冒出然后爆炸."]
+			id: "2BCB788924BBD849"
+			rewards: [
+				{
+					id: "56CCF37DE9C299DC"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:sharpness"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4F4D4F196ED24844"
+					item: "cataclysm:the_incinerator"
+					type: "item"
+				}
+			]
+			title: "&a炎葬&f"
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2B115519A21F9CB7"]
+			description: ["&a守卫者护手&f更像是一个工具而不是武器,当你用它按住&a右击&f时,它会将生物拉近.然后你可以用它击打敌人造成一点伤害."]
+			hide_dependent_lines: true
+			id: "2CD58FC229BC0C28"
+			rewards: [
+				{
+					id: "43E6109DA56D2252"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "tombstone:soulbound"
+									lvl: 1s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "25FAA04164EF0360"
+					item: "cataclysm:gauntlet_of_guard"
+					type: "item"
+				}
+			]
+			title: "&a守卫者护手&f"
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["689F32883C4E9502"]
+			description: ["灾厄不仅仅是关于首领,还有很多小首领和生物帮助首领!好吧,也许它只是关于首领."]
+			id: "6BBF35D29E70FDD4"
+			tasks: [
+				{
+					id: "05E1FB6DF026AD11"
+					title: "迷你Boss与敌对生物"
+					type: "checkmark"
+				}
+			]
+			title: "其他敌人"
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&4&a潜游首&f&r是守卫&4远古工厂&r的小首领.他看起来可能关机了,但一旦你太靠近,你就会发现大错特错.他有1500颗心,有两种攻击:类似WASW的肩部导弹和用于近战的锯子.死亡时他会掉落红石和铁以及经验值.(提示:他也弱于EMP攻击)"]
+			icon: "cataclysm:the_prowler_spawn_egg"
+			id: "3459CAEB59CBD60E"
+			rewards: [
+				{
+					count: 3
+					id: "01151EB7D6518750"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_prowler"
+					id: "7DBF4C90566816D2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&4&a潜游首&f"
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&5&a珊瑚巨像&f&r作为&5&a沉没之城&f&r的守卫和坐骑.它们与&5深潜者&r一起使用,但他不同,所以他有自己的任务!他们只有110颗心和基本攻击,但与他们一起的&5深潜者&r使它更加危险.它的攻击只是击打和投掷你.当被杀死时,它会掉落结晶珊瑚,这是制作深渊献祭所需的."]
+			icon: "mysticalagriculture:coral_essence"
+			id: "1744E700CF742CE2"
+			rewards: [
+				{
+					count: 2
+					id: "69706E8BB55E9145"
+					item: "cataclysm:crystallized_coral_fragments"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:coralssus"
+					id: "2BF15BDF1224FB2E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&5珊瑚巨像&f"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&2&a紫水晶巨蟹&f&r生活在&a繁茂洞穴&f与美西螈一起.它有2000颗心,最初是中立的.这意味着它不会先攻击,但会反击你.它有几种攻击,一种是只用爪子击打你.它还可以向你投掷紫水晶并钻入地下.死亡时它会掉落它的肉和贝壳.它的肉可以在紫水晶祭坛上祝福以变得更好.&a贝壳&f可以合成制作&a花岩肩甲&f,其属性类似于下界合金盔甲,但可以执行类似螃蟹本身的能力."]
+			icon: "minecraft:amethyst_cluster"
+			id: "631796E7615C04FA"
+			rewards: [
+				{
+					count: 3
+					id: "5A2E3F19D826EBA9"
+					item: "cataclysm:blessed_amethyst_crab_meat"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:amethyst_crab"
+					id: "1FC04EDCAF7CBD0D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&2&a紫水晶巨蟹&f"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["为了与&b燃魂&r战斗,你需要穿过&b&a燃魂&f&r以获取它的&a炽燃余烬&f.别让简单的800颗心愚弄你,这可不是公园散步.它的护盾会阻止你攻击它,所以要避开那些.一旦你杀死它,你就可以到达&b燃魂&r."]
+			icon: "cataclysm:ignited_revenant_spawn_egg"
+			id: "1B4ED65C614B102F"
+			rewards: [
+				{
+					count: 10
+					id: "719FA8B419D37D2C"
+					item: "minecraft:fire_charge"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ignited_revenant"
+					id: "6186918546506DB1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&b&a燃魂&f"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["33B1D3FD4C0B5514"]
+			description: ["沙暴瓶是一种你佩戴以获得特殊效果的物品.它放在腰带槽中,当你按下默认的X键时,你会变成沙暴.它仅用于移动,因为你可以短暂飞行,它不造成伤害或反射伤害,只是移动.但它不会抵消摔落伤害,所以当你退出时要小心."]
+			id: "1178E4123E8818E2"
+			rewards: [
+				{
+					id: "7A1EB0C189D152F0"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_slow_falling"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E84C6ED13C503B6"
+					item: "cataclysm:sandstorm_in_a_bottle"
+					type: "item"
+				}
+			]
+			title: "沙暴瓶"
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&d&a末影傀儡&f&r守护着&d废弃城堡&r,确切来说是由多个傀儡共同守卫.理论上无需击败它们即可挑战&d&a末影守卫&f&r,但强烈建议先消灭它们.&d&a末影傀儡&f&r拥有3000点生命值并具备多种攻击方式.其基础攻击模式与普通&a铁傀儡&f相似,同时还会施展&a虚空核心&f攻击.&a虚空核心&f的效果类似唤魔者的尖牙攻击,会从地底冒出物体造成伤害."]
+			icon: "cataclysm:ender_golem_spawn_egg"
+			id: "6B5BC33667C782EC"
+			rewards: [
+				{
+					id: "69FA3281EE22EEC5"
+					item: "cataclysm:void_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ender_golem"
+					id: "37AF6786E3E6BE61"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&d&a末影傀儡&f"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			description: ["灾变是一个模组,添加了新首领、地牢,当然还有战利品!没有固定的模式来决定先杀哪个首领,但有些更强,有些给的战利品能帮助对抗其他首领.这个模组还有两个物品是建造 &aATM之星&f 所必需的!"]
+			id: "689F32883C4E9502"
+			tasks: [
+				{
+					id: "5603E578E9EFC748"
+					title: "灾变"
+					type: "checkmark"
+				}
+			]
+			title: "灾变"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["33B1D3FD4C0B5514"]
+			description: ["想要另一个来自灾变的宠物吗？那么遗骸头骨就是你需要的东西.它是从 &e&a远古遗魂&f&r 确认掉落的,使用时会产生一个现代亡魂.这一个比 &e古代&r 的那个小得多,也好得多.你可以通过喂它嗅探者蛋来驯服它,然后它会像狗一样行动.攻击攻击你的东西或你攻击的东西.它还有三种模式:跟随、徘徊和停留.跟随模式它会...嗯,跟着你.徘徊模式会让它在某个区域走动.停留模式会让它躺在一个地方.享受你的新恐龙吧!"]
+			id: "4FA7774D89171BB3"
+			rewards: [
+				{
+					id: "2470D6A923144AC4"
+					item: {
+						Count: 1
+						id: "minecraft:brush"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "59F963AD4A674C28"
+					item: "cataclysm:remnant_skull"
+					type: "item"
+				}
+			]
+			title: "因崩溃原因不宜命名之物"
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&d末影蟑螂&r 是 &a末地&f 的蟑螂.它们生活在 &d废墟城堡&r 及其周围.它们是灾变生物中生命值最低的,只有8心,只有一种攻击方式.它们会掉落 &a虚空之颚&f,可用于制作 &a虚空散射箭&f.你可以自己测试它们的作用."]
+			icon: "cataclysm:endermaptera_spawn_egg"
+			id: "465B08461B460DAC"
+			rewards: [
+				{
+					count: 3
+					id: "19C15AFC14271066"
+					item: "cataclysm:void_jaw"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:endermaptera"
+					id: "5A4F3C501FCA8D4A"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "&d末影蟑螂&f"
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&e迷你恐龙&r 是服务于 &e&a远古遗魂&f&r 的迷你恐龙骨架.它们只有12.5心和一种攻击方式.它们也会掉落骨头,但只能制作骨粉.它们在不攻击你时还挺可爱的!"]
+			icon: "cataclysm:koboleton_spawn_egg"
+			id: "4FA156C383C9C438"
+			rewards: [
+				{
+					id: "1842581F9D93C37F"
+					item: {
+						Count: 1
+						id: "cataclysm:khopesh"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:koboleton"
+					id: "3ED2F1DCEF876342"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "&e迷你恐龙&f"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&4&a观测者&f&r... 嗯,它们监视着 &4古代工厂&r.它们会用它们的'该死的激光束!'攻击任何看到的东西.它们有12.5心,能飞,也对EMP攻击弱.像 &4&a潜游首&f&r 一样,它们死亡时掉落红石和铁."]
+			icon: "cataclysm:the_watcher_spawn_egg"
+			id: "4BF5EB050EC14C80"
+			rewards: [
+				{
+					count: 5
+					id: "098B7D2D3D0FE564"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_watcher"
+					id: "115CC8CB465CC75B"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "&4&a观测者&f"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6BBF35D29E70FDD4"]
+			description: ["&5渊灵&r 是一个古老的海怪种族,它们居住并守卫着 &5&a沉没之城&f&r.它们有自己的等级:钓鱼者、蛮力者、祭司和术士.每个携带不同的武器,可以掉落.&5&a渊灵祭司&f&r 掉落阿萨姆匕首,我们需要它来进行深渊献祭."]
+			icon: "cataclysm:deepling_brute_spawn_egg"
+			id: "6E08D4E6BC3FB99F"
+			rewards: [
+				{
+					id: "1FBF5BF88CBB95B4"
+					item: {
+						Count: 1
+						id: "cataclysm:coral_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "679573B3B7B9E3F5"
+					item: {
+						Count: 1
+						id: "cataclysm:coral_bardiche"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D0649A338DE1482"
+					item: {
+						Count: 1
+						id: "cataclysm:athame"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:deepling"
+					id: "32F07A1E7D1DB677"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:deepling_angler"
+					id: "1292EDE5AE9A6208"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:deepling_brute"
+					id: "0F979803BAD37C6D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:deepling_priest"
+					id: "1FD4301EF1879E2F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:deepling_warlock"
+					id: "77D7886DB72A9515"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&5渊灵&f"
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"此任务由 &eAllTheMods团队&r 或 &2社区贡献者&r 创作,用于AllTheMods整合包."
+				"由于所有 &eAllTheMods&r 整合包都授权于 &e保留所有权利&r,未经明确许可,此任务不得用于任何非 &eAllTheMods团队&r 发布的公共整合包."
+				""
+				""
+				""
+				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "744199F27DB7B1ED"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "529BF074A61E2EAB"
+					title: "AllTheMods任务集"
+					type: "checkmark"
+				}
+				{
+					id: "19E65997851BC46E"
+					title: "AllTheMods任务集"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.5d
+		}
+	]
+	title: "大灾变 (Cataclysm)"
+}

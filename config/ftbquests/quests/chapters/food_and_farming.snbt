@@ -1,0 +1,1436 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "food_and_farming"
+	group: "6614EE2378B8AFB9"
+	icon: "minecraft:cake"
+	id: "05E614FDA677D85E"
+	images: [
+		{
+			height: 2.0d
+			image: "minecraft:textures/item/cake.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:textures/item/wheat.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5102040816326507d
+			y: -3.0714285714285765d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:textures/item/wheat.png"
+			rotation: -90.0d
+			width: 1.0d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:textures/item/wheat_seeds.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.48979591836734215d
+			y: -2.5d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:textures/block/birch_sapling.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			height: 2.0d
+			image: "farmersdelight:textures/block/cutting_board.png"
+			rotation: -90.0d
+			width: 2.0d
+			x: 0.5d
+			y: 11.0d
+		}
+		{
+			height: 1.0d
+			image: "croptopia:textures/item/cantaloupe_seed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "farmersdelight:textures/item/apple_cider.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:textures/item/cooked_chicken.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:textures/item/cooked_porkchop.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			height: 2.0d
+			image: "aquaculture:textures/item/catfish.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			height: 3.0d
+			image: "atm:textures/questpics/food_and_farming.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 0.5d
+			y: -5.5d
+		}
+	]
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["欢迎来到食物与农业章节!\\n\\n这里将展示种植与制作食物的多种方法!"]
+			icon: "minecraft:emerald"
+			id: "1827DEEA2DF1B144"
+			rewards: [
+				{
+					id: "2EFEA345691F570D"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					id: "5F69C1D8D617910C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			subtitle: "入门指南"
+			tasks: [
+				{
+					id: "29267580E91DFEDA"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:crops"
+						}
+					}
+					title: "任意作物"
+					type: "item"
+				}
+			]
+			title: "食物与农业"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43021923E220CF68"]
+			description: ["收集些种子吧."]
+			id: "72717D1135486D7F"
+			rewards: [
+				{
+					id: "37CC4C9D02D00F80"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					id: "3EF6CC70CA664541"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			subtitle: "方块手1号 vs 草方块0号"
+			tasks: [
+				{
+					count: 8L
+					id: "73B6ED422F9292D1"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			title: "撸草"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18EADBAFC932F864"]
+			description: ["收集些羊毛吧!"]
+			icon: "minecraft:white_wool"
+			id: "3EA883C0BB7BD38F"
+			rewards: [
+				{
+					id: "59024F65DCEB9DAA"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					id: "1609AC17930BA465"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "它的毛竟是...彩虹色？"
+			tasks: [
+				{
+					count: 3L
+					icon: "minecraft:white_wool"
+					id: "7F08D4E77359BF4A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:wool"
+						}
+					}
+					title: "任意#minecraft:羊毛"
+					type: "item"
+				}
+			]
+			title: "玛丽有只小羊羔"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E9C035EEE7E5C34"]
+			id: "18EADBAFC932F864"
+			rewards: [
+				{
+					id: "68AA10BF3AA0408A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3A9869856B3E9D54"
+					item: {
+						Count: 1
+						id: "minecraft:shears"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "剪毛时刻"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E9C035EEE7E5C34"]
+			description: ["我不想问你怎么弄到这些的."]
+			id: "635620A03E3505BF"
+			rewards: [
+				{
+					id: "0B497B4A001CFFC0"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "5A638FDC17694EA2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "5824C93C84312142"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			title: "但...牛不能剪毛啊..."
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3EA883C0BB7BD38F"]
+			description: ["村民市场能用绿宝石换万物.\\n\\n剧透:通常每件物品仅需1绿宝石.但他们啥都有!"]
+			id: "1F114EB0AAB86DB4"
+			rewards: [
+				{
+					id: "2A90BE5DD251767D"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F333F2FC9C0A269"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+				{
+					id: "1900E35FED741F5D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "村民生成方式可不止一种"
+			tasks: [
+				{
+					id: "1AFEBED0226CEBC1"
+					item: "farmingforblockheads:market"
+					type: "item"
+				}
+			]
+			title: "采购农用物资"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			description: ["经典拴绳.用它把动物赶进农场.\\n\\n这可不是油漆里的铅(译注:英文lead多义)."]
+			id: "2E9C035EEE7E5C34"
+			rewards: [
+				{
+					id: "04DF879E17A497AD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			subtitle: "乖乖跟我走"
+			tasks: [
+				{
+					id: "63282E8604721F13"
+					item: "minecraft:lead"
+					type: "item"
+				}
+			]
+			title: "传统方式养殖"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["635620A03E3505BF"]
+			description: ["找到牛并用桶&a右击&f它.\\n\\n说真的,为啥没有公牛？"]
+			id: "73B8A70240E6070E"
+			rewards: [
+				{
+					count: 3
+					id: "6680B692C05EDB9F"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "486994911F40FA8D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "游戏里为啥没公牛？"
+			tasks: [
+				{
+					id: "19A9C679111A90BC"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+			]
+			title: "找牛挤奶 发家致富"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2E9C035EEE7E5C34"]
+			description: ["鸡会自然下蛋.虽然不算真正自然...\\n\\n大概鸡在做...&o下蛋运动!!!&r"]
+			id: "1D2EF12FD7FDD217"
+			rewards: [
+				{
+					count: 2
+					id: "75D8B76E11F272AC"
+					item: "croptopia:scrambled_eggs"
+					type: "item"
+				}
+				{
+					id: "25D2B3D4AE631792"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "...真没玩梗？"
+			tasks: [
+				{
+					count: 3L
+					id: "46974912B1E8E78B"
+					item: "minecraft:egg"
+					type: "item"
+				}
+			]
+			title: "我才不会玩鸡蛋梗"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1D2EF12FD7FDD217"]
+			id: "1697CC05D08B388D"
+			rewards: [
+				{
+					id: "6ABAD303E8397549"
+					item: "croptopia:fried_chicken"
+					type: "item"
+				}
+				{
+					id: "3AD62BBF556F5C60"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "不然你以为&a炸鸡&f怎么做？"
+			tasks: [
+				{
+					count: 10L
+					id: "264B00606E5BE374"
+					item: "minecraft:feather"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "763031D0E9F0850C"
+					item: "minecraft:chicken"
+					type: "item"
+				}
+			]
+			title: "&a鸡&f必须走"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:wooden_hoe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "43021923E220CF68"
+			rewards: [
+				{
+					count: 2
+					id: "70556C33AE952F49"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					id: "116FA96039FC2359"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "等你有机器就知道多方便"
+			tasks: [
+				{
+					id: "4847C9E5C9116BB7"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:wooden_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:stone_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:iron_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:golden_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:netherite_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "allthemodium:allthemodium_hoe"
+								}
+								{
+									Count: 1b
+									id: "allthemodium:vibranium_hoe"
+								}
+								{
+									Count: 1b
+									id: "ae2:certus_quartz_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "ae2:fluix_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "ae2:nether_quartz_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "botania:manasteel_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "botania:elementium_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:bronze_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:lapis_lazuli_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:osmium_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_glowstone_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:refined_obsidian_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "mekanismtools:steel_hoe"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "基础锄头"
+					type: "item"
+				}
+			]
+			title: "&a种植盆&f"
+			x: -1.5749999999999997d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72717D1135486D7F"]
+			id: "0A1C2A7A8617D3E4"
+			rewards: [
+				{
+					count: 2
+					id: "6EE0FD0DCE6CEEDE"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "6DB38B87B2BB0B70"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "速通玩家最爱"
+			tasks: [
+				{
+					count: 3L
+					id: "6890EB2819D88073"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			title: "小麦"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A1C2A7A8617D3E4"]
+			id: "659A903F97F93BE2"
+			rewards: [
+				{
+					count: 2
+					id: "1C449D2589FD1836"
+					item: "croptopia:toast"
+					type: "item"
+				}
+				{
+					id: "382B2B8DF207F44F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "快捷简易"
+			tasks: [
+				{
+					count: 3L
+					id: "03C7F9CB0DDB2D9B"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			title: "生命&a圆面包&f"
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72717D1135486D7F"]
+			description: ["&2&a亚麻种子&f&r是前期获取线的好方法!"]
+			id: "5A51E26D66D1273B"
+			rewards: [
+				{
+					id: "6A184032CC7F6E17"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "谁还需要蜘蛛啊？"
+			tasks: [
+				{
+					id: "52030BFD91159DAC"
+					item: "supplementaries:flax_seeds"
+					type: "item"
+				}
+			]
+			title: "&a亚麻种子&f"
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["72717D1135486D7F"]
+			description: ["找些甘蔗!"]
+			id: "361DFDB1E1352D6B"
+			rewards: [
+				{
+					id: "193719E857969260"
+					item: "minecraft:sugar"
+					type: "item"
+				}
+				{
+					id: "687D9576B06FEFA7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "这玩意儿能长到天上去!"
+			tasks: [
+				{
+					count: 10L
+					id: "6118A776B40507B7"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+			]
+			title: "甜滋滋"
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			description: ["尽管试试.把书放进熔炉."]
+			id: "45F83C2750F70F9B"
+			rewards: [
+				{
+					id: "54B713BDF265A213"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "熔炼书本.保证不会着火."
+			tasks: [
+				{
+					id: "61DBF366AFC8A579"
+					item: "cookingforblockheads:recipe_book"
+					type: "item"
+				}
+			]
+			title: "用书造厨房"
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["45F83C2750F70F9B"]
+			description: ["合成书本的升级版.保证物超所值.\\n\\n甚至返还你一颗钻石."]
+			id: "58D5BD3106BFD94A"
+			rewards: [
+				{
+					id: "1DEED7674A6B9079"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40EA2F27F5E8685D"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+				{
+					id: "5E15B37ECAEF8EAF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			subtitle: "这波绝对血赚"
+			tasks: [
+				{
+					id: "20FD5552BE10D679"
+					item: "cookingforblockheads:crafting_book"
+					type: "item"
+				}
+			]
+			title: "钻石动力烹饪"
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["58D5BD3106BFD94A"]
+			description: ["此方块是组合厨房的一部分.\\n\\n可显示背包/厨房存储食材能制作的所有配方.\\n\\n终于能在Minecraft打造精致厨房了."]
+			id: "28C9EDBF6607E180"
+			rewards: [
+				{
+					count: 8
+					id: "145863D45AAB585A"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "1AD9A5DFAF726359"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "贝蒂·怀特出生比&a切片面包&f还早"
+			tasks: [
+				{
+					id: "552C067A28FB8869"
+					item: "cookingforblockheads:cooking_table"
+					type: "item"
+				}
+			]
+			title: "史上最佳发明"
+			x: 0.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["28C9EDBF6607E180"]
+			description: ["功能类似厨房柜台,但悬空放置\\n\\n且顶部不可放置物品"]
+			hide_dependency_lines: true
+			id: "58495CFBF4F20CE9"
+			rewards: [
+				{
+					id: "5F08882A75BECB22"
+					item: "cookingforblockheads:cabinet"
+					type: "item"
+				}
+				{
+					id: "1C499560DF40E2FC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "22943343AA0140AF"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "活动空间大增!"
+			tasks: [
+				{
+					count: 2L
+					id: "1DAD3C12FDEB5CD4"
+					item: "cookingforblockheads:cabinet"
+					type: "item"
+				}
+			]
+			title: "更多存储空间"
+			x: 0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["28C9EDBF6607E180"]
+			description: ["这个方块用于存储烹饪物品.\\n\\n你也可以在上面放置其他厨房多方块物品,比如烤面包机和&a罐中牛&f."]
+			hide_dependency_lines: true
+			id: "37CA6F9F0226F10E"
+			rewards: [
+				{
+					id: "45C4177C120927FF"
+					item: "cookingforblockheads:counter"
+					type: "item"
+				}
+				{
+					id: "0B13ECD292D7D073"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17F23B9B65A62413"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&o我们&r需要更多的烹饪空间"
+			tasks: [
+				{
+					count: 2L
+					id: "766C32B477A216B8"
+					item: "cookingforblockheads:counter"
+					type: "item"
+				}
+			]
+			title: "我需要更多的烹饪空间."
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["28C9EDBF6607E180"]
+			description: ["在多方块厨房中存储物品.将它们堆叠在一起!\\n\\n你也可以按住Shift键&a右击&f来打开门,然后直接&a右击&f物品放入."]
+			hide_dependency_lines: true
+			id: "66815AB6FDACCAB7"
+			rewards: [
+				{
+					id: "07D944D551258145"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "2264EDF3B1BC3075"
+					item: "croptopia:vanilla_ice_cream"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48E3792992035011"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "你会打开它,关上它,然后再打开它,只是因为你无聊"
+			tasks: [
+				{
+					count: 2L
+					id: "1571EF760DE41F63"
+					item: "cookingforblockheads:fridge"
+					type: "item"
+				}
+			]
+			title: "&a冰箱&f"
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["28C9EDBF6607E180"]
+			description: ["这个方块使你的厨房多方块能够进行熔炼配方!"]
+			hide_dependency_lines: true
+			id: "7CB3FCD789747EF5"
+			rewards: [
+				{
+					count: 8
+					id: "5AB2C941E0E0397E"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "4A5960A4F10AD94F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "00F96B54F8F81325"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "无需计时器"
+			tasks: [
+				{
+					id: "37D8D79B6B216212"
+					item: "cookingforblockheads:oven"
+					type: "item"
+				}
+			]
+			title: "亲爱的,厨房里有个熔炉"
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["28C9EDBF6607E180"]
+			description: ["这个方块随时间生产牛奶,并为厨房多方块启用牛奶配方.\\n\\n要获得罐中牛,将罐子放在一个洞里.引诱牛掉进罐子上方的洞里,然后在其上丢下一个铁砧.\\n\\n我不知道这个玻璃是什么做的,但它比我和鸡的关系还坚固."]
+			hide_dependency_lines: true
+			id: "47764EFC822E462A"
+			rewards: [
+				{
+					id: "0D48FB30B8B254C7"
+					item: "minecraft:cow_spawn_egg"
+					type: "item"
+				}
+				{
+					id: "2390EE9B8E964CCA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "285E04C219E15BE2"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "非凡的挤奶能力... 狭小的生活空间"
+			tasks: [
+				{
+					id: "193EA9F7C05B6F38"
+					item: "cookingforblockheads:cow_jar"
+					type: "item"
+				}
+			]
+			title: "A &a罐中牛&f"
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["7CB3FCD789747EF5"]
+			description: ["允许你将电源连接到炉子上."]
+			id: "1515B32545F51266"
+			rewards: [
+				{
+					count: 3
+					id: "5EB6705A66BEB997"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "19945E72467070D2"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F871506DE4A9E43"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3915BEA724A2F7ED"
+					item: "cookingforblockheads:heating_unit"
+					type: "item"
+				}
+			]
+			title: "加热升级"
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["66815AB6FDACCAB7"]
+			description: ["提供冰和雪的配方!"]
+			id: "13AFCD3B6F62B986"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "03911B94997F0691"
+					item: "minecraft:snowball"
+					type: "item"
+				}
+				{
+					id: "7F98CDC2EA641EF7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D1016D39347DFD3"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6BDB280D22CE0118"
+					item: "cookingforblockheads:ice_unit"
+					type: "item"
+				}
+			]
+			title: "冰,冰,宝贝"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A51E26D66D1273B"]
+			description: ["亚麻变成线!"]
+			id: "1CBEB3ABB4260CC2"
+			rewards: [
+				{
+					id: "3AE014AE6CF77A06"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "35864460DFF78192"
+					item: "minecraft:string"
+					type: "item"
+				}
+			]
+			title: "从种子获得线"
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			description: ["但他通常在5点关门,所以谁在乎呢."]
+			id: "1DCAA0310AA55F1C"
+			rewards: [
+				{
+					id: "7BB398F5B3A25045"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "威利会感到骄傲"
+			tasks: [
+				{
+					id: "5CB4746CCB2E2363"
+					item: {
+						Count: 1
+						id: "minecraft:fishing_rod"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "渔夫的开始"
+			x: -1.57d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1DCAA0310AA55F1C"]
+			id: "16D0F1E3CEB60ABF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1AD805EF5C994DC3"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+				{
+					id: "33B26FC79F880C93"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "13E86D23DA98D8E9"
+					item: {
+						Count: 1
+						id: "aquaculture:iron_fishing_rod"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a铁钓鱼竿&f"
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16D0F1E3CEB60ABF"]
+			id: "0A64D0937A5F7513"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0F864C7AA00CC8A9"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+				{
+					id: "69E2C012A258EEA5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "144B351F77F0B08F"
+					item: {
+						Count: 1
+						id: "aquaculture:gold_fishing_rod"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a金钓鱼竿&f"
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0A64D0937A5F7513"]
+			id: "511562EA5811306B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7DF9A8B80872B680"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+				{
+					id: "3347B9BD90C472AC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3FECA1F49F588499"
+					item: {
+						Count: 1
+						id: "aquaculture:diamond_fishing_rod"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a钻石钓鱼竿&f"
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["511562EA5811306B"]
+			id: "5A1DCD6C7F712A78"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A0D21935AEB18B1"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+				{
+					id: "4E5F90F2EF0F4A40"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "31B52EAD7F931F31"
+					item: {
+						Count: 1
+						id: "aquaculture:neptunium_fishing_rod"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a海王钓鱼竿&f"
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"659A903F97F93BE2"
+				"1D48298525EEADC9"
+			]
+			description: ["是时候烤蛋糕了,如果你有牛奶和鸡蛋准备好了."]
+			id: "0893EFCAC7031FEA"
+			rewards: [
+				{
+					id: "2C168199050CC470"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "688019DBD32BF755"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+				{
+					id: "579A8B2C029B3EFD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1AA73DEFAA50FDF6"
+					item: "minecraft:cake"
+					type: "item"
+				}
+			]
+			title: "你可以拥有蛋糕并吃掉它."
+			x: -8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["361DFDB1E1352D6B"]
+			description: ["你应该已经拥有所需的一切了."]
+			id: "1D48298525EEADC9"
+			rewards: [
+				{
+					count: 3
+					id: "7EAE8BCBABAA8B89"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					id: "04AB9DC101FCAB74"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "在我身上撒些糖"
+			tasks: [
+				{
+					count: 3L
+					id: "56CAB3D2E3421C7C"
+					item: "minecraft:sugar"
+					type: "item"
+				}
+			]
+			title: "你真甜."
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["28C9EDBF6607E180"]
+			description: ["这个方块为多方块厨房提供水.\\n\\n它也可以通过电缆或管道抽水来提供无限水."]
+			hide_dependency_lines: true
+			id: "0EFF1AA37772156B"
+			rewards: [
+				{
+					id: "2B2B365E281A6940"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					id: "62FB77230F1D9F9B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "139855B12BA13469"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "为什么用3个方块当1个方块就能搞定"
+			tasks: [
+				{
+					id: "2872A1297BE6C40D"
+					item: "cookingforblockheads:sink"
+					type: "item"
+				}
+			]
+			title: "&a水槽&f = 无限水"
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			description: ["&9&a植物盆&f&r让你轻松种植资源!\\n\\n这些盆会自动生长你放入的几乎所有东西,甚至可以升级以实现自动化!"]
+			id: "01B70A4F230ED036"
+			rewards: [
+				{
+					count: 2
+					id: "0AC970B512BC6821"
+					item: "minecraft:terracotta"
+					type: "item"
+				}
+				{
+					id: "5E4853D67766A132"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1958DBFE401157E6"
+					item: "botanypots:terracotta_botany_pot"
+					type: "item"
+				}
+			]
+			title: "&a植物盆&f"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["01B70A4F230ED036"]
+			description: ["漏斗盆会自动输出到其下方的存储中.这可以用来自动化你所有的作物!"]
+			id: "2715BECC5E6FFA64"
+			rewards: [
+				{
+					id: "3CE68937F914479A"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+				{
+					id: "1AC7BCFCCC100F4C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "572F01124B2232CD"
+					item: "botanypots:terracotta_hopper_botany_pot"
+					type: "item"
+				}
+			]
+			title: "自动化盆"
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"此任务由&eAllTheMods Staff&r或&2社区贡献者&r创作,用于AllTheMods Modpacks."
+				"由于所有&eAllTheMods&r包都根据&e保留所有权利&r许可,此任务不允许在未经&eAllTheMods团队&r明确许可的情况下用于任何非其发布的公共包中."
+				""
+				""
+				""
+				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "3EA60EB491270B5F"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "3807253D85162D5C"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+				{
+					id: "2BAD52B6D293140F"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+			]
+			x: 0.5d
+			y: -1.5d
+		}
+	]
+	title: "食物与农业"
+}

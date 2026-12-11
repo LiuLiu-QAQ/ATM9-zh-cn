@@ -1,0 +1,374 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pylons"
+	group: "35A88CA0DDED1092"
+	icon: "pylons:infusion_pylon"
+	id: "5712300EF4E5E846"
+	images: [
+		{
+			height: 3.0d
+			image: "atm:textures/questpics/pylons/pylon_harvester.png"
+			rotation: 0.0d
+			width: 3.721698113207547d
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			height: 3.0d
+			image: "atm:textures/questpics/pylons/pylon_beacon.png"
+			rotation: 0.0d
+			width: 2.351585014409222d
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/pylons/pylon_zombie.png"
+			rotation: 0.0d
+			width: 1.0702702702702702d
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/pylons/pylon_skeleton.png"
+			rotation: 0.0d
+			width: 0.8177339901477833d
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			image: "atm:textures/questpics/pylons/pylon_panda.png"
+			rotation: 0.0d
+			width: 1.5126050420168067d
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/pylons/pylon_title.png"
+			rotation: 0.0d
+			width: 3.8596491228070176d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			height: 3.0d
+			image: "atm:textures/questpics/pylons/pylon_no.png"
+			rotation: 0.0d
+			width: 3.308300395256917d
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/pylons/pylon_no.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/pylons/pylon_no.png"
+			rotation: 0.0d
+			width: 1.1027667984189724d
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			height: 1.6d
+			image: "atm:textures/questpics/pylons/pylon_no.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["实用塔（Pylons）是由我们自己的 Mutant Gumdrop 制作的精彩模组！\n\n不要因为模组体量小就低估它！它提供了许多实用的塔，可用于多种用途，让 Minecraft 玩起来更轻松。\n\n要开始，你需要一些&a磨制黑石&f来制作它们。"]
+			id: "30B0240543253EFB"
+			rewards: [{
+				id: "1868F9F8FDFD86EA"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "576428EF1CDDEF96"
+				item: "minecraft:polished_blackstone"
+				type: "item"
+			}]
+			title: "&l实用塔 (Pylons)"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"30B0240543253EFB"
+				"403F76908A8A5661"
+			]
+			description: ["驱逐塔用于阻止他人进入你的领地。放置后，它会阻止任何未加入白名单的玩家进入周围设定数量的区块。区块范围可在其 GUI 左上角设置为 1x1、3x3 或 5x5 区块。另外，它不能放置得离世界出生点太近。我们知道你们这些捣蛋鬼想干什么，但我们不会答应的！要添加玩家白名单，请查看玩家过滤卡任务！"]
+			id: "32E52AD6EF194A60"
+			rewards: [
+				{
+					count: 3
+					id: "3CF4155E1C75F1ED"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "108B425C4249238C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "3644DD329B1CF04B"
+				item: "pylons:expulsion_pylon"
+				type: "item"
+			}]
+			x: 1.7999999999999998d
+			y: -1.7999999999999998d
+		}
+		{
+			dependencies: [
+				"30B0240543253EFB"
+				"011F787E620DE9E8"
+			]
+			description: ["你是否厌烦僵尸在你的基地生成？或者苦力怕、熊猫，甚至任何你能找到的生物？那你需要封禁塔。放入生物过滤卡后，它会禁用设定区块区域内该生物的生成（可在 GUI 左上角设置区块范围）。你可以放入尽可能多的生物过滤卡。"]
+			id: "5B5FC539BD1F4A73"
+			rewards: [
+				{
+					count: 2
+					id: "353EEB89FCC773A5"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "1450E88AC6333032"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "525BAD815438BF4C"
+				item: "pylons:interdiction_pylon"
+				type: "item"
+			}]
+			x: 1.7999999999999998d
+			y: 1.7999999999999998d
+		}
+		{
+			dependencies: [
+				"30B0240543253EFB"
+				"034A9FBCA6D79BB6"
+			]
+			description: ["收获塔是一个非常简单易用的自动农场。将塔放在水源上方或水源中，它就会自动收获并重新种植周围设定区域内已成熟的作物。区域可设置为塔周围的 3x3、5x5、7x7 或 9x9 方块。它需要一把锄头来处理植物，并且上方需要有一个箱子之类的容器来存放收获的作物。完成这些并开启后，它就会开始耕作！\n\n使用睡莲或肥料等大量加速方式时要小心，因为耕作速度非常快时可能会严重消耗 TPS。"]
+			id: "12ED1EE85E146A4B"
+			rewards: [
+				{
+					count: 8
+					id: "72253D5B5719D67C"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					id: "38AF22A70C61D93C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "2F7ABC9758AAC23E"
+				item: "pylons:harvester_pylon"
+				type: "item"
+			}]
+			x: -1.7999999999999998d
+			y: 1.7999999999999998d
+		}
+		{
+			dependencies: [
+				"30B0240543253EFB"
+				"09D18512037386C1"
+			]
+			description: ["灌注塔的工作原理类似信标，但效果更好、成本更低！通过药水过滤卡放入药水效果后，只要你处于设定的区块区域内，它就会持续给予你该药水效果。"]
+			id: "18246A48C20B29D8"
+			rewards: [
+				{
+					count: 3
+					id: "76D467DBB82E49FB"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "01E65DEE57EB3B03"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "6C593196779DD911"
+				item: "pylons:infusion_pylon"
+				type: "item"
+			}]
+			x: -1.7999999999999998d
+			y: -1.7999999999999998d
+		}
+		{
+			description: ["驱逐塔会将玩家推出区域，但如果你想让附近的某些玩家留下呢？那你需要玩家过滤卡。手持过滤卡右键点击玩家，将其记录到过滤卡中，然后放进驱逐塔即可加入白名单！这样其他人被驱逐时，你的朋友不会被驱逐！此外，塔的拥有者默认不会被驱逐。"]
+			hide_details_until_startable: false
+			id: "403F76908A8A5661"
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [{
+				id: "13CE484A5B1A097A"
+				item: "pylons:player_filter"
+				type: "item"
+			}]
+			x: 3.15d
+			y: -3.15d
+		}
+		{
+			description: ["要设置生物过滤卡，只需手持它点击你不想再看到的生物。每张过滤卡只能记录 1 种生物，所以如果你想让僵尸、骷髅、蜘蛛、苦力怕和末影人不再生成，就需要 5 张生物过滤卡。你可以通过点击不同生物来更换卡中的生物。"]
+			id: "011F787E620DE9E8"
+			rewards: [{
+				count: 10
+				id: "59E5500081B17596"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [{
+				id: "5A8DC1B4A3A8A7FC"
+				item: "pylons:mob_filter"
+				type: "item"
+			}]
+			x: 3.15d
+			y: 3.15d
+		}
+		{
+			description: ["要将药水效果放入过滤卡，你需要填充一张药水过滤卡。方法是：身上带有药水效果时，手持药水过滤卡右键点击，将该效果从你身上移除并加入过滤卡，重复直到卡片填满并激活。这也适用于模组药水效果，或通常无法通过药水获得的效果，如急迫或抗性提升。"]
+			id: "09D18512037386C1"
+			rewards: [
+				{
+					id: "1C3FD71F1EEE4828"
+					item: "minecraft:brewing_stand"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "79D689AB8042F8DD"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [{
+				id: "420D062D40DDE5CB"
+				item: "pylons:potion_filter"
+				type: "item"
+			}]
+			x: -3.15d
+			y: -3.15d
+		}
+		{
+			description: ["收获塔需要一把锄头才能工作。没有耐久度或不可损坏的锄头可以永久使用；有耐久度的锄头则需要更换。"]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_hoe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "034A9FBCA6D79BB6"
+			rewards: [{
+				id: "42FFCBCEDF641E38"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:unbreaking"
+							lvl: 3s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [{
+				id: "616C07AFBAFA7AE4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:hoes"
+					}
+				}
+				type: "item"
+			}]
+			title: "锄头"
+			x: -3.15d
+			y: 3.15d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由 &6AllTheMods 团队&r 或 &2社区贡献者&r 为 AllTheMods 整合包创作。"
+				"由于所有 &6AllTheMods&r 整合包均采用 &e保留所有权利&r 许可，未经 &6AllTheMods 团队&r 明确许可，不得将此任务用于任何非该团队发布的公开整合包。"
+				""
+				""
+				""
+				"此任务被有意隐藏；如果你看到它，说明你正处于编辑模式。"
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "0D3CF665C08B598F"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "0CFA4AF383BCA317"
+					title: "AllTheMods 任务"
+					type: "checkmark"
+				}
+				{
+					id: "3B01B790551E8BB0"
+					title: "AllTheMods 任务"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+	]
+	title: "实用塔 (Pylons)"
+}

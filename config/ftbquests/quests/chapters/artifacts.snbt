@@ -1,0 +1,1011 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "artifacts"
+	group: "02FE661031A105D8"
+	icon: "artifacts:umbrella"
+	id: "7AF827D2D101D343"
+	images: [
+		{
+			height: 1.0d
+			image: "atm:textures/questpics/artifacts/artifacts_head.png"
+			rotation: 0.0d
+			width: 3.1125d
+			x: 2.5d
+			y: -9.0d
+		}
+		{
+			height: 1.0d
+			image: "atm:textures/questpics/artifacts/artifacts_hands.png"
+			rotation: 0.0d
+			width: 3.7375d
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "atm:textures/questpics/artifacts/artifacts_hands.png"
+			rotation: 0.0d
+			width: 3.7375d
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "atm:textures/questpics/artifacts/artifacts_necklace.png"
+			rotation: 0.0d
+			width: 5.15d
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "atm:textures/questpics/artifacts/artifacts_belt.png"
+			rotation: 0.0d
+			width: 2.5625d
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/artifacts/artifacts_title.png"
+			rotation: 0.0d
+			width: 10.585365853658537d
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/artifacts/artifacts_cowboy.png"
+			rotation: 0.0d
+			width: 2.67203513909224d
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/artifacts/artifacts_pool.png"
+			rotation: 0.0d
+			width: 2.5428571428571427d
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/artifacts/artifacts_flameon.png"
+			rotation: 0.0d
+			width: 2.8474320241691844d
+			x: -1.0d
+			y: -8.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/artifacts/artifacts_lucky.png"
+			rotation: 0.0d
+			width: 2.0412517780938835d
+			x: -3.0d
+			y: -8.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/artifacts/artifacts_hungry.png"
+			rotation: 0.0d
+			width: 2.766990291262136d
+			x: -5.0d
+			y: -8.0d
+		}
+		{
+			height: 1.0d
+			image: "atm:textures/questpics/artifacts/feet_olyfans.png"
+			rotation: 0.0d
+			width: 2.775d
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			image: "atm:textures/questpics/artifacts/feet_olyfans.png"
+			rotation: 0.0d
+			width: 2.775d
+			x: 4.0d
+			y: 4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["就像打开与大自然的联系. \n \n拥有&a根系靴&r, 大自然就是你最好的朋友!站在草地上时你会恢复生命值.当你在草地上吃饭时,它会像你施加了骨粉一样."]
+			id: "010607466D565B53"
+			rewards: [{
+				id: "6D6B518024477701"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "7D3BB67D10EA5245"
+				item: "artifacts:rooted_boots"
+				type: "item"
+			}]
+			title: "&a扎根靴&r"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			description: ["我没有手,我有&9鳍&r. \n \n&9鳍&r的作用相当于更好的深海行走者.你可以更快地在&9水中&r游泳和行走!"]
+			id: "3EC8A0B89788D079"
+			rewards: [{
+				id: "3DBB1369A1072D6F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "302D0A2C7FE07D17"
+				item: "artifacts:flippers"
+				type: "item"
+			}]
+			title: "&9脚蹼"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			description: ["尖刺、防滑钉、冰爪,不管它们是什么! \n \n&7坚定之靴&r让你稳稳地站在地面上.你将不会被攻击击退,也不会再在冰上滑倒."]
+			hide_details_until_startable: false
+			id: "2215FB0777D7029D"
+			rewards: [{
+				id: "23C8332FD1349813"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "4323420D7FF4F583"
+				item: "artifacts:steadfast_spikes"
+				type: "item"
+			}]
+			title: "&7坚定的靴子"
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			description: ["如果你和我一样,或者任何理智的人,你会讨厌粉雪.幸运的是,&l&3神器 (Artifacts)&r给我们提供了应对它的工具!雪鞋! \n \n雪鞋可以让你安全地走过粉雪,就像皮革靴一样.当你在任何雪地上行走时,你还会获得速度提升!"]
+			id: "74B352457BF1541B"
+			rewards: [{
+				id: "69C1A25CAD2D3CCD"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "268319B4D86AF1FA"
+				item: "artifacts:snowshoes"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			description: ["我不相信我有权限使用特定品牌的 &c跑鞋&r,所以请发挥你的想象力,想象这是什么. \n \n&c跑鞋&r 在奔跑时会给你提供速度提升,这样你就会跑得更快!同时在奔跑时会自动跳跃……"]
+			id: "4A7AEBEB87CEC274"
+			rewards: [{
+				id: "69F5A7BBB1BB1E8D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "7DABA35BECFBE1E2"
+				item: "artifacts:running_shoes"
+				type: "item"
+			}]
+			title: "&c跑鞋"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			description: ["出于某种原因,苦力怕害怕猫.苦力怕还非常愚蠢,以为你的 &7拖鞋&r 看起来像的猫是真实的. \n \n当穿上这些 &7拖鞋&r 时,所有的苦力怕都会逃离你,并且不会对你有敌意. \n \n在你受到伤害时还会发出猫咪的叫声!不过我不能保证你会总是落到脚上."]
+			id: "122E6E7CABCB17E7"
+			rewards: [{
+				id: "3A58636456616D1C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "294D97F3514A382B"
+				item: "artifacts:kitty_slippers"
+				type: "item"
+			}]
+			title: "&7猫咪拖鞋"
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			description: ["兔子,跳.兔子,跳.兔子,跳.\n\n穿上&dBunny Hoppers&r,你可以跳得比平时高一倍,并且减少一半的坠落伤害!虽然不会让你无敌于坠落伤害,但你仍然可能死亡,只是更难."]
+			id: "5040B3D29F238BC0"
+			rewards: [{
+				id: "1E6151B989D869C6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "42875442667F74F9"
+				item: "artifacts:bunny_hoppers"
+				type: "item"
+			}]
+			title: "&d兔子跳跳鞋"
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			description: ["穿上 &b这些&r,您能表演奇迹!在 &9水面&r 行走! \n \n实际上是跑在 &9水面&r 上,你必须在冲刺时才能在 &9水面&r 上跑.停下冲刺后你会开始下沉."]
+			id: "4D3379D38237F830"
+			rewards: [{
+				id: "4510DA55C581FEC0"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			subtitle: "双脚"
+			tasks: [{
+				id: "61C6CFA5DB18E2DC"
+				item: "artifacts:aqua_dashers"
+				type: "item"
+			}]
+			title: "&b水中滑翔鞋"
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			description: ["你是否讨厌需要用两样东西来开采然后熔炼矿石?现在,与 &7镐加热器&r 一起,你可以懒得更彻底! \n \n穿上 &7镐加热器&r 后,你挖到的矿石会自动被熔炼! \n \n如果你想进行矿石处理,可能要小心一点."]
+			id: "62622137648A4F56"
+			rewards: [{
+				id: "18456401DB9D3025"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			subtitle: "手部"
+			tasks: [{
+				id: "3324A34D10894F27"
+				item: "artifacts:pickaxe_heater"
+				type: "item"
+			}]
+			title: "&7镐加热器"
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			description: ["食物本身可能会很无聊,但当你搭配一些配菜时事情会大为改观!更具体地说是一份 &6洋葱圈&r! \n \n穿上 &6洋葱圈&r 后,你吃的每样食物都会让你获得轻微的急速效果."]
+			id: "50A32AC6EDBC5854"
+			rewards: [{
+				id: "59745674479F06CA"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "手部"
+			tasks: [{
+				id: "749900AF5B497E65"
+				item: "artifacts:onion_ring"
+				type: "item"
+			}]
+			title: "&6洋葱圈"
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			description: ["戴上这 &e金钩&r 将增加你从翻船敌人身上获得的经验!"]
+			id: "7188DC06A28AE30E"
+			rewards: [{
+				id: "2FBB621508A8CEF0"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "手部"
+			tasks: [{
+				id: "2F5269ABA03B3701"
+				item: "artifacts:golden_hook"
+				type: "item"
+			}]
+			title: "&e金钩"
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			description: ["用这只 &7手套&r,你将从任何被击中的敌人身上盗取生命! \n \n哦,对了,抱歉我忘了……呜呜呜呜!"]
+			id: "73FC51144FC2DA52"
+			rewards: [{
+				id: "781ED9999B2D7532"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "手部"
+			tasks: [{
+				id: "308C57B7ACB795F0"
+				item: "artifacts:vampiric_glove"
+				type: "item"
+			}]
+			title: "&7吸血手套"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			description: ["装备&6袖珍活塞&r后,你的攻击将能击退敌人更远!\n\n我很好奇,&6袖珍活塞&r和&7坚定之靴&r哪个更胜一筹?"]
+			id: "3B3BD39BA02DCA13"
+			rewards: [{
+				id: "4D40E063E2F9390D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			subtitle: "手部"
+			tasks: [{
+				id: "078D36F0A6A3F09C"
+				item: "artifacts:pocket_piston"
+				type: "item"
+			}]
+			title: "&6口袋活塞"
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			description: ["我击中的每一样东西,都将燃起熊熊烈火!!!!!"]
+			id: "427014BDE06DE631"
+			rewards: [{
+				id: "2BF8794A6D7F9115"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "手部"
+			tasks: [{
+				id: "2C689F171E77768E"
+				item: "artifacts:fire_gauntlet"
+				type: "item"
+			}]
+			title: "&c火焰护手"
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			description: ["这是 &a野性爪子&r 的另一面,这将增加你在佩戴时造成的伤害."]
+			id: "3705D303CF423804"
+			rewards: [{
+				id: "6F62F8697F0A4955"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			subtitle: "手部"
+			tasks: [{
+				id: "58EBE55746C50688"
+				item: "artifacts:power_glove"
+				type: "item"
+			}]
+			title: "&e力量手套"
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			description: ["佩戴这些 &a爪子&r 让你感到无比兴奋.肾上腺素激增,思绪停滞,力量飙升,没得比! \n \n使用 &a野性爪子&r 时,你将更快地用武器或拳头进行攻击."]
+			id: "6A452BFC8A967C39"
+			rewards: [{
+				id: "20016E77FF31BCAC"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			subtitle: "手部"
+			tasks: [{
+				id: "01D07B21B85FB2B8"
+				item: "artifacts:feral_claws"
+				type: "item"
+			}]
+			title: "&a野性爪子"
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			description: ["这是我最喜欢的几件装备之一！\n\n&9挖掘爪&r有两个效果：\n1. 提高挖掘速度，相当于给所有镐子额外附加一级效率附魔；\n2. 让你的拳头能够像石镐一样挖掘方块。\n\n无论建筑还是日常游玩都非常实用！"]
+			id: "3525D5DCC3A534D9"
+			rewards: [{
+				id: "4BFDFF2C6BA31B48"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "手部"
+			tasks: [{
+				id: "29454B0A459EAA52"
+				item: "artifacts:digging_claws"
+				type: "item"
+			}]
+			title: "&9挖掘爪&r"
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			description: ["难道你不厌烦在即将杀死一只末影人时它瞬移走吗?其实你并不讨厌,只是你爱它!你只是气恼,因为你羡慕!你想要它! \n \n拥有 &5音符腰带&r 后你就可以得到它!你将通过一次致命一击瞬移离去."]
+			id: "5DE7C4FD5FA29236"
+			rewards: [{
+				id: "0380882824DC8E99"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			subtitle: "腰带"
+			tasks: [{
+				id: "47974C878B90D0DC"
+				item: "artifacts:chorus_totem"
+				type: "item"
+			}]
+			title: "&5合唱腰带"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			description: ["完美适合泳池派对!\n\n除了看起来可爱又搞笑,&d氦气火烈鸟&r还能让你在空中游泳.没错,你没听错!在空中... 游泳...\n\n当你在空中时,比如跳跃时,你可以按下CTRL开始在空中游泳.你可以像在水里一样移动:向上游,向下游,四处游动!"]
+			id: "589F1D502F680075"
+			rewards: [{
+				id: "00D2E9494C734CA6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			subtitle: "腰带"
+			tasks: [{
+				id: "744D283E79F6357A"
+				item: "artifacts:helium_flamingo"
+				type: "item"
+			}]
+			title: "&d氦气火烈鸟"
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			description: ["'也试试泰拉瑞亚吧!' \n \n装备后,你将获得额外5颗心!也就是10点生命值!总共可以达到默认的30点生命值."]
+			id: "623796B1D7981E59"
+			rewards: [{
+				id: "3027186FA88FABC9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			subtitle: "腰带"
+			tasks: [{
+				id: "54E784C8438E430A"
+				item: "artifacts:crystal_heart"
+				type: "item"
+			}]
+			title: "&4水晶心"
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			description: ["真的需要喝吗?我不知道,它似乎只是放在那里然后起作用... \n \n有了 &6解毒容器&r,负面效果如枯萎或中毒的持续时间将被缩短!对抗女巫或凋灵骷髅时非常有用."]
+			id: "1E40ACF3E69A4100"
+			rewards: [{
+				id: "578EFA09A59C3A5D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			subtitle: "腰带"
+			tasks: [{
+				id: "6D34B89C0FD0BA2B"
+				item: "artifacts:antidote_vessel"
+				type: "item"
+			}]
+			title: "&6解药容器"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			description: ["这是一块&c磁铁&r."]
+			id: "5EB7CE3A1DCD3E9B"
+			rewards: [{
+				id: "1817838D24DCDA78"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			subtitle: "腰带"
+			tasks: [{
+				id: "1762FBFEF8647F60"
+				item: "artifacts:universal_attractor"
+				type: "item"
+			}]
+			title: "&c万能引力器"
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			description: ["在你受到火焰伤害后, &5黑曜石头骨&r 将激活为你提供火焰抗性.希望能有足够的时间让你逃离火焰!"]
+			id: "4933CF4675E77D50"
+			rewards: [{
+				id: "02568992CBF08933"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			subtitle: "腰带"
+			tasks: [{
+				id: "32245E61C3910041"
+				item: "artifacts:obsidian_skull"
+				type: "item"
+			}]
+			title: "&5黑曜石头颅&r"
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			description: ["装备&b瓶中云&r后,你可以按两次空格键进行二段跳!对于跑酷非常有帮助! \n \n还能增加你从高处坠落的耐受高度,就像&dBunny Hoppers&r一样!"]
+			id: "436E4E3515BCCDE9"
+			rewards: [{
+				id: "5F5218AF7DDA4A5E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			subtitle: "腰带"
+			tasks: [{
+				id: "3FF51BD0B49B2F93"
+				item: "artifacts:cloud_in_a_bottle"
+				type: "item"
+			}]
+			title: "&b瓶中的云"
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			description: ["什么 &9水&r? \n \n有了 &3下沉魅力&r,你如同在空气中一样穿过 &9水&r!不过仍然无法在水下呼吸..."]
+			id: "221C9EDA651144BA"
+			rewards: [{
+				id: "55AA38EE9ED49639"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "项链"
+			tasks: [{
+				id: "28FC7C19E2A3E1B9"
+				item: "artifacts:charm_of_sinking"
+				type: "item"
+			}]
+			title: "&3下沉护符"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			description: ["给你荆棘效果.不是你的盔甲,而是你!就像河豚一样!"]
+			id: "3446803FB59D8875"
+			rewards: [{
+				id: "5EF9D42C4CBE3023"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "项链"
+			tasks: [{
+				id: "0562A0A5A57E8DD8"
+				item: "artifacts:thorn_pendant"
+				type: "item"
+			}]
+			title: "&a荆棘挂坠"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			description: ["类似于 &a荆棘吊坠&r,只是热得多.等等,是真的热得多! \n \n&c火焰吊坠&r 有机会让攻击者着火!当他们着火时,&c吊坠&r 也会给予你火焰抗性."]
+			id: "27E951F4F4F6F847"
+			rewards: [{
+				id: "273EA262F2D7DECB"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "项链"
+			tasks: [{
+				id: "609310B07E907A4F"
+				item: "artifacts:flame_pendant"
+				type: "item"
+			}]
+			title: "&c火焰吊坠&r"
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			description: ["跟其他吊坠一样,这个有机会伤害你的攻击者,只是带有闪电! \n \n如果你不幸运地被闪电击中,这个也不会伤害你."]
+			id: "70C7D92844089DEB"
+			rewards: [{
+				id: "217B91C6A932A4BB"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "项链"
+			tasks: [{
+				id: "62EB681EEB76FCDB"
+				item: "artifacts:shock_pendant"
+				type: "item"
+			}]
+			title: "&b震荡挂坠"
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			description: ["有时,最好的战斗方式不是战斗,而是逃跑! \n \n有了 &4恐慌项链&r,当你受到攻击时,你会获得短暂的速度效果.刚好能让你逃走!"]
+			id: "0E716B90E60C486B"
+			rewards: [{
+				id: "22C524CB13F399AF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "项链"
+			tasks: [{
+				id: "7CC5ED6BF577834C"
+				item: "artifacts:panic_necklace"
+				type: "item"
+			}]
+			title: "&4恐慌项链"
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			description: ["大多数有生命和伤害系统的游戏都有无敌帧.在你受到伤害后,你会有几个无敌帧,这样你就不会因为简单的攻击瞬间死亡,也能获得时间反击. \n \n有了 &e十字项链&r,你会多几个无敌帧.这意味着可以更多次反击!"]
+			id: "72D6265E35814927"
+			rewards: [{
+				id: "39385ECA2FB24EB2"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "项链"
+			tasks: [{
+				id: "5AA765DFA49DA1C9"
+				item: "artifacts:cross_necklace"
+				type: "item"
+			}]
+			title: "&e十字项链"
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			description: ["这和&a迷信帽&r给你所有你需要的幸运符! \n&2幸运围巾&r给你的镐子额外增加了一级时运."]
+			id: "7503823ACDDB0491"
+			rewards: [{
+				id: "4539536E7B821D61"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "围巾"
+			tasks: [{
+				id: "07DB486C6CAF2E13"
+				item: "artifacts:lucky_scarf"
+				type: "item"
+			}]
+			title: "&2幸运围巾"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			description: ["你到哪里去了?"]
+			id: "145E7D1A88B83DDD"
+			rewards: [{
+				id: "05D654079C1B9F5C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			subtitle: "围巾"
+			tasks: [{
+				id: "3244560CD2EE978D"
+				item: "artifacts:scarf_of_invisibility"
+				type: "item"
+			}]
+			title: "&9隐形围巾"
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			description: ["今晚他将与鱼同眠. \n \n&c钓鱼帽&r 帮助你引诱鱼,并提高你获得稀有掉落的机会!"]
+			id: "29448D08C8777425"
+			rewards: [{
+				id: "08D5119D4D25F06B"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "7E2317305BD5F842"
+				item: "artifacts:anglers_hat"
+				type: "item"
+			}]
+			title: "&c钓鱼者的帽子"
+			x: 1.0d
+			y: -10.0d
+		}
+		{
+			description: ["戴上这一顶 &7牛仔帽&r 可以让你的生物像风一样快速! \n \n它看起来也很漂亮."]
+			id: "6FBE5B5D5027B32C"
+			rewards: [{
+				id: "77D71AB2874AB8F9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "7EC988A7F600F860"
+				item: "artifacts:cowboy_hat"
+				type: "item"
+			}]
+			title: "&7牛仔帽&r"
+			x: 4.0d
+			y: -10.0d
+		}
+		{
+			description: ["'它们是神奇的美味!' \n \n这顶 &a迷信帽&r 会为你击杀的生物提供额外的掠夺等级! \n \n它会与附魔叠加!"]
+			id: "5F5E43B3F51CAE9E"
+			rewards: [{
+				id: "48522341AACBFC58"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "1F1665E13DA82D42"
+				item: "artifacts:superstitious_hat"
+				type: "item"
+			}]
+			title: "&a迷信帽"
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			description: ["我们的一员!我们的一员! \n \n这顶 &e村民帽&r 会让村民相信你来自同一个村庄,从而免除外来者税.村民交易会更便宜."]
+			id: "73B73870B29DFAD9"
+			rewards: [{
+				id: "6EB5F3C9CF92E388"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "6B7D97464175DAD6"
+				item: "artifacts:villager_hat"
+				type: "item"
+			}]
+			title: "&e村民帽"
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			description: ["我看到你了! \n \n当你戴上&2夜视护目镜&r时,你可以在黑暗中看到!没有太多其他功能..."]
+			id: "2AD78E22988A92D3"
+			rewards: [{
+				id: "7C67BEBBE04DD801"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "187EE75FF4C074B4"
+				item: "artifacts:night_vision_goggles"
+				type: "item"
+			}]
+			title: "&2夜视护目镜"
+			x: 2.0d
+			y: -12.0d
+		}
+		{
+			description: ["这件 &3通气管&r 让你在进入 &9水中&r 时获得少量的水下呼吸!类似于海龟头盔!不过要小心,它会用完."]
+			id: "16255FB20F35A9D9"
+			rewards: [{
+				id: "7C177C45CE7EF70A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "4E77B753AADEF6A8"
+				item: "artifacts:snorkel"
+				type: "item"
+			}]
+			title: "&3呼吸管"
+			x: 2.0d
+			y: -11.0d
+		}
+		{
+			description: ["“那是他的帽子，蟹老板！他是一号！”\n\n与普通的&6饮水帽&r功能完全相同，只是看起来酷多了！"]
+			id: "3E0643EA9183CDAE"
+			rewards: [{
+				id: "62951CA67B5891DC"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "485807A0B369A8F7"
+				item: "artifacts:novelty_drinking_hat"
+				type: "item"
+			}]
+			title: "&9新奇饮水帽"
+			x: 3.0d
+			y: -12.0d
+		}
+		{
+			description: ["为什么要花时间坐下来享用一顿美味的家常饭菜,而你可以快速吃喝! \n \n戴上这顶非常时尚的&6帽子&r,吃喝速度会快得多."]
+			id: "2607F3DC07049785"
+			rewards: [{
+				id: "4BE1052205794E92"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "头部"
+			tasks: [{
+				id: "5D461DEF3DEDCA4A"
+				item: "artifacts:plastic_drinking_hat"
+				type: "item"
+			}]
+			title: "&6塑料饮酒帽&r"
+			x: 3.0d
+			y: -11.0d
+		}
+		{
+			description: ["这是最重要!最强大!最危险的&l&3神器 (Artifacts)&r! \n \n我甚至不确定是否应该解释它的功能,它太危险了! \n \n如果你确信你能掌控它的力量,那么也许继续阅读... \n \n现在回头还不算太晚! \n \n好吧,我已经警告过你了... \n \n当&d放屁垫&r装备时,按下Shift键有机会放屁."]
+			id: "789AF6D0A6321945"
+			rewards: [{
+				id: "182AD6DED1A3AD09"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			subtitle: "独特"
+			tasks: [{
+				id: "1572258C18AF7CED"
+				item: "artifacts:whoopee_cushion"
+				type: "item"
+			}]
+			title: "&d放屁垫"
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4564B577CB4EC046"]
+			description: ["就像普通的生牛肉一样,你可以烹饪&c永恒牛肉&r来获得&4永恒牛排&r! \n \n它的功能与&c永恒牛肉&r相似,但提供更多的食物点和饱和度."]
+			id: "161A90E134592D0E"
+			rewards: [{
+				id: "052B82F5AF8D6071"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			subtitle: "独特"
+			tasks: [{
+				id: "312B1C048832A594"
+				item: "artifacts:eternal_steak"
+				type: "item"
+			}]
+			title: "&4永恒牛排"
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			description: ["在屠宰数百头牛时,你可能会遇到一种稀有的牛肉.不是疯牛病,而是 &c永恒牛肉&r! \n \n&c永恒牛肉&r 可以像普通生牛肉一样食用,但吃掉后不会消失!不过,在你可以再次食用之前会有冷却时间. \n \n也适用于自动喂食背包!"]
+			id: "4564B577CB4EC046"
+			rewards: [{
+				id: "11871674D7964023"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			subtitle: "独特"
+			tasks: [{
+				id: "5DF60B934B5F3EBB"
+				item: "artifacts:everlasting_beef"
+				type: "item"
+			}]
+			title: "&c永恒牛肉"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			description: ["'我是玛丽·波平斯!' \n \n&4这把雨伞&r 是由 &l&3神器 (Artifacts)&r 添加的非常有用的工具!右键点击时可以像盾牌一样使用.或者你可以简单地握住它来减缓你的坠落速度!"]
+			id: "3E1A3BC8642390B3"
+			rewards: [{
+				id: "758FA82E41A36862"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			subtitle: "独特"
+			tasks: [{
+				id: "17A1084B7A6C0540"
+				item: "artifacts:umbrella"
+				type: "item"
+			}]
+			title: "&4伞"
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			description: ["&l&3神器 (Artifacts)&r 是一个神奇的模组,添加了 &l&3神器 (Artifacts)&r,使你的Minecraft体验变得更加轻松和有趣! \n \n所有的 &l&3神器 (Artifacts)&r 都可以通过探索、考古或击杀模仿者获得! \n \n模仿者出现在地下露营地,外观像普通的箱子!但一旦你靠近,它们就会攻击!"]
+			id: "5CE44C58A470E48E"
+			rewards: [{
+				id: "2E1F8B18F7C92706"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "artifacts:mimic"
+				id: "68DC39876E14FC1B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&l&3神器 (Artifacts)"
+			x: 2.5d
+			y: -7.75d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由 &6AllTheMods 团队&r 或 &2社区贡献者&r 为 AllTheMods 整合包创作。"
+				"由于所有 &6AllTheMods&r 整合包均采用 &e保留所有权利&r 许可，未经 &6AllTheMods 团队&r 明确许可，不得将此任务用于任何非该团队发布的公开整合包。"
+				""
+				""
+				""
+				"此任务被有意隐藏；如果你看到它，说明你正处于编辑模式。"
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "3B6CEC2D2DA41748"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "40AAAD7874C101F2"
+					title: "AllTheMods 任务"
+					type: "checkmark"
+				}
+				{
+					id: "41EA9328FD147F9A"
+					title: "AllTheMods 任务"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -5.0d
+		}
+	]
+	title: "&d神器 (Artifacts)&f"
+}

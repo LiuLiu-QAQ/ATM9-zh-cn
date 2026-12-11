@@ -1,0 +1,723 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apotheosis_gear"
+	group: "22FB35B0FEF1343D"
+	icon: "apotheosis:mythic_material"
+	id: "6693050B0EE71CEB"
+	images: [
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/apotheosis_gear.png"
+			rotation: 0.0d
+			width: 7.135483870967742d
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/gear_simple.png"
+			rotation: 0.0d
+			width: 1.9281437125748504d
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/gear_reforge.png"
+			rotation: 0.0d
+			width: 1.844155844155844d
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/gear_augment.png"
+			rotation: 0.0d
+			width: 1.7777777777777777d
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/gear_smith.png"
+			rotation: 0.0d
+			width: 1.8533333333333333d
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/apotheosis/gear_gem.png"
+			rotation: 0.0d
+			width: 2.0709219858156027d
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			height: 1.0d
+			image: "apotheosis:items/sigils/enhancement"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "apotheosis:items/sigils/rebirth"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "apotheosis:items/sigils/withdrawal"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "apotheosis:items/sigils/unnaming"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "apotheosis:items/sigils/socketing"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A0305BB1F8EA932"]
+			description: ["获取宝石尘需&d神化 (Apotheosis)&f宝石与铁砧.任意&d神化 (Apotheosis)&f宝石(建议仅用普通/罕见级)置于铁砧下落砸碎即可.更高效的方式是建造挽危台."]
+			id: "40926361B5A17F74"
+			rewards: [
+				{
+					count: 5
+					id: "2579209BE96C413A"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			size: 1.2d
+			tasks: [
+				{
+					id: "2610766334068246"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			title: "宝石尘"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["40926361B5A17F74"]
+			description: ["符印用于修改&d神化 (Apotheosis)&f词缀装备:清除插槽、新增插槽或移除名称.均需在&a锻造台&f、重铸台或强化台中操作."]
+			id: "6BB9490E23CBD287"
+			rewards: [
+				{
+					count: 6
+					id: "3D07F792B52E614B"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4CB60F642D59915E"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			title: "符印系统"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6BB9490E23CBD287"]
+			description: ["无名符印功能如其名.当词缀装备名称冗长时,将其与符印在锻造台合成可清除大部分名称(仅保留材质、武器类型及稀有度颜色)."]
+			id: "1124A964E1B8E0EE"
+			rewards: [
+				{
+					id: "3CED5BFC09C57FF8"
+					item: "minecraft:name_tag"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1871D86A08955E88"
+					table_id: 6573526605066559568L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "05850580F87C8745"
+					item: "apotheosis:sigil_of_unnaming"
+					type: "item"
+				}
+			]
+			title: "&7无名符印"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BB9490E23CBD287"]
+			description: ["&d神化 (Apotheosis)&f插槽系统常令新手困惑.武器护甲需插槽镶嵌宝石,若无槽怎么办？开槽符印来解决!在&a锻造台&f合成装备与符印,即可开启最多3个插槽."]
+			id: "482190A9DBE834BE"
+			rewards: [
+				{
+					id: "22A4AC549D2F3233"
+					item: "apotheosis:sigil_of_socketing"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5EDD470D877929D5"
+					table_id: 7384360297332422647L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1354E0A2E840D42D"
+					item: "apotheosis:sigil_of_socketing"
+					type: "item"
+				}
+			]
+			title: "&5开槽符印"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["打造强力装备离不开&d神化 (Apotheosis)&f词缀,而这一切始于宝石."]
+			id: "5A0305BB1F8EA932"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "301B954DFF53489C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "apotheosis:affix/gem"
+					criterion: ""
+					id: "61A0FDFECECB6FFF"
+					type: "advancement"
+				}
+			]
+			title: "&d神化 (Apotheosis)&f装备"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["40926361B5A17F74"]
+			description: ["&a挽危台&f终可替代铁砧获取材料与宝石尘.可回收带词缀的工具护甲获取原材料,亦能莫名分解马铠."]
+			id: "1A507E77BF750F60"
+			rewards: [
+				{
+					id: "7C325B254D2F9549"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "14B79330933FD83E"
+					item: "apotheosis:salvaging_table"
+					type: "item"
+				}
+			]
+			title: "挽危台"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A507E77BF750F60"]
+			id: "70D60687AAB145FE"
+			rewards: [
+				{
+					count: 3
+					id: "26ABC6C223985753"
+					item: "apotheosis:common_material"
+					type: "item"
+				}
+			]
+			size: 0.95d
+			subtitle: "普通"
+			tasks: [
+				{
+					id: "650CAE5254152FB9"
+					item: "apotheosis:common_material"
+					type: "item"
+				}
+			]
+			title: "&7神秘碎片材料&n"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A507E77BF750F60"]
+			id: "0A70CC1A0F4F1CD1"
+			rewards: [
+				{
+					count: 3
+					id: "4BBFAD124EE92BED"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			size: 0.95d
+			subtitle: "罕见"
+			tasks: [
+				{
+					id: "70594E0D8666EB60"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			title: "&2岁月织纹布"
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1A507E77BF750F60"]
+			id: "40C8A9DF4581FF8C"
+			rewards: [
+				{
+					count: 3
+					id: "0B6CB6E01FDAC37E"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+			]
+			size: 0.95d
+			subtitle: "稀有"
+			tasks: [
+				{
+					id: "71D7450548341CEB"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+			]
+			title: "&9&a发光水晶碎片&f"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1A507E77BF750F60"]
+			id: "061244C38F05CBFE"
+			rewards: [
+				{
+					count: 3
+					id: "5D401F212458026B"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.95d
+			subtitle: "史诗"
+			tasks: [
+				{
+					id: "6BED70FB7EF343B8"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			title: "&5奥术之种"
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1A507E77BF750F60"]
+			id: "738FB4AC92679507"
+			rewards: [
+				{
+					id: "151067FE2B8D5BEE"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			size: 0.95d
+			subtitle: "神话"
+			tasks: [
+				{
+					id: "68C43D5FAB4FB1FB"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			title: "&e神铸珍珠"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0A70CC1A0F4F1CD1"]
+			description: ["&a简易&f重铸台的使用方式类似&a附魔台&f,但用于词缀系统.消耗经验值,配合宝石尘、稀有度材料、重生印记和已附加词缀的物品,即可重置词缀属性.此装置亦可提升词缀物品的稀有度,最高可达稀有级别."]
+			id: "375359043E71349C"
+			rewards: [
+				{
+					count: 3
+					id: "79DD1566F31F63C9"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2D2CA0A0899233C5"
+					item: "apotheosis:simple_reforging_table"
+					type: "item"
+				}
+			]
+			title: "简易重铸台"
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"375359043E71349C"
+				"061244C38F05CBFE"
+			]
+			description: ["强化重铸台具备简易版所有功能且更为强大,可处理史诗与神话级词缀!"]
+			id: "166DF03D93BC11F1"
+			rewards: [
+				{
+					count: 3
+					id: "705ACD5F9E420F18"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "34D325EA464BEEEC"
+					item: "apotheosis:reforging_table"
+					type: "item"
+				}
+			]
+			title: "(强化版)重铸台"
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["359E1FFAB18FE50F"]
+			description: ["&a宝石切割台&f!若需提升宝石稀有度,必须使用此工作台.将两颗同种宝石与稀有度材料放入,即可升级宝石稀有度并增强其效力."]
+			id: "544011D1C48D8E65"
+			rewards: [
+				{
+					count: 10
+					id: "3B0E731D612ECA80"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4241A0F3897E9DF0"
+					item: "apotheosis:gem_cutting_table"
+					type: "item"
+				}
+			]
+			title: "宝石进阶指南"
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["40926361B5A17F74"]
+			description: ["获得工具与宝石后如何组合？首先确保工具存在未镶嵌的插槽(插槽机制详见药水瓶与印记章节).若有空槽,可在&a锻造台&f中组合工具与宝石.若对当前镶嵌宝石不满意,则可能需要..."]
+			id: "359E1FFAB18FE50F"
+			rewards: [
+				{
+					count: 2
+					id: "52E0A2CFCA537D12"
+					item: "minecraft:smooth_stone"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "69CF59A7A4E03D1F"
+					item: "minecraft:smithing_table"
+					type: "item"
+				}
+			]
+			title: "宝石镶嵌指南"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["544011D1C48D8E65"]
+			description: ["宝石品质越高,属性越强!无瑕级位列次席,完美级方为巅峰."]
+			id: "47317516A98016C0"
+			rewards: [
+				{
+					id: "314A0EB4D43A8162"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/mythic_gem"
+					criterion: ""
+					id: "2CA5B077B6357FB0"
+					type: "advancement"
+				}
+			]
+			title: "无瑕宝石"
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["40926361B5A17F74"]
+			description: ["词缀武器的获取途径多样,如何识别？此类武器名称通常极长,包含武器类型及前持有者信息,并以稀有度颜色标识:绿色代表精良,蓝色代表稀有,以此类推.同时必定附带增益属性或至少提升可附魔性."]
+			id: "67422A235EBAD4CF"
+			rewards: [
+				{
+					count: 9
+					id: "28175FB7B29B97F4"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/root"
+					criterion: ""
+					id: "1129E77C7FCEC1CA"
+					type: "advancement"
+				}
+			]
+			title: "词缀装备解析"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["67422A235EBAD4CF"]
+			description: ["神话词缀可提供顶级属性,因此神话武器才是终极目标.祝君得偿所愿!"]
+			id: "68DD99B788216006"
+			rewards: [
+				{
+					id: "078C3AA7A00D3A57"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/mythic"
+					criterion: ""
+					id: "2FF1889B361964B9"
+					type: "advancement"
+				}
+			]
+			title: "巅峰之作"
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6BB9490E23CBD287"]
+			description: ["幸得&d神化 (Apotheosis)&f之力,工具插槽拆卸如今更为便捷!无需在保留工具或宝石间抉择,两者皆可保全.在&a锻造台&f中对词缀工具使用摘取印记,即可分离宝石."]
+			id: "12FF7B644D595DB8"
+			rewards: [
+				{
+					count: 2
+					id: "2789B8FBD22C9082"
+					item: "apotheosis:sigil_of_withdrawal"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "551FE961FD39CF5F"
+					table_id: 6573526605066559568L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "05BB4B9BC2AD334E"
+					item: "apotheosis:sigil_of_withdrawal"
+					type: "item"
+				}
+			]
+			title: "&a摘取印记"
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6BB9490E23CBD287"]
+			description: ["强化台需以不同印记作为能源,此能源即为强化印记."]
+			id: "0DE2806193C95C76"
+			rewards: [
+				{
+					count: 2
+					id: "5FEBD2D3E6625E4B"
+					item: "apotheosis:sigil_of_enhancement"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4650D669519E96EC"
+					table_id: 3660063683786346191L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "79C38B2C3E81465D"
+					item: "apotheosis:sigil_of_enhancement"
+					type: "item"
+				}
+			]
+			title: "&e强化印记"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6BB9490E23CBD287"]
+			description: ["&a重生印记&f是简易版与强化版重铸台的能源.当然,仍需配合其他材料及待改造物品方可运作."]
+			id: "46429C82843C6433"
+			rewards: [
+				{
+					count: 3
+					id: "7994B6940E0C4A3C"
+					item: "apotheosis:sigil_of_rebirth"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "606B38EFAEC31B8A"
+					table_id: 6573526605066559568L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "57897C809F49C7D9"
+					item: "apotheosis:sigil_of_rebirth"
+					type: "item"
+				}
+			]
+			title: "&d重生印记"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"738FB4AC92679507"
+				"0DE2806193C95C76"
+			]
+			description: ["此乃打造完美词缀的终极设备.需集齐强化台、工具及强化印记.三者齐备后,天下尽在掌握:可重置词缀、指定特定词缀或升级套装词缀!"]
+			id: "19D0D7433C5B43EE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "22F37D1A686C3E75"
+					table_id: 3660063683786346191L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2156F3BDE42FAB49"
+					table_id: 6016109340720845000L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "622924E5D10096F1"
+					item: "apotheosis:augmenting_table"
+					type: "item"
+				}
+			]
+			title: "(终极)强化台"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作,用于AllTheMods整合包."
+				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经明确授权,此任务不得用于&eAllTheMods团队&r以外的任何公开整合包."
+				""
+				""
+				""
+				"此任务已被故意隐藏,若您能看到此说明,说明您正处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "1AA94E54CA6F011B"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "33D05E0254401672"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+				{
+					id: "67BD6B7EF48B9CA4"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+			]
+			x: -1.5d
+			y: -0.5d
+		}
+	]
+	title: "&d神化 (Apotheosis)&f 装备"
+}

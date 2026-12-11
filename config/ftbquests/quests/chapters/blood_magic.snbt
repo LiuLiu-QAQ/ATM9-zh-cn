@@ -1,0 +1,1977 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "blood_magic"
+	group: "02FE661031A105D8"
+	icon: "bloodmagic:altar"
+	id: "004F28C5C85F467B"
+	images: [
+		{
+			height: 0.3d
+			hover: ["合成&aATM之星&f所需"]
+			image: "allthetweaks:item/atm_star"
+			rotation: 0.0d
+			width: 0.3d
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			height: 3.0d
+			image: "atm:textures/questpics/bloodmagic/bloodmagic_tier1.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: -35.0d
+			y: 10.0d
+		}
+		{
+			height: 3.5d
+			image: "atm:textures/questpics/bloodmagic/bloodmagic_tier2.png"
+			rotation: 0.0d
+			width: 4.5d
+			x: -35.0d
+			y: 4.0d
+		}
+		{
+			height: 4.5d
+			image: "atm:textures/questpics/bloodmagic/bloodmagic_tier3.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: -26.0d
+			y: 4.0d
+		}
+		{
+			height: 7.0d
+			image: "atm:textures/questpics/bloodmagic/bloodmagic_tier4.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: -26.0d
+			y: 11.0d
+		}
+		{
+			height: 10.0d
+			image: "atm:textures/questpics/bloodmagic/bloodmagic_tier5.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: -14.0d
+			y: 8.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: -90.0d
+			width: 2.0d
+			x: -35.0d
+			y: 6.5d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -31.0d
+			y: 4.0d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: 90.0d
+			width: 2.0d
+			x: -26.0d
+			y: 7.5d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/helper_arrow.png"
+			rotation: -45.0d
+			width: 2.0d
+			x: -21.5d
+			y: 10.0d
+		}
+	]
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"欢迎来到&c&d血魔法 (Blood Magic)&f&f!"
+				""
+				"本模组的核心在于利用敌人(或自身)的血液来制造强力物品和构建能量网络!"
+				""
+				"指南书中包含关于该模组的所有信息,如需帮助可随时查阅."
+			]
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "bloodmagic:guide"
+				}
+			}
+			id: "3A9B90A453C933C4"
+			rewards: [
+				{
+					id: "5A846312CB17F978"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "bloodmagic:guide"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "725485AD36712DE7"
+					item: "minecraft:raw_gold"
+					type: "item"
+				}
+			]
+			title: "欢迎来到&c&d血魔法 (Blood Magic)&f"
+			x: -30.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A9B90A453C933C4"]
+			description: [
+				"要开始&d血魔法 (Blood Magic)&f之旅,我们需要先收集一些血液."
+				""
+				"为此需要合成&d&a牺牲匕首&f&r和&4&a血之祭坛&f&r."
+				""
+				"请将祭坛放置在周围有充足空间的位置,未来可能需要进一步扩建."
+				""
+				"要获取血液,请站在祭坛旁然后...嗯...使用匕首.您会受到少量伤害,但&o这是为了崇高的事业&r."
+				""
+				"每次刺击可生成约200点生命源质(LP)."
+			]
+			icon: "bloodmagic:altar"
+			id: "3DA7D0BA045CE7AB"
+			rewards: [
+				{
+					id: "2DE0010C8535C460"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4035D131781BA3B1"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "49E5D4B7057851E7"
+					item: {
+						Count: 1
+						id: "bloodmagic:sacrificialdagger"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "41D32B8152806B22"
+					item: "bloodmagic:altar"
+					type: "item"
+				}
+			]
+			title: "收集&c血液"
+			x: -28.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DA7D0BA045CE7AB"]
+			description: [
+				"我们需要将&a生命源质&f(即LP或血液)注入石头中."
+				""
+				"在祭坛内放置存有1000LP的石头即可制成&a空白石板&f.您将需要大量此类石板."
+			]
+			id: "6AAB831CB3FB536A"
+			rewards: [
+				{
+					id: "01162A1F9A3B0A4D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "41A8D927838C237B"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "7CBFE84B4FE3DC01"
+					item: "bloodmagic:blankslate"
+					type: "item"
+				}
+			]
+			title: "制作石板"
+			x: -26.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6AAB831CB3FB536A"]
+			description: [
+				"为了使用血液制作更多物品,我们需要用&9&a空白符文&f&r环绕祭坛来进行升级."
+				""
+				"您可以选择将四个主方向的&a空白符文&f替换为诸如&e&a速度符文&f&r之类的符文.这些符文会影响祭坛的功能."
+				""
+				"以下是建造二级祭坛的示例,您也可以在指南书中查看示意图."
+				""
+				"注意:在建造二级祭坛前,除&a空白符文&f外,只有&a速度符文&f可用,后续可进行替换."
+			]
+			icon: "bloodmagic:altar"
+			id: "4B51189C36B8D291"
+			min_width: 350
+			rewards: [
+				{
+					id: "4C507A1D9293C777"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "60C63C6C24A4C313"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "pentagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "4CDFCAAED8ABB615"
+					item: "bloodmagic:blankrune"
+					type: "item"
+				}
+			]
+			title: "将祭坛升级至二级"
+			x: -24.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B51189C36B8D291"]
+			description: ["祭坛升至II级后,可制作更高级符文.继续&d血魔法 (Blood Magic)&f之旅需要强化板岩,包括进行某些仪式."]
+			id: "2C3CA7B9D1A7DC47"
+			rewards: [
+				{
+					id: "448B572D6386F058"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34915581C600A4B8"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "4CEA3279AF0BEE01"
+					item: "bloodmagic:reinforcedslate"
+					type: "item"
+				}
+			]
+			x: -22.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DA7D0BA045CE7AB"]
+			description: [
+				"&9&a虚弱气血宝珠&f&r用于储存血液(或LP),可在祭坛间传输血液,也是多种合成配方材料."
+				""
+				"合成时需将钻石置于&a血之祭坛&f顶部,并生成足量LP完成制作."
+				""
+				"手持&a血之宝珠&f右键可消耗自身生命值充能,此举同时会将灵魂绑定至灵魂网络. :)"
+				""
+				"也可将宝珠放入含LP的&a血之祭坛&f充能.祭坛的&a速度符文&f越多,充能效率越高."
+			]
+			id: "5BF29A151A04FEF0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7260A652122EADE4"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "最大储量5000点LP"
+			tasks: [
+				{
+					id: "65E0BEE90716B68C"
+					item: "bloodmagic:weakbloodorb"
+					type: "item"
+				}
+			]
+			title: "便携储血装置"
+			x: -28.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["375FF0D8ACD2E17F"]
+			description: [
+				"III级祭坛可开启仪式系统."
+				""
+				"仪式需&a主仪式石&f及若干普通&a仪式石&f构建法阵."
+				""
+				"首先制作大量&a仪式石&f及&a主仪式石&f,这些是启动仪式的核心方块."
+			]
+			icon: "bloodmagic:masterritualstone"
+			id: "4578C0EE82F66BD9"
+			rewards: [
+				{
+					id: "706F037413BB3D25"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16F4D172FABD38C4"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "6995C629EAA148F5"
+					item: "bloodmagic:masterritualstone"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "32F2BC0D3AA69E25"
+					item: "bloodmagic:ritualstone"
+					type: "item"
+				}
+			]
+			title: "I级仪式"
+			x: -18.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2C3CA7B9D1A7DC47"]
+			description: ["此符文提升从非玩家生物采血时获取的LP量.每块符文提供10%的额外获取量(加成可叠加)."]
+			id: "08F28A9E4DEA7CD0"
+			rewards: [
+				{
+					id: "23EBA079A86E799A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C106D8316F38DAE"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6C6CDA42FB379A80"
+					item: "bloodmagic:sacrificerune"
+					type: "item"
+				}
+			]
+			x: -22.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B51189C36B8D291"]
+			description: [
+				"现在可刺取他人血液为己所用!"
+				""
+				"用此匕首刺击祭坛两格范围内的生物会立即将其击杀,LP将注入祭坛!"
+				""
+				"若祭坛周围有献祭符文,每次击杀可获得更多LP."
+				""
+				"另外——这16个鸡蛋绝对不是为了让你养鸡取血,纯粹是烹饪材料(认真脸)."
+			]
+			id: "5361F72BAB72D318"
+			rewards: [
+				{
+					id: "050236926D942519"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 16
+					id: "217032A5D292D4A1"
+					item: "minecraft:egg"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A545D851730E5B5"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "厌倦了&a尖利&f自己？"
+			tasks: [
+				{
+					id: "5D7178C2EF652773"
+					item: "bloodmagic:daggerofsacrifice"
+					type: "item"
+				}
+			]
+			x: -24.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"6AAB831CB3FB536A"
+				"506D48AD9FB2E89D"
+			]
+			description: [
+				"&4&a狱火锻炉&f&r是&d血魔法 (Blood Magic)&f中制作特定物品的核心设备."
+				""
+				"需消耗&d&a恶魔意志&f&r驱动,可制作包括&b&a感知之剑&f&r在内的多种物品."
+			]
+			id: "7BA086472D87D705"
+			rewards: [
+				{
+					id: "65BAEBCF71A95208"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "674C18BAD74BCDAA"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "59D4952D3D164F6D"
+					item: "bloodmagic:soulforge"
+					type: "item"
+				}
+			]
+			title: "&4&a狱火锻炉&f"
+			x: -27.0d
+			y: -3.959183673469383d
+		}
+		{
+			dependencies: ["11D37E7391B49A88"]
+			description: [
+				"总不能永远依赖&a灵魂投网&f."
+				""
+				"&a感知之剑&f能高效收集&a恶魔意志&f,只需用此剑击杀敌对生物即可掉落."
+			]
+			id: "7C8D74692C963000"
+			rewards: [
+				{
+					id: "40D83B6E12A16952"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6CBBC06B94BF333B"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "72A92CB3A5DA9044"
+					item: {
+						Count: 1
+						id: "bloodmagic:soulsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&a感知之剑&f"
+			x: -27.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7BA086472D87D705"]
+			description: [
+				"&a恶魔意志&f极易在物品栏中堆积."
+				""
+				"因其需求量巨大,需制作专用存储设备.&9地狱魂石&r正是理想解决方案."
+				""
+				"我们将首批&a恶魔意志&f用于合成&b&a微尘地狱魂石&f&r,其最大储量64单位."
+				""
+				"注意:若丢弃物品栏中的&a恶魔意志&f,魂石会自动吸收储存."
+			]
+			id: "11D37E7391B49A88"
+			rewards: [
+				{
+					id: "3C98676E7D871A75"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51113031E18ACFAF"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1E4979886B89B2AD"
+					item: {
+						Count: 1
+						id: "bloodmagic:soulgempetty"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "储存&a[原生]恶魔意志&f"
+			x: -27.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["11D37E7391B49A88"]
+			description: ["意志存储设备的升级版,最大储量提升至256单位."]
+			id: "487275B970530E3F"
+			rewards: [
+				{
+					id: "6C398EB3B8CC167B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27780A18A67529DA"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "55AF014185F20835"
+					item: {
+						Count: 1
+						id: "bloodmagic:soulgemlesser"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			x: -26.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["487275B970530E3F"]
+			description: ["最大储量提升至1024单位."]
+			id: "626C07DB8B8C5A04"
+			rewards: [
+				{
+					id: "0B2775EDC84F8DBC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1DAD375F1A2AF5E4"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "04BCD1D949FCB24D"
+					item: {
+						Count: 1
+						id: "bloodmagic:soulgemcommon"
+						tag: {
+							souls: 0.0d
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -27.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["626C07DB8B8C5A04"]
+			description: ["这是&a恶魔意志&f的最大存储物品,最多可容纳4096点意志."]
+			id: "20458B8987CD6CB9"
+			rewards: [
+				{
+					id: "706507A5BDE8CAF5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07407D2054217DCA"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "25B30F1BCCEE920A"
+					item: {
+						Count: 1
+						id: "bloodmagic:soulgemgreater"
+						tag: {
+							souls: 0.0d
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -28.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5886C648D14180E1"]
+			description: [
+				"在新型祭坛中将&a强化石板&f与血液结合可获得&a灌输石板&f."
+				""
+				"这是我们&d血魔法 (Blood Magic)&f之旅的下阶段升级."
+			]
+			id: "375FF0D8ACD2E17F"
+			rewards: [
+				{
+					id: "467291771E176EC8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13713EA50BB82824"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "2BEC3F34860494B0"
+					item: "bloodmagic:infusedslate"
+					type: "item"
+				}
+			]
+			x: -18.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["375FF0D8ACD2E17F"]
+			description: ["每枚容量符文可使祭坛总容量提升20%%."]
+			id: "0B2B8247DA280E90"
+			rewards: [
+				{
+					id: "7CF045B2A95086EB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "41758E5DA17E2FDF"
+					item: "bloodmagic:altarcapacityrune"
+					type: "item"
+				}
+			]
+			x: -17.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["375FF0D8ACD2E17F"]
+			description: ["每枚符文可使祭坛与外部容器传输生命源质(LP)的流速提升20%%."]
+			id: "47B985B56C582D6A"
+			rewards: [
+				{
+					id: "31EA9D6A3290C38D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "00D5D96DA535CFE7"
+					item: "bloodmagic:dislocationrune"
+					type: "item"
+				}
+			]
+			x: -18.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["431C44439CA54077"]
+			description: [
+				"这是当前尚有用途的最后一块石板..."
+				""
+				"暂时如此."
+			]
+			id: "7CA3AE708F46CEBF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D292D3B1B5098EE"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "338AE6A0C0C7D4C4"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+				{
+					id: "2D17D4A2BDBC45E6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "57F75D0B2554BA61"
+					item: "bloodmagic:demonslate"
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7CA3AE708F46CEBF"]
+			description: ["每枚符文使祭坛容量获得7.5%%的乘数增长.该效果在基础容量符文之后生效."]
+			id: "6C0D4CBC089988ED"
+			rewards: [
+				{
+					id: "2A8726C8BB765154"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0B14A7CBC056CC9F"
+					item: "bloodmagic:bettercapacityrune"
+					type: "item"
+				}
+			]
+			x: -14.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7CA3AE708F46CEBF"]
+			description: [
+				"当祭坛未用于合成或灌注血之宝珠时,此符文可生成1000LP的缓冲储备."
+				""
+				"物品放入祭坛时将立即消耗储备能量并作用于该物品."
+				""
+				"放置后无需等待!"
+			]
+			id: "6C57FF70679AF123"
+			rewards: [
+				{
+					id: "5E890AEA3E9B9188"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "73F90730D99D6384"
+					item: "bloodmagic:chargingrune"
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2214B7DCE4075A02"]
+			description: ["你过于强大了."]
+			id: "396AA75774059D0B"
+			optional: true
+			rewards: [
+				{
+					id: "493159D4211DD8E5"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "798065D5E6460699"
+					table_id: 5564196992594175882L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "600A5AEE6C546B4C"
+					item: "bloodmagic:etherealslate"
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7CA3AE708F46CEBF"]
+			description: [
+				"此符文可加速其他符文(如充能符文或&a转位符文&f)的运作."
+				""
+				"每符文减少1刻延迟,最低可提速至&a每刻&f运作1次."
+			]
+			id: "0EE2D22A577D10B0"
+			rewards: [
+				{
+					id: "0FDD0D502E4E581C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7EB95246A2F0981D"
+					item: "bloodmagic:accelerationrune"
+					type: "item"
+				}
+			]
+			x: -13.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0E8418B42A744030"]
+			description: [
+				"&a血命果&f可从隐秘领域的战利品箱中获取,用于进一步升级祭坛!"
+				""
+				"获取后可种植培育,但会产出两种可能产物."
+				""
+				"自然生长将获得更多&a血命果&f(可制成油脂).若以鲜血浇灌......"
+			]
+			id: "50A28E1946047A6E"
+			rewards: [
+				{
+					id: "4899CDA6BDDEB8C3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2D780C226FCF4A03"
+					item: "bloodmagic:weak_tau"
+					type: "item"
+				}
+			]
+			x: -16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50A28E1946047A6E"]
+			description: [
+				"如同本整合包所有事物,&c此果实渴求鲜血&r.种植后果实上方需禁锢生物."
+				""
+				"它将汲取生物生命力转化为&a饱满血命果&f."
+			]
+			id: "5E2D15E4A410B5DA"
+			rewards: [
+				{
+					id: "5511EA668DC7B429"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1ED8BE4C480178A5"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "102AEEB23B1AA7EF"
+					item: "bloodmagic:strong_tau"
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["375FF0D8ACD2E17F"]
+			description: [
+				"&e&a炼金反应炉&f&r虽未完全实装,其功能类似熔炉."
+				""
+				"目前是获取&c&a虚弱气血碎片&f&r的唯一途径,该材料为升级祭坛所需."
+			]
+			id: "308581359FEF32E9"
+			rewards: [
+				{
+					id: "7798ABBC4BAB13CC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "438B3074141BDD0D"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "1589663D302CE21E"
+					item: "bloodmagic:alchemicalreactionchamber"
+					type: "item"
+				}
+			]
+			x: -16.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["375FF0D8ACD2E17F"]
+			id: "0E51D6BB2BC756B6"
+			rewards: [
+				{
+					id: "7848C02921758A7E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			subtitle: "最多容纳15万LP"
+			tasks: [
+				{
+					id: "7BB6F203FCA31A25"
+					item: "bloodmagic:magicianbloodorb"
+					type: "item"
+				}
+			]
+			x: -18.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7CA3AE708F46CEBF"]
+			id: "048BD38532A1DDCF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D41FABC4E86DDDB"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+				{
+					id: "67279306EEA316A8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			subtitle: "最多容纳100万LP"
+			tasks: [
+				{
+					id: "2F13F6D6E170BBEC"
+					item: "bloodmagic:masterbloodorb"
+					type: "item"
+				}
+			]
+			x: -15.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5E2D15E4A410B5DA"
+				"308581359FEF32E9"
+			]
+			description: [
+				"此时你应已用&a感知之剑&f收集&a恶魔意志&f.若未完成,请先推进该任务线!"
+				""
+				"结合&a饱满血命果&f与&a炼金反应炉&f,可炼制升级祭坛和&a血之宝珠&f所需的&4&a虚弱气血碎片&f&r."
+				""
+				"此过程需要&a血染恢复宝具&f(需对恶魔宝石进行数次升级)."
+			]
+			id: "25343A0C4C22AA60"
+			rewards: [
+				{
+					id: "3A386B0E3C9940DE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "217C0C4ECD47524F"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "644089E244D63E1A"
+					table_id: 4196188979167302596L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "3A104E7D6C6AA524"
+					item: "bloodmagic:weakbloodshard"
+					type: "item"
+				}
+				{
+					id: "04EAE604D8B668B3"
+					item: "bloodmagic:largebloodstonebrick"
+					type: "item"
+				}
+				{
+					id: "6C20FD13B73935A7"
+					item: {
+						Count: 1
+						id: "bloodmagic:sanguinereverter"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7CA3AE708F46CEBF"]
+			description: [
+				"现在需制作&a仪式推测杖&f的暮色版本."
+				""
+				"这将解锁更多仪式,包括通往恶魔领域的仪式."
+			]
+			id: "263925A79EBB270F"
+			rewards: [
+				{
+					id: "6647598F7C4C2325"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63B03F1E9F9EDDB2"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "46C11FFD8A06B63E"
+					item: {
+						Count: 1
+						id: "bloodmagic:duskscribetool"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "088CD8231DD1A37A"
+					item: "bloodmagic:ritualdivinerdusk"
+					type: "item"
+				}
+			]
+			title: "二级仪式"
+			x: -12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3DA7D0BA045CE7AB"]
+			description: [
+				"制作&c&a狱火锻炉&f&r前,需通过获取&b&a恶魔意志&f&r为其供能."
+				""
+				"首先制作&d&a灵魂投网&f&r捕获生物."
+				""
+				"对生物使用数次后出现白色粒子，击杀即可获得&a[原生]恶魔意志&f。"
+			]
+			id: "506D48AD9FB2E89D"
+			rewards: [
+				{
+					count: 3
+					id: "20442FD9EB780A4C"
+					item: "bloodmagic:soulsnare"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					id: "07EB91CE33392DD5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "3D1BAA6CA8B979A9"
+					item: "bloodmagic:soulsnare"
+					type: "item"
+				}
+				{
+					id: "42D29681DC076E3C"
+					item: {
+						Count: 1
+						id: "bloodmagic:basemonstersoul"
+						tag: {
+							souls: 5.0d
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "收集&a[原生]恶魔意志&f"
+			x: -28.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6AAB831CB3FB536A"]
+			description: [
+				"&9&a炼金术桌&f&r可通过玩家灵魂网络(即使用&a血之宝珠&f)中的LP来合成各种物品、催化剂等."
+				""
+				"此工作台还能转化多种材料,例如将腐肉转化为皮革、将羊毛转化为线等,非常实用!"
+			]
+			id: "7CC2D826CA6BBDDB"
+			rewards: [
+				{
+					id: "080A6AA97A0A41E9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B73167276AC7063"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33ECB0563BA9E2CB"
+					item: "bloodmagic:alchemytable"
+					type: "item"
+				}
+			]
+			x: -24.50425170068028d
+			y: -3.95d
+		}
+		{
+			dependencies: ["4B51189C36B8D291"]
+			description: [
+				"有多种符文可改变祭坛功能."
+				""
+				"例如,&a速度符文&f可使祭坛内所有合成操作速度每枚提升20%%."
+				""
+				"这是用于升级祭坛的首个符文."
+			]
+			id: "49F57CE3B472FF6D"
+			rewards: [
+				{
+					id: "422BF2738AC9D3D3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C02483B7593D250"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3EF20FD3AC7ED48B"
+					item: "bloodmagic:speedrune"
+					type: "item"
+				}
+			]
+			title: "祭坛改造"
+			x: -24.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2C3CA7B9D1A7DC47"]
+			description: [
+				"此符文可提升从玩家血液中获取LP的量 :D"
+				""
+				"每枚符文提供10%%的固定加成."
+			]
+			id: "6CE4ED7A2642674F"
+			rewards: [
+				{
+					id: "5898710F2074585F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A6A155E062CAD5B"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6692D1D1E4E4F758"
+					item: "bloodmagic:selfsacrificerune"
+					type: "item"
+				}
+			]
+			x: -21.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2C3CA7B9D1A7DC47"]
+			description: [
+				"将祭坛升至三级需总计28枚符文."
+				""
+				"需在二级祭坛符文外围,沿每边向下隔一格、向外隔两格处放置5枚血符文(空白或更高级)."
+				""
+				"随后在每个角落用任意方块搭建支柱,支柱顶端需放置比祭坛高一格的萤石块."
+				""
+				"可用&9&a占卜印记&f&r检查祭坛等级以确认建造是否正确."
+				""
+				"注:支柱可使用任意非空气方块,但顶端必须为萤石."
+			]
+			icon: "bloodmagic:altar"
+			id: "5886C648D14180E1"
+			min_width: 350
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "7698DE23F4AEC268"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "23035909D44D4BB3"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "建造时请参考指南书!"
+			tasks: [
+				{
+					count: 28L
+					id: "45FE50B70B45B915"
+					item: "bloodmagic:blankrune"
+					type: "item"
+				}
+			]
+			title: "祭坛升级:三级"
+			x: -20.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"375FF0D8ACD2E17F"
+				"25343A0C4C22AA60"
+			]
+			description: [
+				"升级祭坛需总计56枚血符文(空白或更高级)."
+				""
+				"沿袭前次方式:向下隔一格、向外隔两格,沿每边放置7枚血符文,此时基本形成金字塔结构."
+				""
+				"在新符文环&9上方&r的每个角落建造支柱,支柱高度为5格,顶端需使用&c&a血石砖&f&r或&c&a大血石砖&f&r."
+				""
+				"请查阅&a血染知书&f中&a血之祭坛&f章节,滚动至四级祭坛示意图.点击眼睛图标可查看立体结构,所有信息均在其中."
+			]
+			icon: "bloodmagic:altar"
+			id: "431C44439CA54077"
+			progression_mode: "linear"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "24A8055DD26EFD1B"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+				{
+					id: "553B8263DE5508F5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 48L
+					id: "03DBCA5695879C49"
+					item: "bloodmagic:blankrune"
+					type: "item"
+				}
+			]
+			title: "祭坛升级:四级"
+			x: -14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2C3CA7B9D1A7DC47"]
+			id: "08143AD0D63FFD1F"
+			rewards: [
+				{
+					id: "223ED7C4E7DAA411"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "148164406A3507CA"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "最大存储25,000 LP"
+			tasks: [
+				{
+					id: "46DC0EE4792CCA0D"
+					item: "bloodmagic:apprenticebloodorb"
+					type: "item"
+				}
+			]
+			x: -22.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7CC2D826CA6BBDDB"]
+			description: [
+				"当&a炼金术桌&f与注满血液的宝珠就绪时,可制作&9&a奥术粉灰&f&r."
+				""
+				"用此灰烬可在地面绘制&a炼金矩阵&f.右键点击可放入两件物品,用于合成新物品或执行操作(例如昼夜转换)!"
+			]
+			id: "1F3B9803AFAEED5F"
+			rewards: [
+				{
+					id: "4BD9ABC2D427A1FB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5916530C518A2D60"
+					table_id: 487623848494439020L
+					type: "loot"
+				}
+			]
+			subtitle: "开始地面绘制"
+			tasks: [
+				{
+					id: "6168644A110A263A"
+					item: {
+						Count: 1
+						id: "bloodmagic:arcaneashes"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -24.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1F3B9803AFAEED5F"]
+			description: [
+				"&9&a占卜印记&f&r是首个制作的印记."
+				""
+				"此印记有两大功能:"
+				""
+				"1) 手持印记右键点击可显示灵魂网络中LP储量"
+				""
+				"2) 对&a血之祭坛&f使用可查看当前LP储量、最大容量及祭坛等级."
+			]
+			id: "281AAC27DEBEE84D"
+			rewards: [
+				{
+					id: "7F59BF8F2886B028"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "322140625890F5F6"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "19EF9DDE6B18A8B5"
+					item: "bloodmagic:divinationsigil"
+					type: "item"
+				}
+			]
+			x: -24.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1F3B9803AFAEED5F"]
+			description: [
+				"手持时右键点击可消耗100LP创造水源方块.挺划算吧？"
+				""
+				"若LP不足,则会扣除生命值 :)"
+			]
+			id: "7EED2502F1F38147"
+			rewards: [
+				{
+					id: "1B7AF47021D62F36"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06F671D3C1ABBBD8"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7825C546B68A7F85"
+					item: "bloodmagic:watersigil"
+					type: "item"
+				}
+			]
+			x: -24.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1F3B9803AFAEED5F"]
+			description: [
+				"手持&a熔岩印记&f时,右键点击可以消耗1000LP的低廉代价创造熔岩源方块."
+				""
+				"如果LP不足也没关系,只会扣除您5点生命值.没什么大不了的."
+			]
+			id: "3AADA53EC01FB0ED"
+			rewards: [
+				{
+					id: "438796468164D727"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3CC480A0FD9B8DF8"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4EFA9FB003D8D147"
+					item: "bloodmagic:lavasigil"
+					type: "item"
+				}
+			]
+			x: -25.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4578C0EE82F66BD9"]
+			description: [
+				"虽然不是必需品,但拥有&a仪式推测杖&f会非常方便,它能精确显示&a魔法仪式&f的构建方式,并协助搭建.(强烈建议制作一个.)"
+				""
+				"要构建仪式,请手持&a仪式推测杖&f在空中按住Shift-&a右击&f,直至找到想创建的仪式.也可通过Shift-左键点击返回上一选项."
+				""
+				"首先进行&a隐域之缘仪式&f,我们需要从该维度获取一些初始物品."
+				""
+				"用&a仪式推测杖&f选定仪式后,在&a主仪式石&f上持续&a右击&f直至结构完成.执行这些仪式需要大量&a仪式石&f.当结构完全建成后,可用&a虚弱激活水晶&f对&a主仪式石&f&a右击&f来激活它."
+			]
+			id: "0E8418B42A744030"
+			rewards: [
+				{
+					id: "76C8BCBEA45D07D2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B7A23C1329E5DA1"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "6B1FDBAA650C202A"
+					item: "bloodmagic:ritualdiviner"
+					type: "item"
+				}
+				{
+					id: "7D265539B810DCE3"
+					item: "bloodmagic:activationcrystalweak"
+					type: "item"
+				}
+			]
+			x: -18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"431C44439CA54077"
+				"42CDD69527871332"
+			]
+			description: [
+				"要将我们的祭坛升级到5级,我们需要总共108个符文,以及4个恶魔岩块."
+				""
+				"遵循《Sanguine Scietiem》(该模组的指南书)获取如何构建结构的详细指南."
+				""
+				"你需要从你4级祭坛的上一组符文开始,向下一个方块,然后向外三个方块.你需要沿每边放置15个符文."
+				""
+				"在新创建的环的角落,放置一个恶魔岩块,每边留一个空格."
+			]
+			icon: "bloodmagic:altar"
+			id: "2214B7DCE4075A02"
+			progression_mode: "linear"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "67D054DD1C29D24C"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 64L
+					id: "3830486EDCC81431"
+					item: "bloodmagic:blankrune"
+					type: "item"
+				}
+			]
+			title: "&a连接&f 5级祭坛"
+			x: -11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0E8418B42A744030"]
+			description: [
+				"一旦你到达隐域,你会找到一个箱子,里面有基本战利品."
+				""
+				"留意&9&a铁制钥匙&f&r.这些可以解锁隐域内的额外房间,获得更多战利品."
+			]
+			id: "6DD7D0A248FEAC00"
+			optional: true
+			rewards: [
+				{
+					id: "7A53C4B113A1FC46"
+					item: "bloodmagic:simplekey"
+					type: "item"
+				}
+				{
+					id: "78BC6412E5FF7EF2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "683822A5474D0427"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "049052953E05D38F"
+					item: "bloodmagic:simplekey"
+					type: "item"
+				}
+			]
+			title: "&a地牢钥匙&f"
+			x: -19.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["42CDD69527871332"]
+			description: ["使用来自恶魔领域的战利品,你可以升级每个符文,使其效果加倍."]
+			id: "2CA28551F2A5B761"
+			rewards: [
+				{
+					id: "63047FEB0BE55B5A"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4BD6380E3CB0AFA1"
+					item: "bloodmagic:sacrificerune2"
+					type: "item"
+				}
+				{
+					id: "4A26B1A6BDC9BEF2"
+					item: "bloodmagic:selfsacrificerune2"
+					type: "item"
+				}
+				{
+					id: "374B021596B02DB5"
+					item: "bloodmagic:altarcapacityrune2"
+					type: "item"
+				}
+				{
+					id: "642940CFA557BEF9"
+					item: "bloodmagic:bettercapacityrune2"
+					type: "item"
+				}
+				{
+					id: "5F5E0CDAB56FBAA8"
+					item: "bloodmagic:orbcapacityrune2"
+					type: "item"
+				}
+			]
+			title: "强化符文"
+			x: -11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7CA3AE708F46CEBF"]
+			description: [
+				"&e传送印记&r - 以1000LP的代价将用户传送到一个链接的传送器.你可以用印记在传送器上潜行点击来设置位置."
+				""
+				"&9压制印记&r - 你可以在6个方块半径内推开液体.这很酷."
+			]
+			id: "5E2CB036B00758AE"
+			rewards: [
+				{
+					id: "12698FAA72C0BF02"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5A91384EF5463B4D"
+					item: "bloodmagic:telepositionsigil"
+					type: "item"
+				}
+				{
+					id: "097D8139589AF377"
+					item: {
+						Count: 1
+						id: "bloodmagic:sigilofsuppression"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["263925A79EBB270F"]
+			description: [
+				"执行&c通往&a无尽领域&f&r仪式将让你进入真正的恶魔领域."
+				""
+				"这是唯一能找到&9&a恶魔金属矿石&f&r的地方.这用于创建5级祭坛."
+				""
+				"还有大量稀有战利品,所以一定要留意复杂的炼狱锻造部件."
+			]
+			id: "42CDD69527871332"
+			rewards: [
+				{
+					id: "5A9B7EEF24D6703A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7877DD9632B05697"
+					item: "bloodmagic:rawdemonite"
+					type: "item"
+				}
+			]
+			title: "&c&a恶魔&f领域"
+			x: -11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2C3CA7B9D1A7DC47"]
+			description: [
+				"&9&a风之印记&f&r - &a右击&f将你朝你面对的方向抛出,消耗50LP."
+				""
+				"&c&a虚空印记&f&r - &a右击&f任何液体以消除它,消耗50LP."
+				""
+				"&e&a先知印记&f&r - &a占卜印记&f的更好版本.查看祭坛时提供更多信息."
+				""
+				"&a矿工印记&r - 潜行-&a右击&f每5秒消耗100LP,给予自己急迫效果."
+				""
+				"&2绿林印记&r - &a右击&f可生长的作物将给予它骨粉效果,消耗150LP.潜行-&a右击&f每5秒消耗150LP,增加7x7x5区域的&a生长速度&f."
+			]
+			id: "4C6B73322F56BE73"
+			rewards: [
+				{
+					id: "3D60528942A0F56B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BD6192C7938A2C4"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "54A7E248C8A40239"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "bloodmagic:growthsigil"
+									tag: { }
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:miningsigil"
+									tag: { }
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:seersigil"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:voidsigil"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:airsigil"
+								}
+							]
+						}
+					}
+					title: "二级印记"
+					type: "item"
+				}
+			]
+			title: "2级印记"
+			x: -22.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["375FF0D8ACD2E17F"]
+			description: [
+				"&c血灯&r - 使用时发射血光.消耗10LP."
+				""
+				"&9持有印记&r - 一次最多持有5个其他印记,提供它们的被动效果,并允许你随意激活它们.你可以绑定按键来访问库存并循环切换印记."
+				""
+				"&e磁力印记&r - 激活后,每5秒消耗50LP,形成一个最多7个方块的磁力场."
+			]
+			id: "1780A9FDD6983435"
+			rewards: [
+				{
+					id: "3CD9508C03CFE55C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1627172716DD1C91"
+					table_id: 5724937697769671936L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "36BBEFDBCCEC8DE0"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "bloodmagic:bloodlightsigil"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:sigilofholding"
+									tag: {
+										currentSigil: 5
+									}
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:sigilofmagnetism"
+									tag: { }
+								}
+							]
+						}
+					}
+					title: "三级印记"
+					type: "item"
+				}
+			]
+			title: "3级印记"
+			x: -20.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0E51D6BB2BC756B6"]
+			description: [
+				"你可以在&a炼金术桌&f中制作&a束缚试剂&f来创造活体装备.同时需要至少一个&a普通地狱魂石&f来容纳所需的&a恶魔意志&f."
+				""
+				"&9活体装备&r的耐久度相当于钻石甲,可在铁砧上用&a束缚试剂&f修复."
+				""
+				"初始属性等同于&a铁甲&f,但拥有可定向强化的升级点数.起始点数为100,另有方法提升上限."
+				""
+				"使用过程中它将“学习“你的战斗方式.查看时按住左Shift键可检视当前学习进度."
+			]
+			id: "41030E1E341C3A4E"
+			rewards: [
+				{
+					id: "6D8D96707F3F4A83"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "26FD5D4411242B25"
+					item: {
+						Count: 1
+						id: "bloodmagic:livinghelmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "37A82F03CFF9D25A"
+					item: {
+						Count: 1
+						id: "bloodmagic:livingplate"
+						tag: {
+							Damage: 0
+							livingStats: {
+								maxPoints: 100
+								upgrades: [ ]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "671E6A4CA8F8F77B"
+					item: {
+						Count: 1
+						id: "bloodmagic:livingleggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E9B38CD413946E0"
+					item: {
+						Count: 1
+						id: "bloodmagic:livingboots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "活体护甲"
+			x: -18.0d
+			y: -4.5d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由&eAllTheMods开发组&r或&2社区贡献者&r创作,专用于AllTheMods整合包."
+				"根据&e保留所有权利&r的授权协议,未经&eAllTheMods团队&r明确许可,不得在任何非官方发布的公开整合包中使用此任务."
+				""
+				""
+				""
+				"此任务默认隐藏,若你看到此说明,表明正处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "5C803A591EED842D"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "331BFDCAE9510150"
+					title: "AllTheMods任务集"
+					type: "checkmark"
+				}
+				{
+					id: "38DA61C11DB1A020"
+					title: "AllTheMods任务集"
+					type: "checkmark"
+				}
+			]
+			x: -30.5d
+			y: -2.5d
+		}
+	]
+	title: "&d血魔法 (Blood Magic)&f"
+}

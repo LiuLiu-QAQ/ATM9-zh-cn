@@ -1,0 +1,2472 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ludicrous_voltage"
+	group: "1DA67E79B40AB130"
+	icon: "gtceu:nano_processor_mainframe"
+	id: "403105E8F21D82C7"
+	images: [
+		{
+			height: 2.0d
+			image: "gtceu:item/luv_sensor"
+			rotation: 0.0d
+			width: 2.0d
+			x: 8.5d
+			y: -7.0d
+		}
+		{
+			height: 3.0d
+			image: "gtceu:item/luv_emitter"
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			height: 2.5d
+			image: "gtceu:item/luv_robot_arm"
+			rotation: 0.0d
+			width: 2.5d
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			height: 3.0d
+			image: "gtceu:item/luv_electric_motor"
+			rotation: 0.0d
+			width: 3.0d
+			x: -4.5d
+			y: -7.0d
+		}
+		{
+			height: 2.5d
+			image: "gtceu:item/luv_battery_hull"
+			rotation: 0.0d
+			width: 2.5d
+			x: -9.5d
+			y: -7.0d
+		}
+		{
+			height: 3.0d
+			image: "gtceu:item/luv_solar_panel"
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.5d
+			y: -0.5d
+		}
+	]
+	order_index: 7
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["进入LuV!让我们继续进展,找出&cZPM&r是什么!"]
+			id: "5A658F239928850E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "79147347997FB54A"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "制造 &dLuV&r,而不是战争!"
+			tasks: [
+				{
+					id: "476F1B02F1D62A14"
+					item: "gtceu:nano_processor_mainframe"
+					type: "item"
+				}
+			]
+			title: "我 &dLuV&r 进展"
+			x: -9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3C31FA990D387437"
+				"22CFDFD1FB8A2298"
+				"1090A47B70EBF704"
+			]
+			description: ["欢迎来到量子时代!零点模块处理器和新型多方块结构正等着我们!"]
+			id: "663DA87FDB10E2B8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2161377A64DB9A2B"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "量子侠!"
+			tasks: [
+				{
+					id: "51119998A84A7E62"
+					item: "gtceu:quantum_processor_mainframe"
+					type: "item"
+				}
+			]
+			title: "&7星门赐予我们 &c零点模块"
+			x: 9.599999999999994d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3B1268D75B34A0F6"]
+			description: ["现在有了铑矿,我们可以将其与钯矿混合制成镀铑钯板,再加工成锭→板材,最终制造&dLuV&r级机器外壳——这意味着&dLuV&r级机器问世!!"]
+			id: "639B1F99D7271C07"
+			rewards: [
+				{
+					count: 8
+					id: "4A791342A1810A48"
+					item: "gtceu:rhodium_dust"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "尘埃落定后,我发现了...铑矿？？"
+			tasks: [
+				{
+					id: "4170FD51FA291A9D"
+					item: "gtceu:rhodium_dust"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -1.7999999999999998d
+		}
+		{
+			dependencies: ["5A658F239928850E"]
+			description: [
+				"这才像话!我们的机器总算有点马力了.不过说真的,虽然听起来离谱,我们还需要更强动力!"
+				""
+				"但眼下这够用了."
+			]
+			id: "3B1268D75B34A0F6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4930FE7B33AB23EC"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "氢原子今天心情很好,可能是丢了电子."
+			tasks: [
+				{
+					id: "13AAD2669D7245A4"
+					item: "gtceu:iv_electrolyzer"
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -1.7999999999999998d
+		}
+		{
+			dependencies: ["639B1F99D7271C07"]
+			description: ["预感告诉我们这玩意儿需求量会超级大..."]
+			id: "559DB570A9152259"
+			rewards: [
+				{
+					count: 8
+					id: "431EC8B9F117A50F"
+					item: "gtceu:rhodium_plated_palladium_dust"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "搞到铑矿了吗？"
+			tasks: [
+				{
+					id: "3FC3D1012046855B"
+					item: "gtceu:rhodium_plated_palladium_dust"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["63AEFB3C1395BBBA"]
+			description: [
+				"重逢时刻:&a电路组装机&f."
+				""
+				"没错,本章节完成前就能造它.但本章所有内容对零点模块阶段的流畅运行都至关重要."
+				""
+				"强烈建议完成本阶段,备齐所列资源组件——这会让下阶段进程顺畅得多."
+			]
+			id: "41F04EF882EF31E1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14969FE33BB51725"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			subtitle: "终于!"
+			tasks: [
+				{
+					id: "23CB55FBD259329B"
+					item: "gtceu:iv_circuit_assembler"
+					type: "item"
+				}
+			]
+			x: 3.1000000000000014d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"41F04EF882EF31E1"
+				"7382C366A1ABAAE3"
+				"2E7E1278D9796141"
+			]
+			description: [
+				"更便宜的EV处理器？当然要!"
+				""
+				"进步总是好事!"
+			]
+			id: "6BE928FE24539D4B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "04F18F614200315A"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "EV"
+			tasks: [
+				{
+					id: "446D5648C1805604"
+					item: "gtceu:quantum_processor"
+					type: "item"
+				}
+			]
+			x: 4.599999999999994d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"41F04EF882EF31E1"
+				"7382C366A1ABAAE3"
+				"2E7E1278D9796141"
+			]
+			description: ["连IV级也降价了？!好事接踵而至啊!"]
+			id: "53B44E24BB111D24"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "11C89FA3387C463D"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "IV"
+			tasks: [
+				{
+					id: "316FD82605C503D6"
+					item: "gtceu:quantum_processor_assembly"
+					type: "item"
+				}
+			]
+			x: 6.099999999999994d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"41F04EF882EF31E1"
+				"7382C366A1ABAAE3"
+				"2E7E1278D9796141"
+			]
+			description: [
+				"虽然成本确实降低了些,但对比低级处理器仍显昂贵."
+				""
+				"本阶段仍是2:1转化率，但下阶段将改变局面——LuV处理器会亲民得多！"
+			]
+			id: "1090A47B70EBF704"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "112A5E4FC374FFB7"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "&dLuV"
+			tasks: [
+				{
+					id: "60981C6865145331"
+					item: "gtceu:quantum_processor_computer"
+					type: "item"
+				}
+			]
+			x: 7.599999999999994d
+			y: 1.5d
+		}
+		{
+			description: ["需要混合高强度合金钢粉来制作&a高炉冶炼&f炉壁板."]
+			id: "3863B33438AB5BBD"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7D0AA5F038DE6B64"
+					item: "gtceu:hsla_steel_dust"
+					random_bonus: 8
+					type: "item"
+				}
+			]
+			subtitle: "高强度合金钢粉"
+			tasks: [
+				{
+					id: "064427F3DA197068"
+					item: "gtceu:hsla_steel_dust"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			description: ["&a碳化钛&f粉制作&a碳化钛&f板,是建造&a工业合金炉&f的第二材料."]
+			id: "7353DB3A9820C92F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "26A7BFC8CF6380AE"
+					item: "gtceu:titanium_carbide_dust"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "高强度钛合金"
+			tasks: [
+				{
+					id: "541D07490AA62BEE"
+					item: "gtceu:titanium_carbide_dust"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			description: ["制造合金&a高炉冶炼&f控制器需要&a碳化钽&f板."]
+			id: "64E271AA238B131F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "66D5BE29BEC26BCD"
+					item: "gtceu:tantalum_carbide_dust"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "高强度钽合金"
+			tasks: [
+				{
+					id: "50A6905F7674B30C"
+					item: "gtceu:tantalum_carbide_dust"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3863B33438AB5BBD"
+				"7353DB3A9820C92F"
+				"64E271AA238B131F"
+				"29417616D8F673D5"
+				"17773F43631748A9"
+			]
+			description: ["完成合金&a高炉冶炼&f炉并组装多方块结构."]
+			icon: "gtceu:alloy_blast_smelter"
+			id: "0E76B7095F12EF62"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "57372349099AB133"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+				{
+					id: "087A5B7E78409BF0"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "高炉启动时刻"
+			tasks: [
+				{
+					id: "59F1C28384FA8C70"
+					item: "gtceu:alloy_blast_smelter"
+					type: "item"
+				}
+				{
+					count: 34L
+					id: "14AFC166DC794710"
+					item: "gtceu:high_temperature_smelting_casing"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "202D3F02A45178E8"
+					item: "gtceu:heat_vent"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "76562FB437F3F5FE"
+					item: "gtceu:hssg_coil_block"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"318B71954A49DC27"
+				"277464BE6F96C082"
+			]
+			description: ["未来大量合金需在高炉中熔炼.液态金属经&a真空冷冻机&f与&a锭铸型&f冷却成锭.后续任务涉及的&a钻井&f结构支撑件所需合金也必须用此炉制造.现在至少造1台合金&a高炉冶炼&f炉将事半功倍."]
+			id: "29417616D8F673D5"
+			rewards: [
+				{
+					id: "7FF87E90F1EED9E4"
+					item: "gtceu:ingot_casting_mold"
+					type: "item"
+				}
+				{
+					id: "18BFAB4252F8ACE3"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "高炉冶炼系统就绪!"
+			tasks: [
+				{
+					id: "187F7B08BCC7202F"
+					title: "合金 &a高炉冶炼&f"
+					type: "checkmark"
+				}
+			]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["033BF8D12E32A5E5"]
+			description: ["钌铱矿需求量大,请建立自动化产线保障供应."]
+			id: "1DBF5A76DCDF5E49"
+			rewards: [
+				{
+					count: 4
+					id: "6C7BEEAA28E049DD"
+					item: "gtceu:ruridit_dust"
+					random_bonus: 8
+					type: "item"
+				}
+			]
+			subtitle: "此事恐有不妙"
+			tasks: [
+				{
+					id: "7A12DEBB290BC5C7"
+					item: "gtceu:ruridit_dust"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"你的钕生产线应能产出大量&a稀土&f,这将确保我们能获取钐元素."
+				""
+				"若尚未实现钕的自动化生产,务必尽快完成.当你看到每份&a稀土&f能产出的钐量时,就会明白这个建议的重要性."
+			]
+			id: "320A70BC50ED456F"
+			rewards: [
+				{
+					count: 4
+					id: "70AC0D4B6A3862A6"
+					item: "gtceu:rare_earth_dust"
+					random_bonus: 8
+					type: "item"
+				}
+			]
+			subtitle: "&a地球&f资源相当稀有"
+			tasks: [
+				{
+					id: "61DC1EF25489D6CB"
+					item: "gtceu:rare_earth_dust"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.9d
+		}
+		{
+			description: ["我们不需要大量制作这些,但它将成为其他部件的重要组成部分,对构建某些多方块结构至关重要."]
+			id: "5F18FC7AE321677D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "29540D538B298E60"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "下一阶段 &a下界之星&f？"
+			tasks: [
+				{
+					id: "5E209A6E3B51E69C"
+					item: "gtceu:quantum_star"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["559DB570A9152259"]
+			description: ["这些板对制造更多&dLuV&r级机器至关重要."]
+			id: "060233F903FAE63B"
+			rewards: [
+				{
+					count: 4
+					id: "0F7349A9D5AA5291"
+					item: "gtceu:rhodium_plated_palladium_plate"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					id: "41D45B86FC3676AF"
+					item: "gtceu:luv_machine_casing"
+					type: "item"
+				}
+			]
+			subtitle: "这是我的&dLuV&r语言!"
+			tasks: [
+				{
+					id: "76DF024DC8B203CC"
+					item: "gtceu:rhodium_plated_palladium_plate"
+					type: "item"
+				}
+				{
+					id: "625232DE21728609"
+					item: "gtceu:luv_machine_casing"
+					type: "item"
+				}
+			]
+			title: "&aLuV 机器外壳&f"
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["060233F903FAE63B"]
+			description: ["现在你离能制造&dLuV&r级机器更近一步了!"]
+			id: "5DFE866011AB92DD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0F0B5FBFCF75C1F7"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			subtitle: "听腻了&dLuV&r谐音梗？"
+			tasks: [
+				{
+					id: "36E2268117B6B41E"
+					item: "gtceu:luv_machine_hull"
+					type: "item"
+				}
+			]
+			title: "LuV &a机械外壳&f"
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"643E6B22C8B376BA"
+				"3639A936B5930517"
+			]
+			description: ["现在我们可以升级多方块结构等级了!电炉、真空冷冻机、裂解机、大型蒸馏塔等等!它们能更快处理材料,还能加工&dLuV&r级材料!&a出发&f!"]
+			id: "1DDA5ADA11DF868F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "07E1092149AE53C8"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			subtitle: "终于有LuV能源仓了!"
+			tasks: [
+				{
+					id: "58D5F07484D64D7F"
+					item: "gtceu:luv_energy_input_hatch"
+					type: "item"
+				}
+			]
+			x: 3.0500000000000003d
+			y: -1.75d
+		}
+		{
+			dependencies: ["1DDA5ADA11DF868F"]
+			description: ["我们刚让多方块结构能用&dLuV&r级能源.但更进一步给它们&4ZPM&r级能源如何？"]
+			id: "29CD5C0A253425D5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "09BEA2A2E1A2FD24"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "来个四倍&dLuV&r能源仓如何？"
+			tasks: [
+				{
+					id: "7E7EBF9F9D9554EA"
+					item: "gtceu:luv_energy_input_hatch_4a"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["320A70BC50ED456F"]
+			description: ["将稀土加工成小堆钐粉,再压缩成完整粉尘块."]
+			id: "32E356FC9E63F63B"
+			rewards: [
+				{
+					count: 4
+					id: "2E566B4313D6D88A"
+					item: "gtceu:samarium_dust"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "钐武士在钐学院上学"
+			tasks: [
+				{
+					id: "0EE586CF86CCA3F5"
+					item: "gtceu:samarium_dust"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.9d
+		}
+		{
+			dependencies: ["32E356FC9E63F63B"]
+			description: ["磁化钐长杆.加入细导线,就能取得进展!"]
+			id: "1B691393463D3E0E"
+			rewards: [
+				{
+					count: 4
+					id: "20471D846027168C"
+					item: "gtceu:samarium_ingot"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "长杆子,不错."
+			tasks: [
+				{
+					id: "0F2A644ECAA3770E"
+					item: "gtceu:magnetic_samarium_rod"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.9d
+		}
+		{
+			dependencies: ["033BF8D12E32A5E5"]
+			description: ["混合铱和锇就能得到这种锭!这种新资源用途广泛,提前储备些会很有用."]
+			hide_dependency_lines: true
+			id: "1D0B60026346A844"
+			rewards: [
+				{
+					count: 4
+					id: "439099CA0DAE346D"
+					item: "gtceu:osmiridium_ingot"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "锇铱合金强无敌"
+			tasks: [
+				{
+					id: "45D51E68F9872B1C"
+					item: "gtceu:osmiridium_ingot"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -4.4d
+		}
+		{
+			dependencies: ["1D0B60026346A844"]
+			description: ["把锇铱合金加工成细导线.这个加上磁化钐长杆将带来重大突破!"]
+			id: "32FE0C0475BB45C6"
+			rewards: [
+				{
+					count: 4
+					id: "2E5433B527B89EF3"
+					item: "gtceu:osmiridium_ingot"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "哇,锇铱合金真精致"
+			tasks: [
+				{
+					id: "6401A6D63A8F755A"
+					item: "gtceu:fine_osmiridium_wire"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"1B691393463D3E0E"
+				"32FE0C0475BB45C6"
+				"6CB002C2D8DC34EA"
+			]
+			description: ["现在我们将先前材料组合成了疯狂电压线圈!多方块结构会用新成果回报我们!"]
+			id: "643E6B22C8B376BA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2AB4E6CDB6764C9D"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "这电压太疯狂了!"
+			tasks: [
+				{
+					id: "6A55AC6A8A1F7072"
+					item: "gtceu:luv_voltage_coil"
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.8000000000000003d
+		}
+		{
+			dependencies: ["5F18FC7AE321677D"]
+			description: ["&a红石信号发射器&f和各等级的传感器似乎总是最难造的部件,但它们最终总能通过组装的机器帮到我们,所以值得投入."]
+			id: "60175A8E3A67F51C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1DC5E3118825022C"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "我感应到你在发射信号"
+			tasks: [
+				{
+					id: "0BE844C05500D395"
+					item: "gtceu:iv_emitter"
+					type: "item"
+				}
+				{
+					id: "3E3E8CC4EEE02516"
+					item: "gtceu:iv_sensor"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1DBF5A76DCDF5E49"]
+			description: [
+				"更多齿轮就是好齿轮!"
+				""
+				"继续加工吧,随着等级提升我们需要大量这样的组装线!"
+			]
+			id: "0E4C711E77497984"
+			rewards: [
+				{
+					id: "1B2DD9E7F6B80E37"
+					type: "xp"
+					xp: 300
+				}
+			]
+			subtitle: "果然是齿轮."
+			tasks: [
+				{
+					id: "356F520588929825"
+					item: "gtceu:ruridit_gear"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"0E4C711E77497984"
+				"60175A8E3A67F51C"
+				"3DA1449117521889"
+			]
+			description: [
+				"&a机体&f生产线是制造高级部件的必需品.你可能会建多条组装线,甚至并行运作."
+				""
+				"你的工厂规模将真正开始扩张!"
+			]
+			icon: "gtceu:assembly_line"
+			id: "204EDA5F8B1C7580"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0D7EB24C3AD1802B"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			subtitle: "&d格雷科技 (GregTech CEu)&f玩家...集结!!"
+			tasks: [
+				{
+					id: "6EE1E6A971E6FA62"
+					item: "gtceu:assembly_line"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5FD27BBC68F6B001"
+					item: "gtceu:assembly_line_unit"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "2118BCDEC0D5C16F"
+					item: "gtceu:assembly_line_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6A1E43E018DE4910"
+					item: "gtceu:assembly_line_grating"
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "3C8DD1B9F789792D"
+					item: "gtceu:solid_machine_casing"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "0DD9F4D69C1FE09D"
+					item: "gtceu:laminated_glass"
+					type: "item"
+				}
+				{
+					id: "0C5E879C1FFCBA15"
+					item: "gtceu:data_access_hatch"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["785CB375F25F0715"]
+			description: ["纤维强化&a电路板&f,强度足以支撑量子处理器和量子位产生的热量!"]
+			id: "2E7E1278D9796141"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2F91F82829E3CB71"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "这才是强力&a电路板&f!"
+			tasks: [
+				{
+					id: "2215AC4CCD8825A7"
+					item: "gtceu:fiber_reinforced_printed_circuit_board"
+					type: "item"
+				}
+			]
+			x: 6.099999999999994d
+			y: 3.0d
+		}
+		{
+			description: ["&a处理器晶圆&f的下一代进化.这些未来晶圆开启了量子时代!"]
+			id: "17671346C7940CA8"
+			rewards: [
+				{
+					count: 2
+					id: "3F3ED676F4B03780"
+					item: "gtceu:qbit_cpu_wafer"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "你有多少量子位？"
+			tasks: [
+				{
+					id: "44896397E09AF0C3"
+					item: "gtceu:qbit_cpu_wafer"
+					type: "item"
+				}
+			]
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17671346C7940CA8"]
+			description: ["&a量子CPU&f处理所有量子位!"]
+			id: "7382C366A1ABAAE3"
+			rewards: [
+				{
+					count: 8
+					id: "55620D76EBBCC4ED"
+					item: "gtceu:qbit_cpu_chip"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "1GHz包含多少量子位？"
+			tasks: [
+				{
+					id: "6F8CC253B37BD449"
+					item: "gtceu:qbit_cpu_chip"
+					type: "item"
+				}
+			]
+			x: 6.099999999999994d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28B1787B61BB214B"]
+			description: ["我们即将制造出强度足以匹配&a量子处理器&f的完整&a电路板&f!"]
+			id: "785CB375F25F0715"
+			rewards: [
+				{
+					count: 4
+					id: "09CFF9DBDA10A905"
+					item: "gtceu:fiber_reinforced_circuit_board"
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			subtitle: "&a退火铜&f再度登场!"
+			tasks: [
+				{
+					id: "7FBA833C07867BB4"
+					item: "gtceu:fiber_reinforced_circuit_board"
+					type: "item"
+				}
+			]
+			x: 4.599999999999994d
+			y: 3.0d
+		}
+		{
+			description: ["利用IV阶的环氧树脂为下一阶处理器制造强化材料!"]
+			id: "28B1787B61BB214B"
+			rewards: [
+				{
+					count: 4
+					id: "6D7F0EF887FD2E43"
+					item: "gtceu:reinforced_epoxy_resin_plate"
+					random_bonus: 8
+					type: "item"
+				}
+			]
+			subtitle: "环氧树脂用途广泛!"
+			tasks: [
+				{
+					id: "6D01867FAD796433"
+					item: "gtceu:reinforced_epoxy_resin_plate"
+					type: "item"
+				}
+			]
+			x: 3.0999999999999943d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5A658F239928850E"]
+			description: [
+				"&l&1IV阶&r&r将我们带入新时代.随着工艺流程日益复杂深入,所有前阶使用过的主要机器都拥有了多方块版本."
+				""
+				"&e&l注意:&r&r虽非强制要求,但建议逐步采用这些多方块结构,它们将显著提升当前加工速度."
+			]
+			id: "318B71954A49DC27"
+			rewards: [
+				{
+					id: "556D840778A8E3E9"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			subtitle: "规模升级"
+			tasks: [
+				{
+					id: "2E2650592A4C3640"
+					type: "checkmark"
+				}
+			]
+			title: "大型多方块结构"
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["08F7825DA7DC2185"]
+			description: [
+				"线缆厂是格雷科技 (GregTech CEu)早期我最爱的设备之一.它降低线缆生产成本,极大助力初期批量制作."
+				""
+				"如此实用的设备,后期岂能缺席？这款多方块结构正是为此而生!"
+			]
+			icon: "gtceu:large_wiremill"
+			id: "4B985901F63570C3"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7FD202C29BCB0E71"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "线缆全自动生产!"
+			tasks: [
+				{
+					id: "7A2FD48B56083951"
+					item: "gtceu:large_wiremill"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "76EF149AF21A4140"
+					item: "gtceu:titanium_gearbox"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "402DF4F80AEF0EB2"
+					item: "gtceu:stress_proof_casing"
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["139EEACD64B1D85E"]
+			description: ["&a大型&f凝固阵列可直接替代你熟悉的单方块设备&a流体凝固造石机&f."]
+			icon: "gtceu:large_solidifier"
+			id: "485117517649336C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B5657D5B5A3B49B"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "该凝固时就凝固.LSA"
+			tasks: [
+				{
+					id: "241067D7859C74A8"
+					item: "gtceu:large_solidifier"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "522B2AD4D72FCB81"
+					item: "gtceu:steel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 59L
+					id: "53C4089B3E376127"
+					item: "gtceu:watertight_casing"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["08F7825DA7DC2185"]
+			description: ["现在通过多方块结构,我们可以设置“独立总线“,让每条总线专攻特定模具或&a编程电路&f!真正实现一体机!!"]
+			icon: "gtceu:large_extruder"
+			id: "7DF972754C48E22B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "344BD0F4513E6DB0"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "挤出成型节约材料"
+			tasks: [
+				{
+					id: "0372B13F787721C5"
+					item: "gtceu:large_extruder"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0FBCD53FF7B023D6"
+					item: "gtceu:titanium_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 57L
+					id: "7BC651CD9DC1AFF8"
+					item: "gtceu:stress_proof_casing"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "28683728989D035D"
+					item: "gtceu:tempered_glass"
+					type: "item"
+				}
+			]
+			x: -5.299999999999997d
+			y: 7.300000000000001d
+		}
+		{
+			dependencies: ["139EEACD64B1D85E"]
+			description: ["&a大型&f提取模块功能完全继承了我们反复使用的单方块提取机.如今你能通过这个大型多方块结构批量处理,甚至实现设备&a并行化&f(毕竟设备并行化是本阶段主题)."]
+			icon: "gtceu:large_extractor"
+			id: "492D28D6B81CAEE0"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "43855E78807E9739"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "有了LEM,咱们直奔月球!"
+			tasks: [
+				{
+					id: "029A3079D12D31EA"
+					item: "gtceu:large_extractor"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "49A89DB3829416DF"
+					item: "gtceu:steel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 34L
+					id: "5188A9E51A5DEFED"
+					item: "gtceu:watertight_casing"
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["139EEACD64B1D85E"]
+			description: [
+				"&a大型&f分馏塔堪比强化版&a蒸馏塔&f.无需建造多个LFD处理流体,直接使用并行化仓门即可."
+				""
+				"这使得大型分馏塔相当于多个多方块结构——当然所有带并行化仓门的多方块设备皆具此特性."
+			]
+			icon: "gtceu:large_distillery"
+			id: "6EF5C5FFF6BC26B7"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3CAE1E8445FBB766"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "LFD"
+			tasks: [
+				{
+					id: "42CABC89F5F08F6F"
+					item: "gtceu:large_distillery"
+					type: "item"
+				}
+				{
+					id: "464AD9CFD8203788"
+					item: "gtceu:steel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 43L
+					id: "1C53CCB60AC84139"
+					item: "gtceu:watertight_casing"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["319D3A14D62225BC"]
+			description: ["晶圆与&a硅晶&f需精密切割.配合雕刻激光器,这台切割机将保障芯片供应!"]
+			icon: "gtceu:large_cutter"
+			id: "187281092C0BC9CE"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "251BD9461B4009E3"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "晶圆与晶锭"
+			tasks: [
+				{
+					id: "723F3F70B3085C91"
+					item: "gtceu:large_cutter"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "63A2BB514441FFD5"
+					item: "gtceu:slicing_blades"
+					type: "item"
+				}
+				{
+					count: 77L
+					id: "0B8CA3FB9A579D7C"
+					item: "gtceu:shock_proof_cutting_casing"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "2DC0AF14D7554BD2"
+					item: "gtceu:tempered_glass"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["770ED8E5FEC6D59A"]
+			description: ["这款多方块设备使用频率或许不及其他结构,但我保证它终将证明自身价值!"]
+			id: "0012EC5DDAEB7D5B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14D6136F6F111DE2"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "这玩意儿能酿酒吗？"
+			tasks: [
+				{
+					id: "7023A24AD2772ABE"
+					item: "gtceu:large_brewer"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1C5A9587B04A8C78"
+					item: "gtceu:steel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "556735ED4C2142B6"
+					item: "gtceu:molybdenum_disilicide_coil_block"
+					type: "item"
+				}
+				{
+					count: 57L
+					id: "79959D879E80DA5D"
+					item: "gtceu:corrosion_proof_casing"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["08F7825DA7DC2185"]
+			description: ["延续本阶段主题:拥有能一站式处理所有编程电路的设备？!这些机器确是实现终极目标的关键突破!"]
+			icon: "gtceu:large_material_press"
+			id: "78CDA5B4A52FF5D8"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0016E5DBCD2024FB"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "弯折机,弯了又弯!"
+			tasks: [
+				{
+					id: "62E7660C2E3DFA7D"
+					item: "gtceu:large_material_press"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "6879B4BA418A55E8"
+					item: "gtceu:steel_gearbox"
+					type: "item"
+				}
+				{
+					count: 50L
+					id: "22FF0E716BF51881"
+					item: "gtceu:stress_proof_casing"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "39C69857707C9880"
+					item: "gtceu:tempered_glass"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["139EEACD64B1D85E"]
+			description: ["是否觉得高压釜力不从心？这款多方块设备将填补遗憾!大型结构直接替代单方块高压釜!"]
+			icon: "gtceu:large_autoclave"
+			id: "04636DE704AD7B0B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7E35B6EB3F0886C5"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "来造点晶体吧!LCC"
+			tasks: [
+				{
+					id: "1119B6F3558FD6AA"
+					item: "gtceu:large_autoclave"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "7FF5AD0C636DF0BF"
+					item: "gtceu:steel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 34L
+					id: "0E451120C9F40C21"
+					item: "gtceu:watertight_casing"
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["759446116655756C"]
+			description: ["没人想亲手筛矿弄得满身灰尘.让这台多方块设备承包所有筛选工作,助我们在终极之旅中获取必备宝石!"]
+			icon: "gtceu:large_sifting_funnel"
+			id: "546100C879F45BB1"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5EA6D37A1F6CB192"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "谁想亲手筛矿吃灰啊？？"
+			tasks: [
+				{
+					id: "2B7B0941F811CE7C"
+					item: "gtceu:large_sifting_funnel"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "431F59FE171503E6"
+					item: "gtceu:assembly_line_grating"
+					type: "item"
+				}
+				{
+					count: 63L
+					id: "418B079E39A4B88E"
+					item: "gtceu:vibration_safe_casing"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["743B72CC181776EC"]
+			description: ["我们的下一代处理器对芯片有严重依赖.因此,雕刻激光器多方块结构将加班工作,以确保SOC、CPU和RAM保持充足供应.这台机器在这里帮助并确保我们保持领先地位!"]
+			icon: "gtceu:large_engraving_laser"
+			id: "34EE220F1C2AC5EF"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7D3D867707A80C8E"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "关键组件!"
+			tasks: [
+				{
+					id: "79D63027D6EDABE8"
+					item: "gtceu:large_engraving_laser"
+					type: "item"
+				}
+				{
+					id: "1F629BDA2AF0EBDC"
+					item: "gtceu:tungstensteel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1CDB24C7B444C15B"
+					item: "gtceu:assembly_line_grating"
+					type: "item"
+				}
+				{
+					count: 60L
+					id: "50CC97A964D954BE"
+					item: "gtceu:laser_safe_engraving_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4D7D9FFB85E894E0"
+					item: "gtceu:tempered_glass"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1FFAF26888F6EF00"]
+			description: [
+				"&a大型电弧炉&f多方块结构.这个结构是大型版本的&a电弧炉&f,我们一直用它来处理物品如&a退火铜&f和&a钢化玻璃&f,以及从我们不再需要的机器中回收资源."
+				""
+				"我们现在可以添加一个并行化方块,并行运行多个配方,加快处理时间!"
+			]
+			id: "22DB72BE40115A95"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "32E44D4235EBDDF3"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "确保经常使用大型电弧炉!"
+			tasks: [
+				{
+					id: "7549BEB353239BC2"
+					item: "gtceu:large_arc_smelter"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "1A857CFB532243F0"
+					item: "gtceu:molybdenum_disilicide_coil_block"
+					type: "item"
+				}
+				{
+					count: 57L
+					icon: "gtceu:high_temperature_smelting_casing"
+					id: "355F08CEAAEA6041"
+					item: "gtceu:high_temperature_smelting_casing"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["34C931DFFBF608DB"]
+			description: [
+				"我们可不能遗漏至关重要的&a电路组装机&f,对吧？当然,这个多方块结构将帮助确保你能继续制造所有那些重要的电路."
+				""
+				"从而让你能够继续扩展你的工厂并走到最后!"
+			]
+			icon: "gtceu:large_circuit_assembler"
+			id: "1569CD190336F5F6"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6947D93226AA4BD1"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "组装机但带有电路!"
+			tasks: [
+				{
+					id: "66142EA734C105C0"
+					item: "gtceu:large_circuit_assembler"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "1D8BF7C96D34DF03"
+					item: "gtceu:tungstensteel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "68170402DEC73571"
+					item: "gtceu:assembly_line_grating"
+					type: "item"
+				}
+				{
+					count: 59L
+					id: "13CB21B21BA29CE7"
+					item: "gtceu:large_scale_assembler_casing"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4D767C20DB7BA129"
+					item: "gtceu:tempered_glass"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["34C931DFFBF608DB"]
+			description: [
+				"不要把这个多方块结构与装配线混淆!这个多方块结构是一个组装机,会执行组装机配方,但它不是组装机.组装机执行不同的过程,并有不同的配方."
+				""
+				"话虽如此,这个多方块结构仍然很棒!再次,多个&a编程电路&f!"
+			]
+			icon: "gtceu:large_assembler"
+			id: "6EF6D11ABBA34AE3"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7C18C95E525D2FEC"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "这不是装配线!"
+			tasks: [
+				{
+					id: "182A995A2776FE47"
+					item: "gtceu:large_assembler"
+					type: "item"
+				}
+				{
+					count: 56L
+					id: "3A10BD8B5BA27C93"
+					item: "gtceu:large_scale_assembler_casing"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "33D47D6BBBE88931"
+					item: "gtceu:tempered_glass"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7759519157B8C1D8"]
+			description: [
+				"当然,我们需要一个大型的方式来制造所有那些我们在配方中使用的磁棒!"
+				""
+				"让这台机器处理所有那些!"
+			]
+			icon: "gtceu:large_electromagnet"
+			id: "322FD8BB46FB653C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6CCC7BA4944FD618"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "扎普·布兰尼根!"
+			tasks: [
+				{
+					id: "410E8B1ABF39CC67"
+					item: "gtceu:large_electromagnet"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "3CF6A2840DB20838"
+					item: "gtceu:electrolytic_cell"
+					type: "item"
+				}
+				{
+					count: 42L
+					id: "3B05544795F322D8"
+					item: "gtceu:nonconducting_casing"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7759519157B8C1D8"]
+			description: [
+				"电解器很重要,但它们也很小,我们在许多处理线中使用它们."
+				""
+				"为什么不向前推进,让这个多方块结构处理所有这些需求,并并行化它,以便你可以在1台机器中运行更多过程？!"
+			]
+			icon: "gtceu:large_electrolyzer"
+			id: "76ECB0EF7A5E410A"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "558FDB8C0435C040"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "在汽车中使用水作为燃料？"
+			tasks: [
+				{
+					id: "38750C7764B43A29"
+					item: "gtceu:large_electrolyzer"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "679D59E0B8158189"
+					item: "gtceu:electrolytic_cell"
+					type: "item"
+				}
+				{
+					count: 40L
+					id: "6842FE133676D4B2"
+					item: "gtceu:nonconducting_casing"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["54EB576C8EAF2C28"]
+			description: ["&a混合&f容器极其重要,特别是对于当前制造的所有合金,以及所有即将到来的合金!"]
+			icon: "gtceu:large_mixer"
+			id: "7FA79ED5DABCF998"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A1E4769DC3CB448"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "混合起来!"
+			tasks: [
+				{
+					id: "3DDB66CB95EDE62F"
+					item: "gtceu:large_mixer"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "59358B79A41D180D"
+					item: "gtceu:hastelloy_x_frame"
+					type: "item"
+				}
+				{
+					count: 11L
+					id: "4E81DDC65FBB6940"
+					item: "gtceu:titanium_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1244F888FB22A2A9"
+					item: "gtceu:stainless_steel_gearbox"
+					type: "item"
+				}
+				{
+					count: 61L
+					id: "6B25E62D8D304840"
+					item: "gtceu:reaction_safe_mixing_casing"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["759446116655756C"]
+			description: ["哦,得了吧,你早就料到了.我当然要加一句模糊的话说“你让我旋转右转...“为离心机!谁不会呢？!？!"]
+			icon: "gtceu:large_centrifuge"
+			id: "29BDF6CA8FAAC390"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "52160CE42D2DADB8"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "你让我旋转右转宝贝...."
+			tasks: [
+				{
+					id: "6D65DA04F1F90458"
+					item: "gtceu:large_centrifuge"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4B97B5B52F60E21F"
+					item: "gtceu:steel_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 50L
+					id: "4FC20F9228321721"
+					item: "gtceu:vibration_safe_casing"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["139EEACD64B1D85E"]
+			description: ["&e大型&a化学浸洗器&f&r可以使大批量处理资源变得轻而易举!我确信你会在你的基地中设置几个这样的设备,为即将到来的资源做准备."]
+			icon: "gtceu:large_chemical_bath"
+			id: "63BFEE8B17688712"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4DD88B907737B25F"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "你了解大型化学浸洗器吗？是的,你认识我!"
+			tasks: [
+				{
+					id: "07CB2FB669EFE509"
+					item: "gtceu:large_chemical_bath"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "1CD649A3D234CBA6"
+					item: "gtceu:titanium_pipe_casing"
+					type: "item"
+				}
+				{
+					count: 67L
+					id: "4CABA61128AD6C68"
+					item: "gtceu:watertight_casing"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["308D5AC7562E09BA"]
+			description: [
+				"大型粉碎塔将非常重要,因为矿石处理在我们通过层级获得新资源时将继续非常重要."
+				""
+				"因此,拥有一个可以并行化过程的粉碎塔将优化仍然需要进行的矿石处理."
+			]
+			icon: "gtceu:large_maceration_tower"
+			id: "04291652780AEE72"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0217B37F44945B26"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "粉碎塔!"
+			tasks: [
+				{
+					id: "57DC7ED33ADEEA34"
+					item: "gtceu:large_maceration_tower"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "3BD0D835AA33C477"
+					item: "gtceu:crushing_wheels"
+					type: "item"
+				}
+				{
+					count: 67L
+					id: "1B9514566B6706ED"
+					item: "gtceu:secure_maceration_casing"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: [
+				"&a赛龙-100&f是Rolled Alloys(前身为Weir Materials)研发的超双相不锈钢.该合金兼具卓越耐腐蚀性与高强度特性."
+				""
+				"其典型成分为25%%铬、7%%镍、3.6%%钼,并添加铜与钨元素.&a赛龙-100&f具有50-50奥氏体-铁素体双相结构."
+				""
+				"相比标准300系列不锈钢,该合金对氯离子点蚀、缝隙腐蚀和应力腐蚀开裂具有更强抵抗力."
+			]
+			id: "308D5AC7562E09BA"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "3410C1F18E09A290"
+					item: "gtceu:zeron_100_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "耐蚀钢材"
+			tasks: [
+				{
+					id: "0E5A6D219CCE742F"
+					item: "gtceu:zeron_100_ingot"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: ["这些&9防水钢&r锭将允许你制作必要的方块以完成以下的多方块结构."]
+			id: "139EEACD64B1D85E"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "76C4F58DEFABCACC"
+					item: "gtceu:watertight_steel_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "钢不是已经防水了吗？"
+			tasks: [
+				{
+					id: "24205B9C9DE63B39"
+					item: "gtceu:watertight_steel_ingot"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: [
+				"Incoloy产品主要是铬基和镍基的,设计用于耐腐蚀和在高温下的强度."
+				""
+				"Incoloy合金属于超级奥氏体不锈钢类别.一个优点是Incoloy合金在焊接后不需要热处理来恢复耐腐蚀性."
+			]
+			id: "759446116655756C"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "62A787EC4A9E9378"
+					item: "gtceu:incoloy_ma_956_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "它是鸟!它是飞机!不,它是超级钢!"
+			tasks: [
+				{
+					id: "741F54CBB037D211"
+					item: "gtceu:incoloy_ma_956_ingot"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: ["Hastelloy X是一种锻造镍基合金,具有优异的高温强度和抗氧化性.所有产品形式在成型和焊接方面都非常出色."]
+			id: "54EB576C8EAF2C28"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "192EB3E5791306C6"
+					item: "gtceu:hastelloy_x_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "&a锻铁&f？不.锻造镍."
+			tasks: [
+				{
+					id: "2433F601D6375EA3"
+					item: "gtceu:hastelloy_x_ingot"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: [
+				"高强度低合金钢(HSLA)是一种合金钢,它提供比碳钢更好的机械性能或更强的耐腐蚀性."
+				""
+				"HSLA钢与其他钢的不同之处在于它们不是为了满足特定的化学成分,而是为了满足特定的机械性能而制造的."
+			]
+			id: "7759519157B8C1D8"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "4062C4052794EE59"
+					item: "gtceu:hsla_steel_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "抗酸钢"
+			tasks: [
+				{
+					id: "29602A66206D9EFF"
+					item: "gtceu:hsla_steel_ingot"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: [
+				"Stellite合金是一系列钴铬合金,设计用于耐磨性."
+				""
+				"Stellite合金包括一系列钴基合金,含有显著比例的铬(高达33%%)和钨(高达18%%).一些合金还含有镍或钼.当&a比较&f于碳钢时,它们中的大多数碳含量相当高."
+			]
+			id: "34C931DFFBF608DB"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "769407941E855F73"
+					item: "gtceu:stellite_100_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "碳酸钢.LUL"
+			tasks: [
+				{
+					id: "63A80C7EE9F59B2B"
+					item: "gtceu:stellite_100_ingot"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1F0A68DFAA19D5C7"]
+			description: [
+				"这些外壳将用于形成&a大型电弧炉&f的多方块结构."
+				""
+				"幸运的是,这些外壳由不需要合金&a高炉冶炼&fer来制造的材料制成.一帆风顺!"
+			]
+			id: "1FFAF26888F6EF00"
+			optional: true
+			rewards: [
+				{
+					id: "5E53D6F685D719FA"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			subtitle: "高温外壳...它会香肠吗？"
+			tasks: [
+				{
+					id: "7AC6AD6D60E7AFA4"
+					item: "gtceu:high_temperature_smelting_casing"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: ["钛&a碳化钨&f是超高纯度混合碳化物添加剂,用于切削工具和耐磨零件产品.这种合金具有高硬度和高温强度,使其成为一种极其坚固和耐用的合金."]
+			id: "743B72CC181776EC"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5AE6A407D72B0437"
+					item: "gtceu:titanium_tungsten_carbide_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "纯高耐久合金!疯狂!!"
+			tasks: [
+				{
+					id: "3A321EC2A283C517"
+					item: "gtceu:titanium_tungsten_carbide_ingot"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: [
+				"哈氏合金C276是一种镍铬钼锻造合金,被认为是最通用的耐腐蚀合金."
+				""
+				"这种合金在焊接热影响区抵抗晶界沉淀物的形成,因此使其适用于大多数化学工艺应用,在焊接状态下即可使用."
+				""
+				"合金C-276还具有优异的抗点蚀、应力腐蚀开裂和高达1900°F的氧化气氛的能力,并对多种化学环境具有卓越的抵抗力."
+			]
+			id: "319D3A14D62225BC"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "2BCA926CC045B21D"
+					item: "gtceu:hastelloy_c_276_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "疯狂的耐腐蚀性!"
+			tasks: [
+				{
+					id: "4712FB4684E4F6D5"
+					item: "gtceu:hastelloy_c_276_ingot"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["29417616D8F673D5"]
+			description: [
+				"马氏体时效钢以兼具超高强度与韧性且不损失延展性著称.'时效'指其特有的长时间热处理工艺."
+				""
+				"这类特种超低碳超高强度钢的强度并非来自碳元素,而是源于金属间化合物的沉淀强化."
+			]
+			id: "08F7825DA7DC2185"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "495ED7059EF67648"
+					item: "gtceu:maraging_steel_300_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+			]
+			subtitle: "强韧!"
+			tasks: [
+				{
+					id: "3824062A512AEC3B"
+					item: "gtceu:maraging_steel_300_ingot"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["318B71954A49DC27"]
+			description: ["部分大型多方块结构体 不&r 依赖合金&a高炉冶炼&f来生产其组件.上文提及的大型多方块结构组件正是其中几种无需合金&a高炉冶炼&f的机械."]
+			id: "1F0A68DFAA19D5C7"
+			rewards: [
+				{
+					id: "5098774880A4B08C"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			subtitle: "没有ABS的漂移"
+			tasks: [
+				{
+					id: "1CAC89F6DFC2AB72"
+					title: "非ABS多方块结构"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1F0A68DFAA19D5C7"]
+			description: ["这些方块具备防腐蚀特性——这非常关键,因为它们将被用于建造大型酿造釜."]
+			id: "770ED8E5FEC6D59A"
+			optional: true
+			rewards: [
+				{
+					id: "2355B9C0BBBF7968"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			subtitle: "腐蚀性材料？敬谢不敏."
+			tasks: [
+				{
+					id: "02BA45719C5BC676"
+					item: "gtceu:corrosion_proof_casing"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["318B71954A49DC27"]
+			description: [
+				"我们都曾遭遇这个困境,也都深恶痛绝.但这是必要的牺牲."
+				""
+				"在每个人的格雷科技 (GregTech CEu)产线中(于我已是多次),终将面临这样的时刻:必须拆除既有建筑,重新规划机械布局以优化流程,或创建尚未搭建的新产线.无需为此焦虑.我明白这看似痛苦,但未来你会庆幸自己的决定.尤其在用大型多方块机械逐步替代单体机械时."
+				""
+				"&a核心&f要义在于:当用这些多方块重构工厂时,你的格雷科技 (GregTech CEu)产线将焕发惊人光彩!"
+			]
+			id: "63AEFB3C1395BBBA"
+			rewards: [
+				{
+					id: "7A979041674A1650"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			subtitle: "我发誓不是囤积癖!只是喜欢收集!"
+			tasks: [
+				{
+					id: "1A89CC99F53A629F"
+					title: "重组优化"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["318B71954A49DC27"]
+			description: [
+				"并行化仓口至关重要,尤其在推进大型多方块结构时!"
+				""
+				"&a冷杉木&f级仓口可同时运行4个进程.随着等级提升,最终可并行处理256个进程!!"
+				""
+				"这远超&a处理阵列&f的能力,使多方块机械相较单体机械更具价值!"
+				""
+				"&l&e注意:&r&r 建造这些多方块机械并非强制要求使用该仓口"
+			]
+			id: "277464BE6F96C082"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "57A5BD8F05566446"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "并行处理最棒"
+			tasks: [
+				{
+					id: "77B98AEED48C79ED"
+					item: "gtceu:iv_parallel_hatch"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"我们需要二硅化钼来制作ABS外壳."
+				""
+				"该粉体可在EV级混合机轻松制备,随后放入配备EV级坎塔尔线圈的合金炉熔炼."
+			]
+			id: "17773F43631748A9"
+			rewards: [
+				{
+					count: 4
+					id: "43053B3B07F5E09E"
+					item: "gtceu:molybdenum_disilicide_dust"
+					random_bonus: 8
+					type: "item"
+				}
+			]
+			subtitle: "二硅化钼"
+			tasks: [
+				{
+					id: "2265F0C34D77C253"
+					item: "gtceu:molybdenum_disilicide_dust"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5A658F239928850E"]
+			description: ["取用&a钌粉&f开始混合吧!"]
+			id: "033BF8D12E32A5E5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4965B994720787A2"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "混合完毕"
+			tasks: [
+				{
+					id: "633D4D70BEFCEE0C"
+					item: "gtceu:iv_mixer"
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由&eATM团队&r或&2社区贡献者&r创作,专用于ATM整合包."
+				"因所有&eATM&r整合包均采用&e保留所有权利&r许可,未经&eATM团队&r明确授权,禁止在任何非官方发布的公开整合包中使用此任务."
+				""
+				""
+				""
+				"此任务默认隐藏,若你看到本提示,说明正处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "0C47BAAF366EB5B1"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "356D37D6791EC945"
+					title: "AllTheMods任务指南"
+					type: "checkmark"
+				}
+				{
+					id: "7FCBEBD1FC163C44"
+					title: "AllTheMods任务指南"
+					type: "checkmark"
+				}
+			]
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			description: ["现阶段你应能轻松制作这些组件——这很关键,因为很快你就会大量需求它们!"]
+			id: "3DA1449117521889"
+			rewards: [
+				{
+					count: 2
+					id: "547DF36C64459835"
+					item: {
+						Count: 1
+						id: "gtceu:data_stick"
+						tag: { }
+					}
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "70220441AFD0B171"
+					item: {
+						Count: 4
+						id: "gtceu:data_stick"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3B4091BCFCEFDFF3"]
+			description: ["插入一个&a闪存&f和一个IV级能源舱,即可为LuV能源舱编制必要指令集.\\n\\n无需担心,制作LuV能源舱时已编程的&a闪存&f不会被消耗."]
+			id: "3639A936B5930517"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1FA980AE513DF033"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			subtitle: "另一台机器"
+			tasks: [
+				{
+					id: "3C4F59CF30699DB0"
+					item: "gtceu:iv_scanner"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["204EDA5F8B1C7580"]
+			description: ["如你所知,多数计算机并不智能.它们只能根据特定指令执行任务.生产线也是如此,必须获得精确指令才能制造任何新奇物品.\\n\\n如何生成这些精确指令？很简单!当然需要另一台机器!"]
+			id: "3B4091BCFCEFDFF3"
+			rewards: [
+				{
+					count: 2
+					id: "6D3B579BA3A4F542"
+					item: {
+						Count: 1
+						id: "gtceu:data_stick"
+						tag: { }
+					}
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			subtitle: "如何制作三明治？"
+			tasks: [
+				{
+					id: "69B9966C218584A1"
+					title: "研究开发"
+					type: "checkmark"
+				}
+			]
+			title: "研究"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5DFE866011AB92DD"]
+			description: ["更高等级的能源仓需要更高等级的组件,而更高等级的组件需要更高等级的装配机."]
+			hide_dependency_lines: true
+			id: "6CB002C2D8DC34EA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "010EC9F0B6F69679"
+					table_id: 7041264405549027492L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "44DE80B2415C87EA"
+					item: "gtceu:luv_assembler"
+					type: "item"
+				}
+			]
+			x: 7.9d
+			y: -1.7999999999999998d
+		}
+	]
+	title: "荒谬电压 (LuV)"
+}

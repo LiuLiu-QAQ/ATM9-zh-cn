@@ -1,0 +1,551 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apotheosis_2"
+	group: "6614EE2378B8AFB9"
+	icon: "minecraft:spawner"
+	id: "0E81CBCD6B1D1895"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7C3968AF39557751"]
+			description: ["&d神化 (Apotheosis)&f为铁砧和剪刀新增了魔咒体系.剪刀现可兼容时运等常规魔咒,并新增&a生长血清&f、色差畸变、劳工榨取等特效(具体效果请自行探索).铁砧现可附魔耐久及分裂、湮灭等新魔咒!在铁砧附魔后,使用附魔铁砧将其砸向&a附魔书&f即可生效."]
+			id: "5B653A45093C56F0"
+			rewards: [
+				{
+					id: "551D3CE25E4DD3EB"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:unbreaking"
+									lvl: 3s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2A0D3BDA4C874A43"
+					item: "minecraft:anvil"
+					type: "item"
+				}
+				{
+					id: "5A94111976A96FCC"
+					item: {
+						Count: 1
+						id: "minecraft:shears"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "铁砧与剪刀"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7C3968AF39557751"]
+			description: ["厌倦了仙人掌、竹子、甘蔗的标准高度？渴望见到参天竹楼？&d神化 (Apotheosis)&f实现您的作物摩天梦!仙人掌、竹子、甘蔗的生长上限现已提升!具体多高？未知——毕竟世界高度限制摆在那儿呢？"]
+			id: "6184B40362A7B190"
+			rewards: [
+				{
+					count: 32
+					id: "26405F74A6300E73"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "01F155EEAC1A8404"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					id: "3FE68BCA484CF4BB"
+					item: "minecraft:cactus"
+					type: "item"
+				}
+				{
+					id: "0756DD96D4A479FD"
+					item: "minecraft:bamboo"
+					type: "item"
+				}
+			]
+			title: "&a绿色染料作物&f现可更高生长"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C3968AF39557751"]
+			description: ["自1.14版本存在至今的&a制箭台&f终于不再仅是村民职业站点!玩家现可在此制作药箭——相比工作台,使用专业设备显然更酷更高效."]
+			id: "00588B2FDB99874D"
+			rewards: [
+				{
+					count: 8
+					id: "25153229ED21F95C"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6CB3873E7BCE06F2"
+					item: "minecraft:fletching_table"
+					type: "item"
+				}
+			]
+			title: "&a制箭台&f实装功能"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07D875C6BBFF3264"]
+			description: ["&d神化 (Apotheosis)&f另一项革新是针对刷怪箱的.还记得用&a精准采集&f挖掘刷怪箱的岁月吗？此功能现已回归!此外,通过&a右击&f添加模组物品,可对刷怪箱进行多种改造."]
+			icon: {
+				Count: 1
+				id: "minecraft:spawner"
+				tag: {
+					BlockEntityTag: {
+						Delay: 159s
+						ForgeCaps: { }
+						MaxNearbyEntities: 6s
+						MaxSpawnDelay: 800s
+						MinSpawnDelay: 200s
+						RequiredPlayerRange: 16s
+						SpawnCount: 4s
+						SpawnData: {
+							entity: {
+								id: "minecraft:axolotl"
+							}
+						}
+						SpawnPotentials: [
+							{
+								data: {
+									entity: {
+										id: "minecraft:axolotl"
+									}
+								}
+								weight: 1
+							}
+						]
+						SpawnRange: 4s
+						baby: 0b
+						ignore_conditions: 0b
+						ignore_light: 0b
+						ignore_players: 0b
+						no_ai: 0b
+						redstone_control: 0b
+						silent: 0b
+					}
+				}
+			}
+			id: "310969B8FE0A94DE"
+			tasks: [
+				{
+					advancement: "apotheosis:spawner/root"
+					criterion: ""
+					id: "256BA7F05A23110F"
+					type: "advancement"
+				}
+			]
+			title: "&a刷怪箱&f"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			description: ["因&d神化 (Apotheosis)&f体量庞大,任务将分为三章:本章记录常规游戏机制改动,&a附魔学&f与词缀系统将另设章节."]
+			id: "07D875C6BBFF3264"
+			tasks: [
+				{
+					id: "6E24BC7D56597911"
+					title: "&d神化 (Apotheosis)&f"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07D875C6BBFF3264"]
+			description: ["&d神化 (Apotheosis)&f对原版机制进行了若干优化调整,敬请放心——所有改动皆具建设性!"]
+			id: "7C3968AF39557751"
+			tasks: [
+				{
+					id: "1F3314E76D27E430"
+					title: "基础游戏变更"
+					type: "checkmark"
+				}
+			]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["某些生物(主要是怪物)需要特定的光照等级才能生成.敌对生物需要较低的光照等级,而被动生物需要较高的.使用&a灵魂灯笼&f让你不再需要担心光照等级,因为它会忽略光照条件!但这不会忽略其他生成要求,比如牲畜需要草地.这也是另一个会被&a龙蛋&f忽略的条件."]
+			id: "0F89BFD4A3F63A48"
+			rewards: [
+				{
+					id: "6C85E2CE330363D6"
+					item: "torchmaster:dreadlamp"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5F16431DBEAF97B0"
+					item: "minecraft:soul_lantern"
+					type: "item"
+				}
+			]
+			title: "忽略光照"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["&a猪巫妖之心&f由猪巫妖(Piglich)掉落.它能增加刷怪笼可生成的生物数量上限.实际&a生物&f生成数量随机,最大数量由&a猪巫妖之心&f决定.每颗心脏可增减1个生成上限,最高为8个."]
+			id: "6A497B063CF32A5C"
+			rewards: [
+				{
+					id: "3F1149656E6D078F"
+					item: "allthemodium:piglich_heart"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "426CC475B062FC85"
+					item: "allthemodium:piglich_heart"
+					type: "item"
+				}
+			]
+			title: "&a生成数量&f"
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["指刷怪笼可生成并维持的生物数量上限.若上限为6,当6只生物存活时不会生成新生物.每颗&a恶魂之泪&f可增减2个实体上限.上限最高16,最低1."]
+			id: "4D07B0A4A2E77CDA"
+			rewards: [
+				{
+					count: 10
+					id: "125102EC635E5209"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4DA7AE7F61B1FC05"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+			]
+			title: "最大实体数"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["对刷怪笼使用&a金苹果&f将抽离生成生物的魂魄,仅剩空壳躯干.&a生物&f将失去所有AI,行为类似盔甲架.无法攻击、传送或自主移动,只会静止待命,任君宰割!"]
+			id: "42D7C8CD8E6F5CD7"
+			rewards: [
+				{
+					count: 3
+					id: "1B960A1E13DB5302"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7CA847C78EB1B215"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			title: "无AI"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["老玩家回归需注意此新机制.对刷怪笼使用海龟蛋后,仅会生成对应生物的幼年变种.仅适用于原版可幼年化的生物,模组生物无效."]
+			id: "6F71FD826C29C31A"
+			rewards: [
+				{
+					id: "1532FF56C99CAB89"
+					item: "aquaculture:box_turtle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "65FF566B862C7211"
+					item: "minecraft:turtle_egg"
+					type: "item"
+				}
+			]
+			title: "幼年化"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["&a生成范围&f指生物可生成的区域面积.范围越大,生成空间越广；范围越小,刷怪塔建造成本越低."]
+			id: "186593EBCE3FE8D8"
+			rewards: [
+				{
+					count: 8
+					id: "0CFDDB194610C1FE"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E1D4330184C7E38"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			title: "&a生成范围&f"
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["红石激活功能为刷怪笼添加开关机制.无红石信号时将停止生成生物."]
+			id: "0E02CE4469FCA4C9"
+			rewards: [
+				{
+					count: 16
+					id: "0E37557EFACD595E"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "39E60F2CA2EFAB9E"
+					item: "minecraft:comparator"
+					type: "item"
+				}
+			]
+			title: "红石激活"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["&a激活范围&f指玩家需靠近刷怪笼的最小距离.&a最低&f为1格,最高48格,以刷怪笼为中心的球形范围生效.潮涌核心和&a龙蛋&f可无视此限制."]
+			id: "3E2A411FF5B4B0E7"
+			rewards: [
+				{
+					count: 14
+					id: "1CFFBC0A625D0737"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "75FE61AB74C39108"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+			]
+			title: "&a激活范围&f"
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["刷怪笼会在最大与最小生成延迟间随机取值决定生成间隔.最小值可低至100,最高32,767.每块锭可增减10单位延迟."]
+			id: "7A9AE63998BB41FF"
+			rewards: [
+				{
+					id: "42D8FF9FCD7A2050"
+					item: "allthemodium:allthemodium_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E1EDF7E617E5853"
+					item: "allthemodium:allthemodium_ingot"
+					type: "item"
+				}
+			]
+			title: "最小生成延迟"
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["指生物生成可能的最大延迟时间.与最小值相同,范围在100至32,767之间.每块锭增减10单位.单位为游戏刻(tick),20刻=&a1秒&f.因此最短生成间隔可达5秒."]
+			id: "0D6D45DBA64E612D"
+			rewards: [
+				{
+					id: "36AC1DA2655AD3D3"
+					item: "allthemodium:unobtainium_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1FA39F402B7D0B8B"
+					item: "allthemodium:unobtainium_ingot"
+					type: "item"
+				}
+			]
+			title: "最大生成延迟"
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["导管会实现海晶碎片的功能,但效果更好.玩家不再需要靠近刷怪笼.只要区块已加载,它就会生成生物."]
+			id: "30EB438C66324213"
+			rewards: [
+				{
+					id: "4961AE3E3A38253D"
+					item: "minecraft:conduit"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "211FBEB0E4FF1FD6"
+					item: "minecraft:conduit"
+					type: "item"
+				}
+			]
+			title: "忽略玩家"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["所有刷怪笼的必备物品.当它说忽略所有条件时,指的是大部分条件.它会忽略光照等级、生成所需的方块和生物群系.但仍需要空间条件,比如史莱姆需要3x3的区域生成,玩家需要在附近也是如此."]
+			id: "40096ED0B04C3EC5"
+			rewards: [
+				{
+					count: 4
+					id: "4D40145162EB9BEC"
+					item: "mysticalagradditions:dragon_scale"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "74B1D74F1C52D05C"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+			]
+			title: "忽略所有条件"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["副手持握&a石英&f时,主手的&a刷怪箱修改&f物品将产生反向效果.石英配合&a烈焰棒&f会缩小&a生成范围&f而非扩大；配合&a恶魂之泪&f则会减少最大实体生成量."]
+			id: "167E1474644C9908"
+			rewards: [
+				{
+					count: 32
+					id: "0D2D3CC89ECD4C53"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "20D72B07EE11DDCB"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+			]
+			title: "效果反转"
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["310969B8FE0A94DE"]
+			description: ["羊毛对刷怪箱的唯一作用就是消音.厌倦了愚蠢的刷怪箱噪音？使用羊毛即可!任何颜色、织法或图案都有效!"]
+			icon: "minecraft:white_wool"
+			id: "1AD87CB3226ED224"
+			tasks: [
+				{
+					id: "39702880D9133E3E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:wool"
+						}
+					}
+					title: "任意#minecraft:羊毛"
+					type: "item"
+				}
+			]
+			title: "安静点!别吵醒怪物!"
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作,专用于AllTheMods整合包."
+				"因所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经&eAllTheMods团队&r明确授权,不得在任何公开整合包中使用此任务."
+				""
+				""
+				""
+				"此任务默认隐藏,若您能看见此说明,表明您正处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "7784F866BF65D0C7"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "6EFFD1AF56A5BD02"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+				{
+					id: "3DD56437ABF3608E"
+					title: "AllTheMods任务"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+	]
+	title: "&d神化 (Apotheosis)&f"
+}

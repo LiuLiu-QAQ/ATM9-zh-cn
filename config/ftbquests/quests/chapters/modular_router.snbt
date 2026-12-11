@@ -1,0 +1,1339 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "square"
+	filename: "modular_router"
+	group: "35A88CA0DDED1092"
+	icon: "modularrouters:modular_router"
+	id: "0AB4F9AED808DE48"
+	images: [
+		{
+			height: 1.0d
+			image: "modularrouters:block/modular_router_front_active"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			height: 5.0d
+			image: "modularrouters:item/augment_core"
+			rotation: 0.0d
+			width: 5.0d
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "modularrouters:item/upgrade/upgrade_layer1"
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "modularrouters:item/upgrade/upgrade_layer0"
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			height: 8.0d
+			image: "modularrouters:item/module/module_layer1"
+			rotation: 0.0d
+			width: 8.0d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			height: 8.0d
+			image: "modularrouters:item/module/module_layer0"
+			rotation: 0.0d
+			width: 8.0d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "modularrouters:block/modular_router_front_active"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "modularrouters:block/modular_router_front_active"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			height: 5.0d
+			image: "atm:textures/questpics/router/router_title.png"
+			rotation: 0.0d
+			width: 8.130252100840336d
+			x: 0.0d
+			y: -6.5d
+		}
+	]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&l&d模块化路由器 (Modular Routers)&f&r是物流类模组.\\n\\n一切始于路由器本体!请先制作一个!\\n\\n缓冲区是路由器内唯一的物品槽位,所有物品均经此流通.多数模块需&a红石信号&f才能运作."]
+			id: "63E4529AF8894018"
+			rewards: [
+				{
+					count: 3
+					id: "4100927F60249CD2"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "08D4CEAE1B60A8C4"
+					item: "modularrouters:modular_router"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["63E4529AF8894018"]
+			description: ["模块决定路由器的执行功能.\\n\\n可设置为从容器提取物品、存入物品,或双向操作!功能远超于此!\\n\\n模块直接装入路由器本体,支持多模块安装.\\n\\n过滤功能与升级需在模块内配置."]
+			icon_scale: 1.6d
+			id: "233C7CAA573D6045"
+			rewards: [
+				{
+					count: 3
+					id: "6E463F41C3F9F434"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "3B06163129B8276F"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["63E4529AF8894018"]
+			description: ["升级组件直接装入路由器,最多容纳5个.升级效果作用于所有兼容模块,且通常可叠加生效!"]
+			icon_scale: 1.6d
+			id: "75FE0B514448865B"
+			rewards: [
+				{
+					count: 3
+					id: "43E28DEED4445B5D"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "012EA4B7B434EC45"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["63E4529AF8894018"]
+			description: ["增效器功能类似升级组件,但专用于单个模块强化!"]
+			icon_scale: 1.6d
+			id: "6648BC7D14233006"
+			rewards: [
+				{
+					count: 3
+					id: "1B18FA07F532A5B6"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "06D427AC0C2C34A2"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["当路由器处于危险环境(如生成凋灵).\\n\\n需安装防爆升级组件保护设备.\\n\\nTNT无法摧毁,凋灵无法破坏,唯您可拆除."]
+			id: "20D4568857887D38"
+			rewards: [
+				{
+					count: 3
+					id: "67B59A005496AF95"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "23EBEF198A2C8DB6"
+					item: "modularrouters:blast_upgrade"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["该升级使路由器功能类似框架方块.\\n\\n潜行时&a右键点击&f方块可将路由器外观变更为该方块.\\n\\n当心别弄丢了!"]
+			id: "09E25B1CD6CABD5A"
+			rewards: [
+				{
+					count: 3
+					id: "1A90A9FB7F039AE0"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "766CBD152FEDF577"
+					item: "modularrouters:camouflage_upgrade"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["安装&a能量模块&f后能耗更高!"]
+			id: "1069244EB72F64CA"
+			rewards: [
+				{
+					count: 3
+					id: "4A93A6C81F908D5F"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1D52EFEDE64C4A40"
+					item: "modularrouters:energy_upgrade"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["流体无法像物品那样堆叠,因此其升级机制略有不同.仍可提升传输量,但速率计算方式不同."]
+			id: "4FA5192164E4A427"
+			rewards: [
+				{
+					count: 3
+					id: "2DAF8FC58615592C"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "30B31BFD457C85FB"
+					item: "modularrouters:fluid_upgrade"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["路由器运行可能产生噪音,而数百台同时运作时噪音必然叠加.\\n\\n此时投资消音升级会是不错的选择!"]
+			id: "2447208F1DC74FFE"
+			rewards: [
+				{
+					count: 3
+					id: "691B6EAFF4712617"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "423F8BB90E4EAF61"
+					item: "modularrouters:muffler_upgrade"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["此乃私人物品,请勿触碰.\\n\\n安装此升级后,仅你可操作及调整该路由器."]
+			id: "10672B5991E5FC34"
+			rewards: [
+				{
+					count: 3
+					id: "6CEECD21ED98315E"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7A44262F9ADCBF27"
+					item: "modularrouters:security_upgrade"
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["路由器每次运作周期(tick)执行一次操作.\\n\\n默认周期为20游戏刻(即1秒).\\n\\n安装&a风驰&f升级可缩短运作周期!"]
+			id: "309B6B8368E535A0"
+			rewards: [
+				{
+					count: 3
+					id: "36F172F588DB8847"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2D6601DF1C229C1F"
+					item: "modularrouters:speed_upgrade"
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["通常路由器每周期移动1个物品.堆叠升级可使其翻倍叠加!\\n\\n1级堆叠=2物品/周期,2级=4物品,6级=64物品/秒."]
+			id: "4CC963F5AECF285A"
+			rewards: [
+				{
+					count: 3
+					id: "35AAFCB0899E5587"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D0FC01C8A201175"
+					item: "modularrouters:stack_upgrade"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["75FE0B514448865B"]
+			description: ["此升级独特之处在于可供多台路由器共用.\\n\\n若需多台路由器协同运作,每台均需安装同步升级.\\n\\n需在专属界面进行调校."]
+			id: "553C44F85E508DE3"
+			rewards: [
+				{
+					count: 3
+					id: "54C3ABFCF1716CA5"
+					item: "modularrouters:blank_upgrade"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6AAF612711A3A7AA"
+					item: "modularrouters:sync_upgrade"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["何须等待？通常Minecraft中掉落物需1秒着陆才能拾取.\\n\\n但何必等待？\\n\\n此升级使&a真空模块&f无需等待即刻吸取物品.\\n\\n有效降低延迟!"]
+			id: "0CE236731DF15DFF"
+			rewards: [
+				{
+					count: 3
+					id: "2EEBA8AC6795159F"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7324614BF105A6CC"
+					item: "modularrouters:fast_pickup_augment"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["过滤功能与&a轮询&f机制现已结合!特别适用于维持特定物品序列,例如制作&d神秘农业 (Mystical Agriculture)&f种子时."]
+			id: "76062D375E4CC8DD"
+			rewards: [
+				{
+					count: 3
+					id: "57F328DE7702602B"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6E394B94A54824DE"
+					item: "modularrouters:filter_round_robin_augment"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["配合MK2挤出机使用,挤出的方块将模拟真实方块特性:&a红石砖&f可发射红石信号,荧石发光,草方块呈透明状.\\n但仅限基础方块,对熔炉或&a富集仓&f等方块实体无效."]
+			id: "2DD5F0693780B10A"
+			rewards: [
+				{
+					count: 3
+					id: "5A9D64240C49D62D"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5536050510B029C8"
+					item: "modularrouters:mimic_augment"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["传输物品时路由器可能过度贪婪,恨不得用脏兮兮的天线卷走所有物品!\\n\\n安装&a调节拓展&f可限制单次传输量."]
+			id: "674F28BCA2E4A3C8"
+			rewards: [
+				{
+					count: 3
+					id: "474C8D97713CAB94"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2835082179389E8E"
+					item: "modularrouters:regulator_augment"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["为何等待？哦...你指物品可能消失？嗯...这倒没考虑到.\\n\\n拾取延迟升级适用于投掷器与&a投掷模块&f,可延长玩家拾取其抛出物品的等待时间."]
+			id: "177396B9C4F9B3E2"
+			rewards: [
+				{
+					count: 3
+					id: "0494C547C8F4852A"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6F6DAB4EA217843B"
+					item: "modularrouters:pickup_delay_augment"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["&a金属挤压机&f能推动方块与实体,但何不再加把劲？\\n\\n注:仅限实体推动."]
+			id: "5560F303C452E110"
+			rewards: [
+				{
+					count: 3
+					id: "72A300745B1BAD82"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "26F317C784B8EB41"
+					item: "modularrouters:pushing_augment"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["是否希望限制设备作用范围？想让真空装置留出物品掉落空间？不妨尝试缩小作用范围."]
+			id: "1A806C1A54B26EB5"
+			rewards: [
+				{
+					count: 3
+					id: "1AFD453B64517C1D"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "522EAFFE3BB0AEED"
+					item: "modularrouters:range_down_augment"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["操作距离不足？试试扩大范围!\\n\\n此功能可提升所有设备的作用距离:真空装置扩大拾取范围,能量传输距离增加,投掷器强化投射力度!"]
+			id: "4EAFE7B240AF0A4D"
+			rewards: [
+				{
+					count: 3
+					id: "0AA5D556A6981D2D"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "61990DF29765904E"
+					item: "modularrouters:range_up_augment"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["通常路由模块控制功能模块,但这个增强组件会让功能模块自主行动!彻底的无政府状态!\\n\\n它将响应自身的红石信号激活,而非路由器的指令."]
+			id: "3025081DA6D2B398"
+			rewards: [
+				{
+					count: 3
+					id: "79EAE6180557E5A9"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6988516896A11B77"
+					item: "modularrouters:redstone_augment"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6648BC7D14233006"
+				"4CC963F5AECF285A"
+			]
+			description: ["有时您不需要所有模块同时移动多组物品,此时可通过增强组件让指定模块实现该功能!注意该效果不与升级组件叠加,且会覆盖原有升级效果."]
+			id: "5FB29F3F4DF17765"
+			rewards: [
+				{
+					count: 3
+					id: "1E374921446DDBC7"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0F4A2E8C9A3BCEB2"
+					item: "modularrouters:stack_augment"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6648BC7D14233006"]
+			description: ["现在更像&a吸收漏斗&f了!\\n\\n&a真空模块&f现在可吸取&a经验球&f及物品.获取的经验由您自行处理!"]
+			id: "6B747129A85AA768"
+			rewards: [
+				{
+					count: 3
+					id: "44FB4D5F8088B6B0"
+					item: "modularrouters:augment_core"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "69A9229F1A9CC4AA"
+					item: "modularrouters:xp_vacuum_augment"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["厌倦了对万物&a右键点击&f的操作？从剪刀剪羊毛到桶装牛奶？21世纪该让机器人代劳了!至少让路由器来处理.\\n\\n装配&a执行模块&f后,它能模拟您的&a右键点击&f操作.\\n\\n可设置点击对象(生物或方块)、是否攻击或使用、是否潜行&a右键&f,以及模块的有效作用距离."]
+			id: "71A1FD0772453B51"
+			rewards: [
+				{
+					count: 3
+					id: "161A8E3E464D8E92"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "08229003D4BAB8B9"
+					item: "modularrouters:activator_module"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["是否因过度使用放置器而需要拆除方块？\\n\\n其等级与附魔效果取决于合成时使用的镐.\\n\\n设置区域并配置过滤器后即可自动运行!\\n\\n&a可配合&f放置器实现矿物转物品等操作."]
+			id: "53B58FC3958750E7"
+			rewards: [
+				{
+					count: 3
+					id: "43B563A65E8D362C"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "22FF211D541738D9"
+					item: "modularrouters:breaker_module"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["若了解&a探测轨道&f原理,此模块对您而言不言自明.\\n\\n当路由器中存在特定物品时,会向外发射&a红石信号&f.\\n\\n模块内可设置物品类型、信号输出端及信号强度."]
+			id: "01C5D8357D8B0D62"
+			rewards: [
+				{
+					count: 3
+					id: "03A278F3604FAB61"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "35176C32CFAE3BB7"
+					item: "modularrouters:detector_module"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"233C7CAA573D6045"
+				"38954551309F42A7"
+			]
+			description: ["分发器是发送模块的半同胞(精确来说是MK3版本,对应MK2系列).\\n\\n可同时向多个选定的容器发送物品.\\n\\n支持多种模式:&a轮询&f、随机、最近优先、最远优先.&a轮询&f像发牌员般平均分配,随机模式随机选择容器,其他模式按距路由器距离排序."]
+			id: "326C63F7DC713E71"
+			rewards: [
+				{
+					count: 3
+					id: "4E04C738333A4846"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11838D5D25FA3EDD"
+					item: "modularrouters:distributor_module"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["想知道投掷器的作用？\\n顾名思义就是投掷物品...\\n\\n会将缓存区内所有物品抛至地面.\\n\\n配合&d植物魔法 (Botania)&f使用效果更佳!"]
+			id: "7F8DEDD0A54D1E11"
+			rewards: [
+				{
+					count: 3
+					id: "2A0049B7F81796AB"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4E2834A0DF0E3577"
+					item: "modularrouters:dropper_module"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"326C63F7DC713E71"
+				"346B9339E3D66478"
+			]
+			description: ["何须限定能量传输目的地？让其自由传播!\\n\\n如同释放蜂群,能量会几乎瞬时覆盖周边区域(且没有嗡嗡声).附近需要能量的方块将获得无线充能."]
+			id: "2B60D123123A5E8E"
+			rewards: [
+				{
+					count: 3
+					id: "180857D9ED9ABC22"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2DB6B64AB076D1E2"
+					item: "modularrouters:energy_distributor_module"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["能源是万物运转之本,需实现全域覆盖.幸而&a能量模块&f可助您一臂之力!\\n\\n&a能量模块&f能将输入能量传输至您指定的任何位置!"]
+			id: "346B9339E3D66478"
+			rewards: [
+				{
+					count: 3
+					id: "21B90CA08ACC8A4F"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "12C3BA50791B4CB8"
+					item: "modularrouters:energy_output_module"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"233C7CAA573D6045"
+				"53B58FC3958750E7"
+				"36DED7099E80ED51"
+			]
+			description: ["挤压真是个拘谨的词.\\n\\n&a金属挤压机&f在接收到&a红石信号&f时,会将路由器缓冲区中的方块呈直线排列放置在路由器前方.信号关闭时则会破坏所有已放置的方块.\\n\\n非常适合用于制作自动门!"]
+			id: "40788326E791845D"
+			rewards: [
+				{
+					count: 3
+					id: "41DB69BCD3E6419E"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4EC73A189243D253"
+					item: "modularrouters:extruder_module_1"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["类似于挤压机MK1,但这个更进化了!&a可用于&f图案,所以当方块被放置时,它们会按照那个图案排列!"]
+			id: "00E1F1279F97557B"
+			rewards: [
+				{
+					count: 3
+					id: "5FE8CB5E9F5649EB"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "001795B7BF11F948"
+					item: "modularrouters:extruder_module_2"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7F8DEDD0A54D1E11"]
+			description: ["投掷器投掷,\\n发射器发射,\\n而投掷模块投掷!\\n\\n不是优雅地从缓冲区放下物品,&a投掷模块&f会扔出它们？多远？由你决定!"]
+			id: "3C54C36CE97A48DC"
+			rewards: [
+				{
+					count: 3
+					id: "5757B94578F9920F"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6C0562A6317BB343"
+					item: "modularrouters:flinger_module"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["水进.\\n水出.\\n\\n&a流体模块&f会从路由器附近获取流体源并放入缓冲区的储罐中,或者从缓冲区的储罐中取出流体并放置在其前方.\\n\\n只对路由器相邻的方块有效,如果你想要更大的范围,你需要..."]
+			id: "247DAE5B4E1AC7F1"
+			rewards: [
+				{
+					count: 3
+					id: "1B695D87AA33273C"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "48DE8F4C4D2661A1"
+					item: "modularrouters:fluid_module"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["247DAE5B4E1AC7F1"]
+			description: ["&a流体&f MK2!\\n\\n任何附近的流体源都可以使用这个,不仅仅是相邻的."]
+			id: "73D60868024FF907"
+			rewards: [
+				{
+					count: 3
+					id: "189184BA4C1A13E7"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1FF3F8B78EF0DCB2"
+					item: "modularrouters:fluid_module_2"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["这个如其名所示,它放置方块.\\n\\n设置你想要放置方块的方向,最好设置过滤器,然后将模块和方块扔进路由器!一旦红石设置好,方块就会被放置!"]
+			id: "36DED7099E80ED51"
+			rewards: [
+				{
+					count: 3
+					id: "088882B53F8B0CBB"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "76E678E73AEEEC59"
+					item: "modularrouters:placer_module"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["&a路由器&f给予,路由器取走.\\n\\n这个模块对建筑者甚至矿工很有帮助!它可以设置为从缓冲区发送物品到你的物品栏,或者从你的物品栏取物品到缓冲区.\\n\\n完美用于露天采矿,让它从你的物品栏取走所有圆石和深板岩并放入&a垃圾桶&f."]
+			id: "0DC8B68CDF945348"
+			rewards: [
+				{
+					count: 3
+					id: "3F3C5DD0694B1E1A"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6BD3CA765D912D6B"
+					item: "modularrouters:player_module"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["拉!拉!拉!\\n\\n&a取出器&f是寄件人的相反,它从物品栏拉取物品到路由器的缓冲区.\\n\\n物品栏必须与路由器相邻."]
+			id: "1AA81C41431FD145"
+			rewards: [
+				{
+					count: 3
+					id: "2C14105CC4A4E01D"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "419242F445660844"
+					item: "modularrouters:puller_module_1"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1AA81C41431FD145"]
+			description: ["像MK1一样拉取!不仅从相邻的物品栏,而是任何附近的物品栏!"]
+			id: "475E1B94A61B9EB0"
+			rewards: [
+				{
+					count: 3
+					id: "3D86B1835F9D422F"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "36A18CBAE804CE6B"
+					item: "modularrouters:puller_module_2"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["&a寄件人&f模块会将路由器缓冲区槽位中的物品移动到另一个物品栏.\\n\\nMK1只会将物品移动到与路由器在同一XYZ轴且有直接视线的物品栏.如果有方块阻挡,MK1寄件人不会发送."]
+			id: "6063F4B7BE4D394C"
+			rewards: [
+				{
+					count: 3
+					id: "2B7F8E2761AE6D4D"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7AD327057658EE62"
+					item: "modularrouters:sender_module_1"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6063F4B7BE4D394C"]
+			description: ["寄件人模块MK2工作方式类似MK1但限制更少.\\n\\nMK2不需要直接视线或与路由器在同一XYZ轴.\\n\\n不过必须在同一维度,除非你有..."]
+			id: "38954551309F42A7"
+			rewards: [
+				{
+					count: 3
+					id: "1C035E94B0139C57"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "36B1EBB1CE94001B"
+					item: "modularrouters:sender_module_2"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["38954551309F42A7"]
+			description: ["MK3不担心XYZ轴、视线或维度.\\n\\n只要物品栏在同一个Minecraft世界中,它就可以移动物品进去.\\n\\n天哪,我甚至不确定物品栏是否必须在Minecraft游戏中才能发送到!"]
+			id: "2405663C033CBDF1"
+			rewards: [
+				{
+					count: 3
+					id: "3E6116F9A969F345"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "724A52B910305B55"
+					item: "modularrouters:sender_module_3"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["这玩意儿会吸!字面意思的吸!\\n\\n&a真空模块&f会吸取设定区域内的所有物品并移送至路由器缓冲区,功能类似&a吸收漏斗&f.\\n\\n还可搭配经验增强模块使用!"]
+			id: "417B88FEB1B8F44E"
+			rewards: [
+				{
+					count: 3
+					id: "647D161F1B234A44"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0FFBCEC7273ED2C3"
+					item: "modularrouters:vacuum_module"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["若您正在使用路由器,希望您已具备一定的游戏知识.\\n\\n以防万一说明:清除物品即指永久删除.\\n\\n所有进入路由器的物品都将被永久删除!\\n\\n建议搭配过滤器使用此功能..."]
+			id: "185074907753AE77"
+			rewards: [
+				{
+					count: 3
+					id: "21C32588D339B8FF"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3B2EF593E573C2B8"
+					item: "modularrouters:void_module"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["哈哈,我用任务中的创造模式物品吓到你了吗？\\n\\n别担心,你不需要这个物品来完成这个任务页面,我只是想吓唬你.\\n\\n\\n我有时也可以找点乐子..."]
+			icon: "modularrouters:creative_module"
+			id: "71FDF8CD953E46FC"
+			rewards: [
+				{
+					count: 3
+					id: "166D6D4C252D5E89"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "41EEE559F6402D81"
+					title: "&a创造模块&f"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["233C7CAA573D6045"]
+			description: ["模块只有有限的槽位用于过滤物品,如果你需要更多,就使用这个!批量物品过滤器.\\n\\n你可以放入更多物品到&a白名单或黑名单&f中.然后把它放在普通过滤器的位置!\\n\\n这将用于合成更多独特的过滤器!"]
+			id: "143AE6889BDA9EF5"
+			tasks: [
+				{
+					id: "3057A10D6D3A75D2"
+					item: "modularrouters:bulk_item_filter"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["143AE6889BDA9EF5"]
+			description: ["耐久度、&a流体储量&f、&a能量储量&f、附魔等级和&a食物营养价值&f都是我们可以与&a检测过滤器&f一起使用的类别.\\n\\n然后我们选择是否要大于、小于、等于或混合这些数值.\\n\\n接下来,我们输入一个数值并点击加号按钮将其添加到过滤器中.\\n\\n这可以用于只保留高耐久度的工具或高&a食物营养价值&f的食物."]
+			id: "4A03A671757B2EBF"
+			tasks: [
+				{
+					id: "107FE3495FC5C0E7"
+					item: "modularrouters:inspection_filter"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["143AE6889BDA9EF5"]
+			description: ["按模组过滤非常有用,尤其是对于&d神化 (Apotheosis)&f.\\n\\n要使用它,放入来自特定模组的物品,然后它会显示模组名称,点击加号按钮添加!"]
+			id: "6E5954C257726F86"
+			tasks: [
+				{
+					id: "5BBF911BE5066A17"
+					item: "modularrouters:mod_filter"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["143AE6889BDA9EF5"]
+			description: ["这是代码吗？我又不是被雇来编程的!!？？？!我只是想制作任务!\\n\\n在这里,你可以在&a搜索栏&f中输入正则表达式,然后点击加号按钮将其添加到过滤器中.每当那个正则表达式出现时,它就会被过滤掉."]
+			id: "72A71E1D6D8996FD"
+			tasks: [
+				{
+					id: "6E646B9915327365"
+					item: "modularrouters:regex_filter"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["143AE6889BDA9EF5"]
+			description: ["标签是Minecraft的重要组成部分.\\n\\n对于不了解的人来说,它们是一种组织工具,帮助为同一任务选择相似物品.例如,工作台可以用任何木板制作,或者用任何斧头砍树最快.\\n\\n要按标签过滤,放入一个物品,然后从组中选择标签.例如,矿石用&a铁矿石&f."]
+			id: "37F2BE3C2BAF7C2D"
+			tasks: [
+				{
+					id: "7264131AC34825C1"
+					item: "modularrouters:tag_filter"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["63E4529AF8894018"]
+			description: [
+				"以下是通过&d模块化路由器 (Modular Routers)&f构建高效&a怪物农场&f的经典案例(不包含生物击杀方式).\\n\\n以&a凋灵骷髅&f农场为例:\\n\\n首先用&a真空模块&f将物品吸入缓冲器,接着用&a销毁模块&f清除&a石剑&f.为避免误删需设置白名单过滤器,仅排除不匹配&a伤害值&f的石剑.最后用发送模块将战利品传输至推荐使用的抽屉存储系统.\\n\\n仅需这些步骤即可完成!"
+				""
+				"{image:atm:textures/questpics/router/router_mob.png width:200 height:75 align:center}"
+			]
+			id: "53A5F5E49EA8D5AF"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [
+				{
+					id: "69CFBD2DF15EBA0D"
+					item: "modularrouters:vacuum_module"
+					type: "item"
+				}
+				{
+					id: "4DF12505FADDD7CC"
+					item: "modularrouters:void_module"
+					type: "item"
+				}
+				{
+					id: "631388151555159B"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "modularrouters:sender_module_1"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "modularrouters:sender_module_2"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "modularrouters:sender_module_3"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.2500000000000004d
+			y: 2.6d
+		}
+		{
+			dependencies: ["63E4529AF8894018"]
+			description: [
+				"不想手动挖掘大量矿石？何不让路由器代劳？\\n\\n使用放置器布设矿石,再由附魔的破坏模块开采(注意:需先为制作模块的镐子附魔,模块自身不可附魔).\\n\\n可能需要额外路由器收集掉落矿石."
+				""
+				"{image:atm:textures/questpics/router/router_break.png width:150 height:100 align:center}"
+			]
+			id: "067AB3E4C4492F0D"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [
+				{
+					id: "57087F48FE77A610"
+					item: "modularrouters:breaker_module"
+					type: "item"
+				}
+				{
+					id: "3EEBE2CA2BFBB571"
+					item: "modularrouters:placer_module"
+					type: "item"
+				}
+			]
+			x: -3.2500000000000004d
+			y: 2.6d
+		}
+		{
+			dependencies: ["63E4529AF8894018"]
+			description: [
+				"路由器亦可用于农耕!\\n先建立基础农场,安装&a执行模块&f指向作物,添加&a真空模块&f收集产物,最后通入红石能量即可实现全自动耕作."
+				""
+				"{image:atm:textures/questpics/router/router_farm.png width:50 height:150 align:center}"
+			]
+			id: "0D5691403AEC25A8"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4BC6CEDE3846216D"
+					item: "modularrouters:activator_module"
+					type: "item"
+				}
+				{
+					id: "7B42B98FBD1C3654"
+					item: "modularrouters:vacuum_module"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"这个任务由&eAllTheMods团队&r或&2社区贡献者&r创作,用于AllTheMods整合包."
+				"由于所有&eAllTheMods&r整合包都授权于&e保留所有权利&r,未经明确许可,此任务不得用于任何非&eAllTheMods团队&r发布的公共整合包."
+				""
+				""
+				""
+				"这个任务是故意隐藏的,如果你看到这个,说明你处于编辑模式."
+			]
+			disable_toast: true
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:item/barrier"
+				}
+			}
+			id: "0B4A47150708D7A0"
+			invisible: true
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					disable_toast: true
+					id: "00108F057048935C"
+					title: "任务由AllTheMods提供"
+					type: "checkmark"
+				}
+				{
+					id: "59ABF1A82597A34D"
+					title: "任务由AllTheMods提供"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+	]
+	title: "&d模块化路由器 (Modular Routers)&f"
+}
