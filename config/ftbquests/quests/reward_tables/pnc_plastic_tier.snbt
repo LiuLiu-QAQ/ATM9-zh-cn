@@ -138,6 +138,6 @@
 			item: "pneumaticcraft:solar_wafer"
 		}
 	]
-	title: "气动工艺 (PneumaticCraft):塑料层级"
+	title: "气动工艺：塑料层级"
 	use_title: true
 }

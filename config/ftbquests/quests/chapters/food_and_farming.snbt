@@ -108,7 +108,11 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["欢迎来到食物与农业章节!\\n\\n这里将展示种植与制作食物的多种方法!"]
+			description: [
+				"欢迎来到食物与农业章节！"
+				""
+				"这里将展示种植与制作食物的多种方法！"
+			]
 			icon: "minecraft:emerald"
 			id: "1827DEEA2DF1B144"
 			rewards: [
@@ -146,7 +150,7 @@
 		}
 		{
 			dependencies: ["43021923E220CF68"]
-			description: ["收集些种子吧."]
+			description: ["收集些种子吧。"]
 			id: "72717D1135486D7F"
 			rewards: [
 				{
@@ -176,7 +180,7 @@
 		}
 		{
 			dependencies: ["18EADBAFC932F864"]
-			description: ["收集些羊毛吧!"]
+			description: ["收集些羊毛吧！"]
 			icon: "minecraft:white_wool"
 			id: "3EA883C0BB7BD38F"
 			rewards: [
@@ -241,7 +245,7 @@
 		}
 		{
 			dependencies: ["2E9C035EEE7E5C34"]
-			description: ["我不想问你怎么弄到这些的."]
+			description: ["我不想问你怎么弄到这些的。"]
 			id: "635620A03E3505BF"
 			rewards: [
 				{
@@ -269,7 +273,11 @@
 		}
 		{
 			dependencies: ["3EA883C0BB7BD38F"]
-			description: ["村民市场能用绿宝石换万物.\\n\\n剧透:通常每件物品仅需1绿宝石.但他们啥都有!"]
+			description: [
+				"村民市场能用绿宝石换万物。"
+				""
+				"剧透：通常每件物品仅需1绿宝石。但他们啥都有！"
+			]
 			id: "1F114EB0AAB86DB4"
 			rewards: [
 				{
@@ -304,7 +312,11 @@
 			y: 0.0d
 		}
 		{
-			description: ["经典拴绳.用它把动物赶进农场.\\n\\n这可不是油漆里的铅(译注:英文lead多义)."]
+			description: [
+				"经典拴绳。用它把动物赶进农场。"
+				""
+				"这可不是油漆里的铅(译注：英文lead多义)."
+			]
 			id: "2E9C035EEE7E5C34"
 			rewards: [
 				{
@@ -328,7 +340,11 @@
 		}
 		{
 			dependencies: ["635620A03E3505BF"]
-			description: ["找到牛并用桶&a右击&f它.\\n\\n说真的,为啥没有公牛？"]
+			description: [
+				"找到牛并用桶&a右键点击&f它。"
+				""
+				"说真的，为啥没有公牛？"
+			]
 			id: "73B8A70240E6070E"
 			rewards: [
 				{
@@ -357,7 +373,11 @@
 		}
 		{
 			dependencies: ["2E9C035EEE7E5C34"]
-			description: ["鸡会自然下蛋.虽然不算真正自然...\\n\\n大概鸡在做...&o下蛋运动!!!&r"]
+			description: [
+				"鸡会自然下蛋。虽然不算真正自然..."
+				""
+				"大概鸡在做...&o下蛋运动!!!&r"
+			]
 			id: "1D2EF12FD7FDD217"
 			rewards: [
 				{
@@ -650,7 +670,7 @@
 		}
 		{
 			dependencies: ["72717D1135486D7F"]
-			description: ["&2&a亚麻种子&f&r是前期获取线的好方法!"]
+			description: ["&2&a亚麻种子&f&r是前期获取线的好方法！"]
 			id: "5A51E26D66D1273B"
 			rewards: [
 				{
@@ -673,7 +693,7 @@
 		}
 		{
 			dependencies: ["72717D1135486D7F"]
-			description: ["找些甘蔗!"]
+			description: ["找些甘蔗！"]
 			id: "361DFDB1E1352D6B"
 			rewards: [
 				{
@@ -687,7 +707,7 @@
 					xp: 10
 				}
 			]
-			subtitle: "这玩意儿能长到天上去!"
+			subtitle: "这玩意儿能长到天上去！"
 			tasks: [
 				{
 					count: 10L
@@ -701,7 +721,7 @@
 			y: 1.0d
 		}
 		{
-			description: ["尽管试试.把书放进熔炉."]
+			description: ["尽管试试。把书放进熔炉。"]
 			id: "45F83C2750F70F9B"
 			rewards: [
 				{
@@ -712,7 +732,7 @@
 			]
 			shape: "diamond"
 			size: 1.5d
-			subtitle: "熔炼书本.保证不会着火."
+			subtitle: "熔炼书本。保证不会着火。"
 			tasks: [
 				{
 					id: "61DBF366AFC8A579"
@@ -726,7 +746,11 @@
 		}
 		{
 			dependencies: ["45F83C2750F70F9B"]
-			description: ["合成书本的升级版.保证物超所值.\\n\\n甚至返还你一颗钻石."]
+			description: [
+				"合成书本的升级版。保证物超所值。"
+				""
+				"甚至返还你一颗钻石。"
+			]
 			id: "58D5BD3106BFD94A"
 			rewards: [
 				{
@@ -760,7 +784,13 @@
 		}
 		{
 			dependencies: ["58D5BD3106BFD94A"]
-			description: ["此方块是组合厨房的一部分.\\n\\n可显示背包/厨房存储食材能制作的所有配方.\\n\\n终于能在Minecraft打造精致厨房了."]
+			description: [
+				"此方块是组合厨房的一部分。"
+				""
+				"可显示背包/厨房存储食材能制作的所有配方。"
+				""
+				"终于能在Minecraft打造精致厨房了。"
+			]
 			id: "28C9EDBF6607E180"
 			rewards: [
 				{
@@ -791,7 +821,11 @@
 		}
 		{
 			dependencies: ["28C9EDBF6607E180"]
-			description: ["功能类似厨房柜台,但悬空放置\\n\\n且顶部不可放置物品"]
+			description: [
+				"功能类似厨房柜台，但悬空放置"
+				""
+				"且顶部不可放置物品"
+			]
 			hide_dependency_lines: true
 			id: "58495CFBF4F20CE9"
 			rewards: [
@@ -813,7 +847,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "活动空间大增!"
+			subtitle: "活动空间大增！"
 			tasks: [
 				{
 					count: 2L
@@ -828,7 +862,11 @@
 		}
 		{
 			dependencies: ["28C9EDBF6607E180"]
-			description: ["这个方块用于存储烹饪物品.\\n\\n你也可以在上面放置其他厨房多方块物品,比如烤面包机和&a罐中牛&f."]
+			description: [
+				"这个方块用于存储烹饪物品。"
+				""
+				"你也可以在上面放置其他厨房多方块物品，比如烤面包机和&a罐中牛&f。"
+			]
 			hide_dependency_lines: true
 			id: "37CA6F9F0226F10E"
 			rewards: [
@@ -859,13 +897,17 @@
 					type: "item"
 				}
 			]
-			title: "我需要更多的烹饪空间."
+			title: "我需要更多的烹饪空间。"
 			x: 2.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["28C9EDBF6607E180"]
-			description: ["在多方块厨房中存储物品.将它们堆叠在一起!\\n\\n你也可以按住Shift键&a右击&f来打开门,然后直接&a右击&f物品放入."]
+			description: [
+				"在多方块厨房中存储物品。将它们堆叠在一起！"
+				""
+				"你也可以按住Shift键&a右键点击&f来打开门，然后直接&a右键点击&f物品放入。"
+			]
 			hide_dependency_lines: true
 			id: "66815AB6FDACCAB7"
 			rewards: [
@@ -888,7 +930,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "你会打开它,关上它,然后再打开它,只是因为你无聊"
+			subtitle: "你会打开它，关上它，然后再打开它，只是因为你无聊"
 			tasks: [
 				{
 					count: 2L
@@ -903,7 +945,7 @@
 		}
 		{
 			dependencies: ["28C9EDBF6607E180"]
-			description: ["这个方块使你的厨房多方块能够进行熔炼配方!"]
+			description: ["这个方块使你的厨房多方块能够进行熔炼配方！"]
 			hide_dependency_lines: true
 			id: "7CB3FCD789747EF5"
 			rewards: [
@@ -934,13 +976,19 @@
 					type: "item"
 				}
 			]
-			title: "亲爱的,厨房里有个熔炉"
+			title: "亲爱的，厨房里有个熔炉"
 			x: 1.5d
 			y: 8.5d
 		}
 		{
 			dependencies: ["28C9EDBF6607E180"]
-			description: ["这个方块随时间生产牛奶,并为厨房多方块启用牛奶配方.\\n\\n要获得罐中牛,将罐子放在一个洞里.引诱牛掉进罐子上方的洞里,然后在其上丢下一个铁砧.\\n\\n我不知道这个玻璃是什么做的,但它比我和鸡的关系还坚固."]
+			description: [
+				"这个方块随时间生产牛奶，并为厨房多方块启用牛奶配方。"
+				""
+				"要获得罐中牛，将罐子放在一个洞里。引诱牛掉进罐子上方的洞里，然后在其上丢下一个铁砧。"
+				""
+				"我不知道这个玻璃是什么做的，但它比我和鸡的关系还坚固。"
+			]
 			hide_dependency_lines: true
 			id: "47764EFC822E462A"
 			rewards: [
@@ -976,7 +1024,7 @@
 		}
 		{
 			dependencies: ["7CB3FCD789747EF5"]
-			description: ["允许你将电源连接到炉子上."]
+			description: ["允许你将电源连接到炉子上。"]
 			id: "1515B32545F51266"
 			rewards: [
 				{
@@ -1011,7 +1059,7 @@
 		}
 		{
 			dependencies: ["66815AB6FDACCAB7"]
-			description: ["提供冰和雪的配方!"]
+			description: ["提供冰和雪的配方！"]
 			id: "13AFCD3B6F62B986"
 			optional: true
 			rewards: [
@@ -1041,13 +1089,13 @@
 					type: "item"
 				}
 			]
-			title: "冰,冰,宝贝"
+			title: "冰，冰，宝贝"
 			x: 0.0d
 			y: 9.0d
 		}
 		{
 			dependencies: ["5A51E26D66D1273B"]
-			description: ["亚麻变成线!"]
+			description: ["亚麻变成线！"]
 			id: "1CBEB3ABB4260CC2"
 			rewards: [
 				{
@@ -1069,7 +1117,7 @@
 			y: -1.0d
 		}
 		{
-			description: ["但他通常在5点关门,所以谁在乎呢."]
+			description: ["但他通常在5点关门，所以谁在乎呢。"]
 			id: "1DCAA0310AA55F1C"
 			rewards: [
 				{
@@ -1235,7 +1283,7 @@
 				"659A903F97F93BE2"
 				"1D48298525EEADC9"
 			]
-			description: ["是时候烤蛋糕了,如果你有牛奶和鸡蛋准备好了."]
+			description: ["是时候烤蛋糕了，如果你有牛奶和鸡蛋准备好了。"]
 			id: "0893EFCAC7031FEA"
 			rewards: [
 				{
@@ -1264,13 +1312,13 @@
 					type: "item"
 				}
 			]
-			title: "你可以拥有蛋糕并吃掉它."
+			title: "你可以拥有蛋糕并吃掉它。"
 			x: -8.25d
 			y: 0.0d
 		}
 		{
 			dependencies: ["361DFDB1E1352D6B"]
-			description: ["你应该已经拥有所需的一切了."]
+			description: ["你应该已经拥有所需的一切了。"]
 			id: "1D48298525EEADC9"
 			rewards: [
 				{
@@ -1294,13 +1342,17 @@
 					type: "item"
 				}
 			]
-			title: "你真甜."
+			title: "你真甜。"
 			x: -7.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["28C9EDBF6607E180"]
-			description: ["这个方块为多方块厨房提供水.\\n\\n它也可以通过电缆或管道抽水来提供无限水."]
+			description: [
+				"这个方块为多方块厨房提供水。"
+				""
+				"它也可以通过电缆或管道抽水来提供无限水。"
+			]
 			hide_dependency_lines: true
 			id: "0EFF1AA37772156B"
 			rewards: [
@@ -1335,7 +1387,11 @@
 			y: 8.0d
 		}
 		{
-			description: ["&9&a植物盆&f&r让你轻松种植资源!\\n\\n这些盆会自动生长你放入的几乎所有东西,甚至可以升级以实现自动化!"]
+			description: [
+				"&9&a植物盆&f&r让你轻松种植资源！"
+				""
+				"这些盆会自动生长你放入的几乎所有东西，甚至可以升级以实现自动化！"
+			]
 			id: "01B70A4F230ED036"
 			rewards: [
 				{
@@ -1365,7 +1421,7 @@
 		}
 		{
 			dependencies: ["01B70A4F230ED036"]
-			description: ["漏斗盆会自动输出到其下方的存储中.这可以用来自动化你所有的作物!"]
+			description: ["漏斗盆会自动输出到其下方的存储中。这可以用来自动化你所有的作物！"]
 			id: "2715BECC5E6FFA64"
 			rewards: [
 				{
@@ -1394,12 +1450,12 @@
 		{
 			can_repeat: false
 			description: [
-				"此任务由&eAllTheMods Staff&r或&2社区贡献者&r创作,用于AllTheMods Modpacks."
-				"由于所有&eAllTheMods&r包都根据&e保留所有权利&r许可,此任务不允许在未经&eAllTheMods团队&r明确许可的情况下用于任何非其发布的公共包中."
+				"此任务由&eAllTheMods Staff&r或&2社区贡献者&r创作，用于AllTheMods Modpacks."
+				"由于所有&eAllTheMods&r包都根据&e保留所有权利&r许可，此任务不允许在未经&eAllTheMods团队&r明确许可的情况下用于任何非其发布的公共包中。"
 				""
 				""
 				""
-				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+				"此任务被故意隐藏，如果你看到这个，说明你处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true

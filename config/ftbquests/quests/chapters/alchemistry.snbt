@@ -38,10 +38,10 @@
 		{
 			dependencies: ["611891F4FB775BD3"]
 			description: [
-				"若要首次制造元素,您需要先制作解离机.在通入FE能源时,解离机会将放入的物品分解为构成它们的元素成分."
+				"若要首次制造元素，您需要先制作解离机。在通入FE能源时，解离机会将放入的物品分解为构成它们的元素成分。"
 				""
-				"大多数元素可通过&d资源蜜蜂 (Productive Bees)&f进行培育采集."
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"26E6ED94168A05C4\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"大多数元素可通过&d资源蜜蜂&f进行培育采集。"
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"26E6ED94168A05C4\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			id: "71815B287D0F162A"
 			rewards: [
@@ -69,7 +69,7 @@
 			y: 0.0d
 		}
 		{
-			description: ["炼金术是一个受MineChem启发的科技模组.这个模组允许你将物品分解成组成它们的元素,然后重新组合它们来创建新物品.首先制作指南书."]
+			description: ["炼金术是一个受MineChem启发的科技模组。这个模组允许你将物品分解成组成它们的元素，然后重新组合它们来创建新物品。首先制作指南书。"]
 			icon: {
 				Count: 1
 				id: "patchouli:guide_book"
@@ -105,13 +105,13 @@
 					type: "item"
 				}
 			]
-			title: "炼金化学基础 (Alchemistry Basics)"
+			title: "炼金化学基础"
 			x: -1.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["就像Little Alchemy一样,组合多个元素,得到另一个."]
+			description: ["就像Little Alchemy一样，组合多个元素，得到另一个。"]
 			hide_dependent_lines: true
 			id: "3AEDE9828B278466"
 			rewards: [
@@ -135,7 +135,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["将化学品转化为粉尘."]
+			description: ["将化学品转化为粉尘。"]
 			hide_dependent_lines: true
 			id: "0C882F195627F121"
 			rewards: [
@@ -206,9 +206,9 @@
 		{
 			dependencies: ["1509AAC1A46BDC2C"]
 			description: [
-				"使用指南书协助建造(点击眼睛图标).玻璃非必需但强烈推荐使用."
+				"使用指南书协助建造(点击眼睛图标).玻璃非必需但强烈推荐使用。"
 				""
-				"&a湮灭反应堆&f是多方块结构,可将输入元素的原子序数拆分为两种新元素.例如输入铋(83),将获得钼(42)和铌(41).运行需要FE能源支持."
+				"&a湮灭反应堆&f是多方块结构，可将输入元素的原子序数拆分为两种新元素。例如输入铋(83),将获得钼(42)和铌(41).运行需要FE能源支持。"
 				""
 				""
 				"{image:atm:textures/questpics/alchemistry/fission_controller_1.png width:175 height:135 align:1}"
@@ -294,9 +294,9 @@
 		{
 			dependencies: ["5121FA28244BE1A2"]
 			description: [
-				"使用指南书协助建造(点击眼睛图标).玻璃非必需但强烈推荐使用."
+				"使用指南书协助建造(点击眼睛图标).玻璃非必需但强烈推荐使用。"
 				""
-				"&a湮灭反应堆&f是一种多方块结构,可将输入元素的原子序数拆分为两种新元素.例如,输入铋(83)会得到钼(42)和铌(41),运行时需要FE能量."
+				"&a湮灭反应堆&f是一种多方块结构，可将输入元素的原子序数拆分为两种新元素。例如，输入铋(83)会得到钼(42)和铌(41),运行时需要FE能量。"
 				""
 				""
 				"{image:atm:textures/questpics/alchemistry/fusion_controller_1.png width:175 height:135 align:1}"
@@ -413,7 +413,7 @@
 				"0C882F195627F121"
 				"36A2B8D517A57AD4"
 			]
-			description: ["压实锆."]
+			description: ["压实锆。"]
 			id: "397A33E37610B03E"
 			rewards: [
 				{
@@ -434,7 +434,7 @@
 		}
 		{
 			dependencies: ["397A33E37610B03E"]
-			description: ["熔炼&a锆粉&f."]
+			description: ["熔炼&a锆粉&f。"]
 			id: "1509AAC1A46BDC2C"
 			rewards: [
 				{
@@ -553,9 +553,9 @@
 				"66629CEE67F85A25"
 			]
 			description: [
-				"两种反应堆都需要&a反应堆外壳&f,强烈推荐使用&a反应堆玻璃&f."
+				"两种反应堆都需要&a反应堆外壳&f，强烈推荐使用&a反应堆玻璃&f。"
 				""
-				"为此你需要大量的铂."
+				"为此你需要大量的铂。"
 			]
 			icon: "alchemistry:reactor_casing"
 			id: "3DFA36ECFEE6003F"
@@ -596,7 +596,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["香蕉不是钾的良好来源."]
+			description: ["香蕉不是钾的良好来源。"]
 			hide_dependency_lines: true
 			id: "421B67F06A6975A0"
 			rewards: [
@@ -620,7 +620,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["所以你会变得强壮!"]
+			description: ["所以你会变得强壮！"]
 			hide_dependency_lines: true
 			id: "7D608E7ECA271757"
 			rewards: [
@@ -713,7 +713,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["我建议雾化水并溶解你得到的水.你需要相当多的氧来开始."]
+			description: ["我建议雾化水并溶解你得到的水。你需要相当多的氧来开始。"]
 			id: "066827B2F96192F0"
 			rewards: [
 				{
@@ -745,7 +745,7 @@
 				"6657CE5CDFC47BB4"
 				"066827B2F96192F0"
 			]
-			description: ["结合1个氧和1个铅."]
+			description: ["结合1个氧和1个铅。"]
 			hide_dependency_lines: false
 			id: "42B681C59981532C"
 			rewards: [
@@ -769,7 +769,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["溶解铅."]
+			description: ["溶解铅。"]
 			hide_dependency_lines: true
 			id: "6657CE5CDFC47BB4"
 			rewards: [
@@ -795,7 +795,7 @@
 				"3AEDE9828B278466"
 				"02BB0C4DBB426D9D"
 			]
-			description: ["结合2个氧和1个硅或溶解石头."]
+			description: ["结合2个氧和1个硅或溶解石头。"]
 			id: "66629CEE67F85A25"
 			rewards: [
 				{
@@ -818,7 +818,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["你会以为通过溶解硅能得到这个... 我建议溶解末影珍珠."]
+			description: ["你会以为通过溶解硅能得到这个... 我建议溶解末影珍珠。"]
 			hide_dependency_lines: true
 			id: "02BB0C4DBB426D9D"
 			rewards: [
@@ -840,7 +840,7 @@
 		}
 		{
 			dependencies: ["3DFA36ECFEE6003F"]
-			description: ["溶解土豆.应该能溶解香蕉..."]
+			description: ["溶解土豆。应该能溶解香蕉..."]
 			id: "390CF74633F52E0B"
 			rewards: [
 				{
@@ -871,7 +871,7 @@
 				"390CF74633F52E0B"
 				"0C882F195627F121"
 			]
-			description: ["压缩钾."]
+			description: ["压缩钾。"]
 			icon: "chemlib:potassium_dust"
 			id: "107AC5D16A8821D6"
 			rewards: [
@@ -894,7 +894,7 @@
 		}
 		{
 			dependencies: ["107AC5D16A8821D6"]
-			description: ["熔炼 &a钾粉&f."]
+			description: ["熔炼 &a钾粉&f。"]
 			id: "5121FA28244BE1A2"
 			rewards: [
 				{
@@ -1007,7 +1007,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["这是元素周期表!"]
+			description: ["这是元素周期表！"]
 			hide_dependency_lines: true
 			id: "0E1636BD6F19FF71"
 			rewards: [
@@ -1645,7 +1645,7 @@
 			dependencies: ["71815B287D0F162A"]
 			description: [
 				"应该能用石墨精华获得..."
-				"溶解煤炭或压缩碳."
+				"溶解煤炭或压缩碳。"
 			]
 			hide_dependency_lines: true
 			id: "1154F68732C0022F"
@@ -1680,7 +1680,7 @@
 				"1154F68732C0022F"
 				"0C882F195627F121"
 			]
-			description: ["压缩8个石墨以制作 &a石墨粉&f."]
+			description: ["压缩8个石墨以制作 &a石墨粉&f。"]
 			id: "3B7E8D0231C9B3B6"
 			rewards: [
 				{
@@ -1710,7 +1710,7 @@
 		}
 		{
 			dependencies: ["3B7E8D0231C9B3B6"]
-			description: ["压缩16个 &a石墨粉&f 以制作钻石!"]
+			description: ["压缩16个 &a石墨粉&f 以制作钻石！"]
 			id: "037945544F12292B"
 			rewards: [
 				{
@@ -1727,7 +1727,7 @@
 					type: "item"
 				}
 			]
-			title: "钻石!"
+			title: "钻石！"
 			x: 15.0d
 			y: -3.0d
 		}
@@ -1878,7 +1878,7 @@
 				"714A43E7C2468C74"
 				"3AEDE9828B278466"
 			]
-			description: ["炼金术也可用于自动化制作下界之星.在合成器中结合64个钛、64个钔、64个镝和64个镥,制作&a下界之星&f."]
+			description: ["炼金术也可用于自动化制作下界之星。在合成器中结合64个钛、64个钔、64个镝和64个镥，制作&a下界之星&f。"]
 			id: "04017B926E892C90"
 			rewards: [
 				{
@@ -1907,7 +1907,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["溶解石头."]
+			description: ["溶解石头。"]
 			hide_dependency_lines: true
 			id: "686D998697278004"
 			rewards: [
@@ -1934,7 +1934,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["溶解&a紫颂果果实&f."]
+			description: ["溶解&a紫颂果果实&f。"]
 			hide_dependency_lines: true
 			id: "6518DDD43E8D7F59"
 			rewards: [
@@ -1958,7 +1958,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["溶解玄武岩获得&a氧化钛&f,再将其溶解."]
+			description: ["溶解玄武岩获得&a氧化钛&f，再将其溶解。"]
 			hide_dependency_lines: true
 			id: "714A43E7C2468C74"
 			rewards: [
@@ -1985,7 +1985,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["溶解&a凋灵骷髅头颅&f."]
+			description: ["溶解&a凋灵骷髅头颅&f。"]
 			hide_dependency_lines: true
 			id: "408E92AFAC761478"
 			rewards: [
@@ -2015,7 +2015,7 @@
 				"1869C4BA9F857712"
 				"0C882F195627F121"
 			]
-			description: ["ATO中的金属元素可转化为粉末."]
+			description: ["ATO中的金属元素可转化为粉末。"]
 			icon: "alltheores:iron_dust"
 			id: "27DDC30B6B1CF5C7"
 			rewards: [
@@ -2098,7 +2098,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["ATO中某些元素也以锭形式存在."]
+			description: ["ATO中某些元素也以锭形式存在。"]
 			hide_dependency_lines: true
 			icon: "chemlib:iron"
 			id: "1869C4BA9F857712"
@@ -2182,7 +2182,7 @@
 		}
 		{
 			dependencies: ["27DDC30B6B1CF5C7"]
-			description: ["&a粉末&f可熔炼成锭."]
+			description: ["&a粉末&f可熔炼成锭。"]
 			icon: "minecraft:iron_ingot"
 			id: "74D09BDB5E6CC13C"
 			rewards: [
@@ -2779,7 +2779,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["现在我们来聊聊铋!"]
+			description: ["现在我们来聊聊铋！"]
 			hide_dependency_lines: true
 			id: "52050942552AF567"
 			rewards: [
@@ -3316,7 +3316,7 @@
 				"1A988BE2A5158A43"
 			]
 			dependency_requirement: "one_completed"
-			description: ["这个任务章节就是这样加入的."]
+			description: ["这个任务章节就是这样加入的。"]
 			hide_dependency_lines: true
 			id: "2C21A303E3D4D9D8"
 			rewards: [
@@ -3363,7 +3363,7 @@
 		}
 		{
 			dependencies: ["1A988BE2A5158A43"]
-			description: ["很好,我可不是早起的人."]
+			description: ["很好，我可不是早起的人。"]
 			hide_dependency_lines: true
 			id: "3ED95184EF9A8596"
 			rewards: [
@@ -3433,7 +3433,7 @@
 		}
 		{
 			dependencies: ["1A988BE2A5158A43"]
-			description: ["不,我不会让你收集一组."]
+			description: ["不，我不会让你收集一组。"]
 			hide_dependency_lines: true
 			id: "23508A9D88F53858"
 			rewards: [
@@ -3620,7 +3620,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["奥丁森."]
+			description: ["奥丁森。"]
 			hide_dependency_lines: true
 			id: "63937F58AC720B31"
 			rewards: [
@@ -3690,7 +3690,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["你应该能搞定这个...没问题."]
+			description: ["你应该能搞定这个...没问题。"]
 			hide_dependency_lines: true
 			id: "79E421A5F903FE1D"
 			rewards: [
@@ -3737,7 +3737,7 @@
 		}
 		{
 			dependencies: ["71815B287D0F162A"]
-			description: ["很好,我是个早起的人."]
+			description: ["很好，我是个早起的人。"]
 			hide_dependency_lines: true
 			id: "529D3B7BBD22B2F3"
 			rewards: [
@@ -3899,7 +3899,7 @@
 		}
 		{
 			dependencies: ["1A988BE2A5158A43"]
-			description: ["要不,行不行？"]
+			description: ["要不，行不行？"]
 			hide_dependency_lines: true
 			id: "7A079FDC0F29E25D"
 			rewards: [
@@ -3947,12 +3947,12 @@
 		{
 			can_repeat: false
 			description: [
-				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作,用于AllTheMods整合包."
-				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经明确授权,此任务不得用于&eAllTheMods团队&r之外的任何公开整合包."
+				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作，用于AllTheMods整合包。"
+				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可，未经明确授权，此任务不得用于&eAllTheMods团队&r之外的任何公开整合包。"
 				""
 				""
 				""
-				"此任务已被故意隐藏,若您能看到此说明,说明您正处于编辑模式."
+				"此任务已被故意隐藏，若您能看到此说明，说明您正处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -3985,5 +3985,5 @@
 			y: 1.5d
 		}
 	]
-	title: "炼金化学 (Alchemistry)"
+	title: "炼金化学"
 }

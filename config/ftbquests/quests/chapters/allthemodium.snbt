@@ -13,9 +13,9 @@
 			dependencies: ["731686C758AD9A99"]
 			dependency_requirement: "one_completed"
 			description: [
-				"这种高价值矿石将开启您成为 overpowered 强者的旅程!"
+				"这种高价值矿石将开启您成为 overpowered 强者的旅程！"
 				""
-				"它生成于&a深暗之域&f生态群的顶壁与侧壁,或存在于&a挖矿维度&f的深板岩层中."
+				"它生成于&a深暗之域&f生态群的顶壁与侧壁，或存在于&a挖矿维度&f的深板岩层中。"
 			]
 			hide_dependency_lines: false
 			hide_until_deps_visible: false
@@ -70,13 +70,13 @@
 			dependencies: ["5BDBE666E604FCAC"]
 			dependency_requirement: "one_started"
 			description: [
-				"这是我们迈向(近乎)无敌冒险的下一步."
+				"这是我们迈向(近乎)无敌冒险的下一步。"
 				""
-				"在&a下界&fY64以上的任意生态群顶壁与侧壁可找到这种稀有矿石."
+				"在&a下界&fY64以上的任意生态群顶壁与侧壁可找到这种稀有矿石。"
 				""
-				"您亦可在异界维度的任意生态群中,于Y0至Y40高度的洞穴侧壁与顶壁发现该矿石."
+				"您亦可在异界维度的任意生态群中，于Y0至Y40高度的洞穴侧壁与顶壁发现该矿石。"
 				""
-				"注意:&a矿石&f仅会暴露在空气中生成!"
+				"注意：&a矿石&f仅会暴露在空气中生成！"
 			]
 			hide_dependency_lines: false
 			id: "2DF64CB9298E91EA"
@@ -128,7 +128,7 @@
 		}
 		{
 			dependencies: ["2DF64CB9298E91EA"]
-			description: ["一种极其稀有的矿石,仅存在于&a末地&f高原地带生态群."]
+			description: ["一种极其稀有的矿石，仅存在于&a末地&f高原地带生态群。"]
 			hide_dependency_lines: false
 			id: "4F6E6AF1D9E74CB7"
 			rewards: [
@@ -178,7 +178,7 @@
 			y: 0.5d
 		}
 		{
-			description: ["&e全金属&r可用于制作超高速熔炉!"]
+			description: ["&e全金属&r可用于制作超高速熔炉！"]
 			hide_dependency_lines: false
 			id: "2CC97CF32D9C017B"
 			rewards: [
@@ -337,7 +337,7 @@
 							]
 						}
 					}
-					title: "Allthemodium金属 (Allthemodium)盔甲"
+					title: "Allthemodium金属盔甲"
 					type: "item"
 				}
 			]
@@ -347,9 +347,9 @@
 		}
 		{
 			description: [
-				"&d全金属&r是AllTheMods整合包的核心模组.该模组为世界添加终局级矿石,增强您的模组体验."
+				"&d全金属&r是AllTheMods整合包的核心模组。该模组为世界添加终局级矿石，增强您的模组体验。"
 				""
-				"您可在&9全金属&r手册中查阅更多关于本模组的信息."
+				"您可在&9全金属&r手册中查阅更多关于本模组的信息。"
 			]
 			icon: {
 				Count: 1
@@ -446,7 +446,7 @@
 		}
 		{
 			dependencies: ["5BDBE666E604FCAC"]
-			description: ["注意:制作初始工具虽不需要&a升级模板&r,但使用模板将为您节省大量&e&aATM锭&f&r!"]
+			description: ["注意：制作初始工具虽不需要&a升级模板&r，但使用模板将为您节省大量&e&aATM锭&f&r!"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "30E6C6825D78B5F1"
@@ -496,7 +496,7 @@
 							]
 						}
 					}
-					title: "Allthemodium金属 (Allthemodium)工具"
+					title: "Allthemodium金属工具"
 					type: "item"
 				}
 			]
@@ -506,13 +506,13 @@
 		}
 		{
 			description: [
-				"&a传送&f垫用于传送到ATM整合包新增的3个维度."
+				"&a传送&f垫用于传送到ATM整合包新增的3个维度。"
 				""
-				"在主世界放置传送垫后,空手蹲下&a右键&f点击即可前往&a&a挖矿维度&f&r."
+				"在主世界放置传送垫后，空手蹲下&a右键&f点击即可前往&a&a挖矿维度&f&r。"
 				""
-				"前往&cOthe&r维度需在&a下界&f执行相同操作."
+				"前往&cOthe&r维度需在&a下界&f执行相同操作。"
 				""
-				"欲抵达&5彼岸&r维度,请在&a末地&f使用&a传送垫&f."
+				"欲抵达&5彼岸&r维度，请在&a末地&f使用&a传送垫&f。"
 			]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
@@ -546,11 +546,11 @@
 		{
 			dependencies: ["3C322474D2F2BA99"]
 			description: [
-				"你会在异界发现大量矿石.这里充满了惊人的矿石生成,还有&a古代森林&f."
+				"你会在异界发现大量矿石。这里充满了惊人的矿石生成，还有&a古代森林&f。"
 				""
-				"在这些森林中,你可以找到能赋予&a夜视&f效果的远古浆果."
+				"在这些森林中，你可以找到能赋予&a夜视&f效果的远古浆果。"
 				""
-				"这也是唯一拥有&a灵魂熔岩&f和猪灵奇兽的维度!"
+				"这也是唯一拥有&a灵魂熔岩&f和猪灵奇兽的维度！"
 			]
 			hide_dependency_lines: false
 			icon: "allthemodium:piglich_heart"
@@ -582,9 +582,9 @@
 		{
 			dependencies: ["3C322474D2F2BA99"]
 			description: [
-				"&9&a挖矿维度&f&r拥有多个层级供你寻找矿石!"
+				"&9&a挖矿维度&f&r拥有多个层级供你寻找矿石！"
 				""
-				"这个维度包含常规的主世界&3石头&r和&3深板岩&r层,还有用于寻找下界矿石的&c下界岩&r层,最后是用于寻找末地矿石的&e末地石&r层."
+				"这个维度包含常规的主世界&3石头&r和&3深板岩&r层，还有用于寻找下界矿石的&c下界岩&r层，最后是用于寻找末地矿石的&e末地石&r层。"
 			]
 			hide_dependency_lines: false
 			icon: {
@@ -614,7 +614,7 @@
 			y: 7.0d
 		}
 		{
-			description: ["需要更多 &eATM金属&r？制造一些蜜蜂!"]
+			description: ["需要更多 &eATM金属&r？制造一些蜜蜂！"]
 			hide_dependency_lines: false
 			id: "5D8A3491889F2C4E"
 			rewards: [
@@ -891,7 +891,7 @@
 		}
 		{
 			dependencies: ["5BDBE666E604FCAC"]
-			description: ["这可以通过在 &d远古城市&r 中 &2刷&r &a可疑的粘土&r 找到."]
+			description: ["这可以通过在 &d远古城市&r 中 &2刷&r &a可疑的粘土&r 找到。"]
 			hide_dependency_lines: false
 			id: "2BF9B347D1FC037A"
 			rewards: [
@@ -922,7 +922,7 @@
 		}
 		{
 			dependencies: ["2DF64CB9298E91EA"]
-			description: ["这可以通过在 &c下界&r 中的 &d堡垒遗迹&r 中 &2刷&r &a可疑的 &a灵魂沙&f&r 找到."]
+			description: ["这可以通过在 &c下界&r 中的 &d堡垒遗迹&r 中 &2刷&r &a可疑的 &a灵魂沙&f&r 找到。"]
 			hide_dependency_lines: false
 			id: "0C1EC499EB16C604"
 			rewards: [
@@ -953,7 +953,7 @@
 		}
 		{
 			dependencies: ["4F6E6AF1D9E74CB7"]
-			description: ["这个物品可以在其他 &a地牢&r 中的图书馆里作为战利品找到."]
+			description: ["这个物品可以在其他 &a地牢&r 中的图书馆里作为战利品找到。"]
 			hide_dependency_lines: false
 			id: "1E92D4FEB8E96BBF"
 			rewards: [
@@ -1345,9 +1345,9 @@
 		{
 			dependencies: ["3C322474D2F2BA99"]
 			description: [
-				"位于 &a末地&f 边缘之外的是超越之地,这是一个为那些想要大量清晰区域工作的建造者准备的完全开放空间."
+				"位于 &a末地&f 边缘之外的是超越之地，这是一个为那些想要大量清晰区域工作的建造者准备的完全开放空间。"
 				""
-				"类似于主世界->下界,&a末地&f->超越之地 有一个1:50的方块比例."
+				"类似于主世界->下界，&a末地&f->超越之地 有一个1:50的方块比例。"
 			]
 			hide_dependency_lines: false
 			icon: "voidtotem:totem_of_void_undying"
@@ -1374,12 +1374,12 @@
 		{
 			can_repeat: false
 			description: [
-				"这个任务由 &eAllTheMods 团队&r 或 &2社区贡献者&r 创作,用于 AllTheMods 整合包."
-				"由于所有 &eAllTheMods&r 整合包都授权于 &e保留所有权利&r,未经明确许可,此任务不得用于任何非 &eAllTheMods 团队&r 发布的公共整合包."
+				"这个任务由 &eAllTheMods 团队&r 或 &2社区贡献者&r 创作，用于 AllTheMods 整合包。"
+				"由于所有 &eAllTheMods&r 整合包都授权于 &e保留所有权利&r，未经明确许可，此任务不得用于任何非 &eAllTheMods 团队&r 发布的公共整合包。"
 				""
 				""
 				""
-				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+				"此任务被故意隐藏，如果你看到这个，说明你处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -1412,5 +1412,5 @@
 			y: -2.5d
 		}
 	]
-	title: "Allthemodium金属 (Allthemodium)"
+	title: "Allthemodium金属"
 }

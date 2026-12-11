@@ -56,6 +56,6 @@
 			weight: 0.5f
 		}
 	]
-	title: "气动工艺 (PneumaticCraft):进阶层级"
+	title: "气动工艺：进阶层级"
 	use_title: true
 }

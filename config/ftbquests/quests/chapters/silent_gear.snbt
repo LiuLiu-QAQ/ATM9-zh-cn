@@ -28,7 +28,13 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["&d寂静装备 (Silent Gear)&f是简化工具与护甲合成的模组.\\n\\n每件装备均可自定义,可附加特殊属性或随时修复!\\n\\n将原版工具(如铁镐)放入工作台,即可转化为&d寂静装备 (Silent Gear)&f!"]
+			description: [
+				"&d寂静装备&f是简化工具与护甲合成的模组。"
+				""
+				"每件装备均可自定义，可附加特殊属性或随时修复！"
+				""
+				"将原版工具(如铁镐)放入工作台，即可转化为&d寂静装备&f!"
+			]
 			icon: {
 				Count: 1
 				id: "minecraft:iron_pickaxe"
@@ -58,7 +64,7 @@
 							value: "minecraft:tools"
 						}
 					}
-					title: "&d寂静装备 (Silent Gear)&f 武器、工具与护甲"
+					title: "&d寂静装备&f 武器、工具与护甲"
 					type: "item"
 				}
 			]
@@ -67,7 +73,11 @@
 		}
 		{
 			dependencies: ["15DE3BF0CBD8E0B4"]
-			description: ["模板板不能永久使用!\\n\\n蓝图纸用于制作可重复使用的蓝图,与一次性模板板截然不同."]
+			description: [
+				"模板板不能永久使用！"
+				""
+				"蓝图纸用于制作可重复使用的蓝图，与一次性模板板截然不同。"
+			]
 			id: "64AB1E133E218173"
 			rewards: [
 				{
@@ -111,7 +121,11 @@
 		}
 		{
 			dependencies: ["64AB1E133E218173"]
-			description: ["人人都爱剑.\\n\\n此蓝图可制作基础剑:伤害稳定,攻速可靠."]
+			description: [
+				"人人都爱剑。"
+				""
+				"此蓝图可制作基础剑：伤害稳定，攻速可靠。"
+			]
 			id: "0DF4B01CC5B49E4E"
 			rewards: [
 				{
@@ -140,7 +154,7 @@
 		}
 		{
 			dependencies: ["0DF4B01CC5B49E4E"]
-			description: ["攻速略快于剑,但伤害较低."]
+			description: ["攻速略快于剑，但伤害较低。"]
 			id: "3722B43822F80470"
 			rewards: [
 				{
@@ -164,7 +178,7 @@
 		}
 		{
 			dependencies: ["0DF4B01CC5B49E4E"]
-			description: ["伤害高于剑,但攻速较慢."]
+			description: ["伤害高于剑，但攻速较慢。"]
 			id: "39B85DB54B1037FE"
 			rewards: [
 				{
@@ -188,7 +202,7 @@
 		}
 		{
 			dependencies: ["0DF4B01CC5B49E4E"]
-			description: ["伤害低于剑,但攻击距离更长."]
+			description: ["伤害低于剑，但攻击距离更长。"]
 			id: "405DCD3E36232EEA"
 			rewards: [
 				{
@@ -212,7 +226,7 @@
 		}
 		{
 			dependencies: ["0DF4B01CC5B49E4E"]
-			description: ["耐久度高于匕首,但伤害值与攻速较低."]
+			description: ["耐久度高于匕首，但伤害值与攻速较低。"]
 			id: "0D26E5EF6CFCFDBF"
 			rewards: [
 				{
@@ -236,7 +250,7 @@
 		}
 		{
 			dependencies: ["0DF4B01CC5B49E4E"]
-			description: ["伤害值较低,但具有极高&a攻击速度&f.可缩短目标无敌帧时间."]
+			description: ["伤害值较低，但具有极高&a攻击速度&f。可缩短目标无敌帧时间。"]
 			id: "3D2C6FF462B17205"
 			rewards: [
 				{
@@ -387,7 +401,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "3x3挖掘!"
+			subtitle: "3x3挖掘！"
 			tasks: [
 				{
 					id: "0378C9FD1C97FC8E"
@@ -436,7 +450,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "这是一个&a割草器&f."
+			subtitle: "这是一个&a割草器&f。"
 			tasks: [
 				{
 					id: "1BD87FE9B7C97844"
@@ -799,7 +813,7 @@
 			]
 			shape: "square"
 			size: 1.25d
-			subtitle: "将物品分解为其组件."
+			subtitle: "将物品分解为其组件。"
 			tasks: [
 				{
 					id: "0A289918540442AE"
@@ -813,7 +827,13 @@
 		}
 		{
 			dependencies: ["2EB96FF06627FD9A"]
-			description: ["将锭放入此设备中,并使用分级催化剂,会给材料一个等级.\\n\\n等级越高,材料的属性越好.\\n\\n最高等级是MAX."]
+			description: [
+				"将锭放入此设备中，并使用分级催化剂，会给材料一个等级。"
+				""
+				"等级越高，材料的属性越好。"
+				""
+				"最高等级是MAX."
+			]
 			id: "6A393C7A24899E3E"
 			rewards: [
 				{
@@ -947,7 +967,7 @@
 					xp: 5
 				}
 			]
-			subtitle: "存储所有蓝图!"
+			subtitle: "存储所有蓝图！"
 			tasks: [
 				{
 					id: "2226DC0E053E8631"
@@ -967,7 +987,15 @@
 		}
 		{
 			dependencies: ["3930404D5C8B44EB"]
-			description: ["&a星光&f充电器可以'附魔'材料,赋予'星光充能'附魔.\\n\\n必须建造一个结构,星光充电器位于中央,面向夜空.它只在夜间获得星光能量.\\n\\n&a充电站&f必须放置在7x7结构的中央,每个角落有一个柱子.每个柱子必须有一个'星光充电器帽'.\\n\\n每个材料还需要一个充电催化剂."]
+			description: [
+				"&a星光&f充电器可以'附魔'材料，赋予'星光充能'附魔。"
+				""
+				"必须建造一个结构，星光充电器位于中央，面向夜空。它只在夜间获得星光能量。"
+				""
+				"&a充电站&f必须放置在7x7结构的中央，每个角落有一个柱子。每个柱子必须有一个'星光充电器帽'."
+				""
+				"每个材料还需要一个充电催化剂。"
+			]
 			id: "7C3D763CF22D167A"
 			rewards: [
 				{
@@ -1004,10 +1032,14 @@
 		}
 		{
 			dependencies: ["657B3116A6419420"]
-			description: ["尖端升级用于提高工具的挖掘等级.\\n\\n例如:如果你有一个铁镐和一个钻石,你可以制作一个钻石尖端升级,并将其放在你的镐上.这将使它能够挖掘黑曜石,并提升属性."]
+			description: [
+				"尖端升级用于提高工具的挖掘等级。"
+				""
+				"例如：如果你有一个铁镐和一个钻石，你可以制作一个钻石尖端升级，并将其放在你的镐上。这将使它能够挖掘黑曜石，并提升属性。"
+			]
 			id: "158B24939A269D83"
 			shape: "diamond"
-			subtitle: "当你没找到3个钻石时."
+			subtitle: "当你没找到3个钻石时。"
 			tasks: [
 				{
 					id: "4ECD1D119E695CBD"
@@ -1021,10 +1053,14 @@
 		}
 		{
 			dependencies: ["657B3116A6419420"]
-			description: ["给物品或工具涂层.\\n\\n下界合金是很好的涂层材料."]
+			description: [
+				"给物品或工具涂层。"
+				""
+				"下界合金是很好的涂层材料。"
+			]
 			id: "0947B4ED95B0267E"
 			shape: "diamond"
-			subtitle: "绝对不只是用于下界合金."
+			subtitle: "绝对不只是用于下界合金。"
 			tasks: [
 				{
 					id: "3179733D8ACBDA86"
@@ -1040,7 +1076,7 @@
 			dependencies: ["657B3116A6419420"]
 			id: "6BFD7854F078BF16"
 			shape: "diamond"
-			subtitle: "握紧点."
+			subtitle: "握紧点。"
 			tasks: [
 				{
 					id: "14B8204814A42B33"
@@ -1056,7 +1092,7 @@
 			dependencies: ["657B3116A6419420"]
 			id: "22A0A9C81A5C85A1"
 			shape: "diamond"
-			subtitle: "它将一切固定在一起."
+			subtitle: "它将一切固定在一起。"
 			tasks: [
 				{
 					id: "551DBAFE45DC4804"
@@ -1125,7 +1161,7 @@
 					xp: 10
 				}
 			]
-			subtitle: "打造专属握柄!"
+			subtitle: "打造专属握柄！"
 			tasks: [
 				{
 					id: "146DFBC42B522A36"
@@ -1139,7 +1175,11 @@
 		}
 		{
 			dependencies: ["6A393C7A24899E3E"]
-			description: ["这用于创建自定义合金.\\n\\n这也是获得&a提尔钢&f的唯一方式!"]
+			description: [
+				"这用于创建自定义合金。"
+				""
+				"这也是获得&a提尔钢&f的唯一方式！"
+			]
 			id: "3930404D5C8B44EB"
 			rewards: [
 				{
@@ -1174,7 +1214,7 @@
 		}
 		{
 			dependencies: ["7C3D763CF22D167A"]
-			description: ["这是星光充能器结构的一级柱帽."]
+			description: ["这是星光充能器结构的一级柱帽。"]
 			id: "7E13007340A818C5"
 			rewards: [
 				{
@@ -1210,7 +1250,7 @@
 		}
 		{
 			dependencies: ["7C3D763CF22D167A"]
-			description: ["这是星光充能器结构的二级柱帽."]
+			description: ["这是星光充能器结构的二级柱帽。"]
 			id: "29131C3532610ADF"
 			rewards: [
 				{
@@ -1246,7 +1286,7 @@
 		}
 		{
 			dependencies: ["7C3D763CF22D167A"]
-			description: ["这是星光充能器结构的三级柱帽."]
+			description: ["这是星光充能器结构的三级柱帽。"]
 			id: "3B560B2ECE331CAF"
 			rewards: [
 				{
@@ -1366,7 +1406,13 @@
 		}
 		{
 			dependencies: ["52EB902E76829EBB"]
-			description: ["&d寂静装备 (Silent Gear)&f物品可以使用&9&a修理工具包&f&r修复.\\n\\n要修复物品,将&a修理工具包&f放入工作台,然后将修复工具所需的材料放入工作台与之一起.这将'填充'&a修理工具包&f.\\n\\n要修复工具,将填充的&a修理工具包&f与你想要修复的工具在工作网格中组合."]
+			description: [
+				"&d寂静装备&f物品可以使用&9&a修理工具包&f&r修复。"
+				""
+				"要修复物品，将&a修理工具包&f放入工作台，然后将修复工具所需的材料放入工作台与之一起。这将'填充'&a修理工具包&f。"
+				""
+				"要修复工具，将填充的&a修理工具包&f与你想要修复的工具在工作网格中组合。"
+			]
 			hide_dependency_lines: true
 			id: "11B0B93D725ABE43"
 			rewards: [
@@ -1424,7 +1470,7 @@
 							]
 						}
 					}
-					title: "Any &d寂静装备 (Silent Gear)&f &a修理工具包&f"
+					title: "Any &d寂静装备&f &a修理工具包&f"
 					type: "item"
 				}
 			]
@@ -1434,7 +1480,13 @@
 		}
 		{
 			dependencies: ["7B690431CF1B87D0"]
-			description: ["要制作你的第一个工具,将你的&a镐首&f部件放入工作台.\\n\\n要创建完整的镐,你可以添加一根木棍到工作台,或者使用&9&a手柄&f模板&r代替木棍来创建自定义手柄.\\n\\n*注意:你总是可以搜索模板,然后按U键,再导航到'&a装备打造&f'标签页.这将显示如何制作装备部件."]
+			description: [
+				"要制作你的第一个工具，将你的&a镐首&f部件放入工作台。"
+				""
+				"要创建完整的镐，你可以添加一根木棍到工作台，或者使用&9&a手柄&f模板&r代替木棍来创建自定义手柄。"
+				""
+				"*注意：你总是可以搜索模板，然后按U键，再导航到'&a装备打造&f'标签页。这将显示如何制作装备部件。"
+			]
 			icon: "silentgear:pickaxe_template"
 			id: "15DE3BF0CBD8E0B4"
 			rewards: [
@@ -1531,17 +1583,25 @@
 							]
 						}
 					}
-					title: "任意 &d寂静装备 (Silent Gear)&f 镐"
+					title: "任意 &d寂静装备&f 镐"
 					type: "item"
 				}
 			]
-			title: "你的第一个工具!"
+			title: "你的第一个工具！"
 			x: -3.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["52EB902E76829EBB"]
-			description: ["要在早期游戏中开始装备打造,我们需要制作一些&9&a模具基板&f&r来创建我们的第一个&e模板&r.\\n\\n模板是用于创建工具部件的单次使用'蓝图'.使用基础板,为自己制作一个&a&a镐模具&f&r.\\n\\n如果将&a镐模具&f与3个大多数材料*组合,你可以创建一个&a镐首&f部件.\\n\\n*注意:材料必须具有&d寂静装备 (Silent Gear)&f材料提示,且主类型匹配."]
+			description: [
+				"要在早期游戏中开始装备打造，我们需要制作一些&9&a模具基板&f&r来创建我们的第一个&e模板&r。"
+				""
+				"模板是用于创建工具部件的单次使用'蓝图'.使用基础板，为自己制作一个&a&a镐模具&f&r。"
+				""
+				"如果将&a镐模具&f与3个大多数材料*组合，你可以创建一个&a镐首&f部件。"
+				""
+				"*注意：材料必须具有&d寂静装备&f材料提示，且主类型匹配。"
+			]
 			icon: {
 				Count: 1
 				id: "silentgear:pickaxe_head"
@@ -1605,12 +1665,12 @@
 		{
 			can_repeat: false
 			description: [
-				"此任务由&eAllTheMods Staff&r或&2社区贡献者&r为AllTheMods整合包创作."
-				"由于所有&eAllTheMods&r整合包均根据&e保留所有权利&r许可,此任务未经明确许可,不得用于任何非&eAllTheMods团队&r发布的公共整合包中."
+				"此任务由&eAllTheMods Staff&r或&2社区贡献者&r为AllTheMods整合包创作。"
+				"由于所有&eAllTheMods&r整合包均根据&e保留所有权利&r许可，此任务未经明确许可，不得用于任何非&eAllTheMods团队&r发布的公共整合包中。"
 				""
 				""
 				""
-				"此任务被故意隐藏,如果你看到此信息,说明你处于编辑模式."
+				"此任务被故意隐藏，如果你看到此信息，说明你处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -1643,5 +1703,5 @@
 			y: 0.0d
 		}
 	]
-	title: "&d寂静装备 (Silent Gear)&f"
+	title: "&d寂静装备&f"
 }

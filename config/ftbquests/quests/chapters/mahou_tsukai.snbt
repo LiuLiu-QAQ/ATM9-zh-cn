@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["欢迎来到魔法使 (Mahou Tsukai)模组.注意:你无法直接获得摩根剑,需要实际游玩模组内容.首先承受一些伤害获得流血效果,在效果消失前按住潜行键并在实体方块上按M键放置第一个魔法阵."]
+			description: ["欢迎来到魔法使模组。注意：你无法直接获得摩根剑，需要实际游玩模组内容。首先承受一些伤害获得流血效果，在效果消失前按住潜行键并在实体方块上按M键放置第一个魔法阵。"]
 			icon: "mahoutsukai:mahoujin_projector"
 			id: "5E598F78BFC0F0F6"
 			progression_mode: "flexible"
@@ -32,13 +32,13 @@
 					type: "advancement"
 				}
 			]
-			title: "魔法使 (Mahou Tsukai)"
+			title: "魔法使"
 			x: 2.5d
 			y: -5.5d
 		}
 		{
 			dependencies: ["5E598F78BFC0F0F6"]
-			description: ["获取法术需要物品粉末,而制作物品粉末需要&a研钵&f."]
+			description: ["获取法术需要物品粉末，而制作物品粉末需要&a研钵&f。"]
 			hide_dependent_lines: true
 			id: "2239673CCF5B5BF7"
 			rewards: [
@@ -64,7 +64,7 @@
 		}
 		{
 			dependencies: ["5E598F78BFC0F0F6"]
-			description: ["部分法术可注入卷轴随身使用.首先放置法术布,在布上重复仪式流程.当血液与粉末就绪后&a右击&f法术布即可生成卷轴!注意:部分法术无法制成卷轴,材料损耗恕不负责."]
+			description: ["部分法术可注入卷轴随身使用。首先放置法术布，在布上重复仪式流程。当血液与粉末就绪后&a右键点击&f法术布即可生成卷轴！注意：部分法术无法制成卷轴，材料损耗恕不负责。"]
 			hide_dependent_lines: true
 			id: "3862FB1F6F76ED4F"
 			rewards: [
@@ -95,7 +95,7 @@
 		}
 		{
 			dependencies: ["72DEF9BA758BCDC0"]
-			description: ["获取卡利班需满足若干条件(部分任务已提及).首先需要魔法湖及5000魔力值,同时准备附魔&a钻石剑&f(亡灵杀手附魔等级&a越高越好&f).将剑投入湖中,卡利班将沉现湖底."]
+			description: ["获取卡利班需满足若干条件(部分任务已提及).首先需要魔法湖及5000魔力值，同时准备附魔&a钻石剑&f(亡灵杀手附魔等级&a越高越好&f).将剑投入湖中，卡利班将沉现湖底。"]
 			hide_until_deps_visible: false
 			id: "0AAB33FA2609AD2F"
 			rewards: [
@@ -149,7 +149,7 @@
 		}
 		{
 			dependencies: ["0AAB33FA2609AD2F"]
-			description: ["需用卡利班击杀监守者方可获得摩根剑.摩根剑的固有属性上限将继承卡利班数值.祝你好运!"]
+			description: ["需用卡利班击杀监守者方可获得摩根剑。摩根剑的固有属性上限将继承卡利班数值。祝你好运！"]
 			hide_until_deps_visible: false
 			id: "4EA0F9DE0A373761"
 			rewards: [
@@ -191,7 +191,7 @@
 		}
 		{
 			dependencies: ["5E598F78BFC0F0F6"]
-			description: ["魔力是魔法使 (Mahou Tsukai)模组的核心能源.施展法术与锻造武器均需大量魔力储备.消耗魔力可提升上限,简易方式是使用共鸣绿宝石或钻石存储魔力.当魔力充足时可尝试下列法术..."]
+			description: ["魔力是魔法使模组的核心能源。施展法术与锻造武器均需大量魔力储备。消耗魔力可提升上限，简易方式是使用共鸣绿宝石或钻石存储魔力。当魔力充足时可尝试下列法术..."]
 			hide_until_deps_visible: true
 			id: "031E3B2E823C5CB7"
 			rewards: [
@@ -220,7 +220,7 @@
 				"63AB668EAF0E1C30"
 				"464F35993A49096D"
 			]
-			description: ["仪式启动后将形成魔法湖,最终扩展至20x20方块范围的浑浊水域.此湖水不会造成伤害,但需注意换气."]
+			description: ["仪式启动后将形成魔法湖，最终扩展至20x20方块范围的浑浊水域。此湖水不会造成伤害，但需注意换气。"]
 			icon: "mahoutsukai:murky_bucket"
 			id: "72DEF9BA758BCDC0"
 			rewards: [
@@ -256,7 +256,7 @@
 		}
 		{
 			dependencies: ["2239673CCF5B5BF7"]
-			description: ["获取摩根需卡利班,获取卡利班需魔法湖,而魔法湖需通过能量凝聚仪式生成.仪式流程与其他法阵相同,但需消耗2份钻石粉与1份绿宝石粉.警告:远离基地进行仪式,湖泊将在法阵中心生成."]
+			description: ["获取摩根需卡利班，获取卡利班需魔法湖，而魔法湖需通过能量凝聚仪式生成。仪式流程与其他法阵相同，但需消耗2份钻石粉与1份绿宝石粉。警告：远离基地进行仪式，湖泊将在法阵中心生成。"]
 			id: "30BA3262D870F4E7"
 			rewards: [
 				{
@@ -286,7 +286,7 @@
 		}
 		{
 			dependencies: ["2239673CCF5B5BF7"]
-			description: ["制作更多魔法使 (Mahou Tsukai)武器需要&a强化卷轴&f.放置法术布后在其表面进行强化仪式,最后拾取布匹即可获得."]
+			description: ["制作更多魔法使武器需要&a强化卷轴&f。放置法术布后在其表面进行强化仪式，最后拾取布匹即可获得。"]
 			icon: {
 				Count: 1
 				ForgeCaps: {
@@ -333,7 +333,7 @@
 		}
 		{
 			dependencies: ["08903890F577D43A"]
-			description: ["副手持&a钻石剑&f,主手持&a强化卷轴&f,长按&a右击&f进行强化."]
+			description: ["副手持&a钻石剑&f，主手持&a强化卷轴&f，长按&a右键点击&f进行强化。"]
 			icon: {
 				Count: 1
 				id: "minecraft:diamond_sword"
@@ -389,7 +389,7 @@
 		}
 		{
 			dependencies: ["61382ED4729AF8E6"]
-			description: ["将强化过的&a钻石剑&f浸入&a龙息&f池中即可获得克拉伦特!此剑具备攻防一体特性.按住&a右键&f可格挡攻击,并将所受伤害全额反弹给攻击者."]
+			description: ["将强化过的&a钻石剑&f浸入&a龙息&f池中即可获得克拉伦特！此剑具备攻防一体特性。按住&a右键&f可格挡攻击，并将所受伤害全额反弹给攻击者。"]
 			id: "7F9BFE49B53AF2BF"
 			rewards: [
 				{
@@ -426,7 +426,7 @@
 		}
 		{
 			dependencies: ["031E3B2E823C5CB7"]
-			description: ["调谐钻石/绿宝石是魔力容器,获取摩根剑需大量魔力.满充能的调谐绿宝石可为卡利班仪式提供5000点魔力."]
+			description: ["调谐钻石/绿宝石是魔力容器，获取摩根剑需大量魔力。满充能的调谐绿宝石可为卡利班仪式提供5000点魔力。"]
 			hide_dependency_lines: true
 			id: "464F35993A49096D"
 			shape: "diamond"
@@ -446,12 +446,12 @@
 					type: "item"
 				}
 			]
-			title: "魔力不足？这就够了!"
+			title: "魔力不足？这就够了！"
 			x: -1.3d
 			y: -9.75d
 		}
 		{
-			description: ["我知晓诸位来意——皆为摩根圣剑.此乃ATM整合包至强之刃,遵循指引即可所向披靡."]
+			description: ["我知晓诸位来意——皆为摩根圣剑。此乃ATM整合包至强之刃，遵循指引即可所向披靡。"]
 			icon: {
 				Count: 1
 				ForgeCaps: {
@@ -479,7 +479,7 @@
 			y: -7.800000000000001d
 		}
 		{
-			description: ["卡利班初始强度略优于&a钻石剑&f,升级后&a钻石剑&f在其面前形同木棍.摩根与卡利班皆具基础伤害与天赋上限(可提升的伤害极值).提升卡利班天赋上限需先附魔「亡灵杀手」,再投入含末影升级的湖中.满额需26次末影升级,且须一次性投入(升级后不可追加).提升基础伤害需重复附魔「亡灵杀手」后重新投湖.欲达更高伤害..."]
+			description: ["卡利班初始强度略优于&a钻石剑&f，升级后&a钻石剑&f在其面前形同木棍。摩根与卡利班皆具基础伤害与天赋上限(可提升的伤害极值).提升卡利班天赋上限需先附魔「亡灵杀手」,再投入含末影升级的湖中。满额需26次末影升级，且须一次性投入(升级后不可追加).提升基础伤害需重复附魔「亡灵杀手」后重新投湖。欲达更高伤害..."]
 			id: "0C38F40FD6AA01E6"
 			rewards: [
 				{
@@ -514,7 +514,7 @@
 			y: -10.4d
 		}
 		{
-			description: ["提升摩根伤害的唯一途径是击杀村民.&a幼年村民&f提供额外伤害!建议建立养殖场.历经无数村民献祭后,终得满级摩根.持剑时按住&a右键&f可发动特殊攻击."]
+			description: ["提升摩根伤害的唯一途径是击杀村民。&a幼年村民&f提供额外伤害！建议建立养殖场。历经无数村民献祭后，终得满级摩根。持剑时按住&a右键&f可发动特殊攻击。"]
 			icon: "easy_villagers:villager"
 			id: "7FB787C9FE990A93"
 			rewards: [
@@ -545,7 +545,7 @@
 		}
 		{
 			dependencies: ["08903890F577D43A"]
-			description: ["副手持木棍,主手持&a强化卷轴&f,长按&a右键&f."]
+			description: ["副手持木棍，主手持&a强化卷轴&f，长按&a右键&f。"]
 			id: "50AA597A4CF3D060"
 			shape: "diamond"
 			tasks: [
@@ -569,7 +569,7 @@
 		}
 		{
 			dependencies: ["50AA597A4CF3D060"]
-			description: ["获取闪电法杖之法？莫非需持强化木棍遭雷击？正是如此!获得埃姆里斯后副手持握,长按&a右键&f将释放震撼人心的效果!"]
+			description: ["获取闪电法杖之法？莫非需持强化木棍遭雷击？正是如此！获得埃姆里斯后副手持握，长按&a右键&f将释放震撼人心的效果！"]
 			id: "58EC32346BEBAAEC"
 			rewards: [
 				{
@@ -592,7 +592,7 @@
 		}
 		{
 			dependencies: ["08903890F577D43A"]
-			description: ["副手持盾,主手持&a强化卷轴&f,长按&a右键&f."]
+			description: ["副手持盾，主手持&a强化卷轴&f，长按&a右键&f。"]
 			icon: {
 				Count: 1
 				id: "minecraft:shield"
@@ -651,7 +651,7 @@
 		}
 		{
 			dependencies: ["087726194EED4BDF"]
-			description: ["获取「复制品」的最后步骤需&a死亡收集之魔眼卷轴&f.此卷轴可收集生物死亡时逸散的灵魂.单次死亡仅获微量灵魂,故需见证大规模死亡.集满100灵魂即可制备复制品."]
+			description: ["获取「复制品」的最后步骤需&a死亡收集之魔眼卷轴&f。此卷轴可收集生物死亡时逸散的灵魂。单次死亡仅获微量灵魂，故需见证大规模死亡。集满100灵魂即可制备复制品。"]
 			id: "00EC37E07591FFC4"
 			rewards: [
 				{
@@ -686,7 +686,7 @@
 				"087726194EED4BDF"
 				"3862FB1F6F76ED4F"
 			]
-			description: ["激活&a免疫置换卷轴&f是获取复制品的关键.需举行&a免疫置换魔法仪式&f,材料为1份粉末状眼球与2份粉末状绿宝石."]
+			description: ["激活&a免疫置换卷轴&f是获取复制品的关键。需举行&a免疫置换魔法仪式&f，材料为1份粉末状眼球与2份粉末状绿宝石。"]
 			id: "3317E676CEE83609"
 			shape: "diamond"
 			tasks: [
@@ -713,7 +713,7 @@
 				"087726194EED4BDF"
 				"3862FB1F6F76ED4F"
 			]
-			description: ["获取复制品需应用&a伤害置换卷轴&f.举行&a伤害置换魔法仪式&f需1份铁粉与2份绿宝石粉."]
+			description: ["获取复制品需应用&a伤害置换卷轴&f。举行&a伤害置换魔法仪式&f需1份铁粉与2份绿宝石粉。"]
 			id: "659531F14E62EBEB"
 			shape: "diamond"
 			tasks: [
@@ -741,7 +741,7 @@
 				"00EC37E07591FFC4"
 				"659531F14E62EBEB"
 			]
-			description: ["此法较为复杂.需先备妥100个灵魂、&a伤害&f转换与免疫转换能力.随后持强化盾牌格挡攻击,即可获得复刻效果."]
+			description: ["此法较为复杂。需先备妥100个灵魂、&a伤害&f转换与免疫转换能力。随后持强化盾牌格挡攻击，即可获得复刻效果。"]
 			id: "116EA7BB5AD8453E"
 			rewards: [
 				{
@@ -771,7 +771,7 @@
 		}
 		{
 			dependencies: ["031E3B2E823C5CB7"]
-			description: ["一旦你拥有至少两百点魔力,你可能想创建一个嗜血的边界.每当有生物在这个边界内死亡,你会获得10点魔力返还,但这是一个缓慢的过程."]
+			description: ["一旦你拥有至少两百点魔力，你可能想创建一个嗜血的边界。每当有生物在这个边界内死亡，你会获得10点魔力返还，但这是一个缓慢的过程。"]
 			icon: "evilcraft:blood_stain"
 			id: "67B73449A59467C5"
 			rewards: [
@@ -802,7 +802,7 @@
 		}
 		{
 			dependencies: ["031E3B2E823C5CB7"]
-			description: ["或者,进行耐久度交换并丢弃强力的物品(但不要太强,不要凿子,因为模组会将耐久度标准化到大约下界合金铲的水平)."]
+			description: ["或者，进行耐久度交换并丢弃强力的物品(但不要太强，不要凿子，因为模组会将耐久度标准化到大约下界合金铲的水平)."]
 			icon: {
 				Count: 1
 				id: "minecraft:netherite_shovel"
@@ -844,7 +844,7 @@
 		}
 		{
 			dependencies: ["031E3B2E823C5CB7"]
-			description: ["另一个选项是使用时间交换；获得12小时的魔力,然后消耗12小时.如果你在第一个开始消耗时创建第二个时间交换圈,它会变成一个循环."]
+			description: ["另一个选项是使用时间交换；获得12小时的魔力，然后消耗12小时。如果你在第一个开始消耗时创建第二个时间交换圈，它会变成一个循环。"]
 			hide_dependency_lines: false
 			icon: "mahoutsukai:mahoujin_projector"
 			id: "05B8C64EB012F6EA"
@@ -884,12 +884,12 @@
 		{
 			can_repeat: false
 			description: [
-				"此任务由&eAllTheMods官方团队&r或&2社区贡献者&r创作,用于AllTheMods模组包."
-				"由于所有&eAllTheMods&r包都授权于&e保留所有权利&r,此任务不允许在未经&eAllTheMods团队&r明确许可的情况下用于任何非他们发布的公共包中."
+				"此任务由&eAllTheMods官方团队&r或&2社区贡献者&r创作，用于AllTheMods整合包。"
+				"由于所有&eAllTheMods&r包都授权于&e保留所有权利&r，此任务不允许在未经&eAllTheMods团队&r明确许可的情况下用于任何非他们发布的公共包中。"
 				""
 				""
 				""
-				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+				"此任务被故意隐藏，如果你看到这个，说明你处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -922,5 +922,5 @@
 			y: -9.0d
 		}
 	]
-	title: "魔法使 (Mahou Tsukai)"
+	title: "魔法使"
 }

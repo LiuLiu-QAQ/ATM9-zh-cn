@@ -18,7 +18,7 @@
 		{
 			click: "https://discord.gg/3paFjuRfz9"
 			height: 1.0d
-			hover: ["加入 Discord 社区!"]
+			hover: ["加入 Discord 社区！"]
 			image: "ftbchunks:textures/waypoint_default.png"
 			rotation: 0.0d
 			width: 1.0d
@@ -32,9 +32,9 @@
 	quests: [
 		{
 			description: [
-				"ATM9是一个厨房水槽整合包,让你以自己的方式探索模组Minecraft的世界!"
+				"ATM9 是一款自由探索型整合包，让你可以按自己的节奏畅玩模组版《我的世界》！"
 				""
-				"如果你有任何问题或问题,欢迎加入ATM的Discord!"
+				"如果在游玩中遇到任何问题，欢迎加入 ATM 官方 Discord 社区交流！"
 			]
 			icon: "allthetweaks:atm_star"
 			id: "3BC0A50886A3222B"
@@ -50,7 +50,7 @@
 			tasks: [
 				{
 					id: "5A1784C5676CDC62"
-					title: "&d欢迎来到All The Mods 9!"
+					title: "&d欢迎来到 All the Mods 9！"
 					type: "checkmark"
 				}
 			]
@@ -59,9 +59,9 @@
 		}
 		{
 			description: [
-				"在本整合包中,任务为可选内容.模组内容不会因未完成任务而锁定!"
+				"本整合包的任务完全可选，不会因为没做任务而锁定任何模组玩法！"
 				""
-				"主线任务外的独立任务线旨在作为模组指南.若想遵循进度,请务必查看主线任务!"
+				"主线之外的独立章节主要用于提供各模组的玩法指引；如果想按部就班推进流程，请优先查看主线任务！"
 			]
 			icon: "ftbquests:book"
 			id: "3708A4780ACEB34E"
@@ -86,7 +86,21 @@
 			y: -0.5d
 		}
 		{
-			description: ["ATM内置多种实用指令:\\n\\n&e/sethome&r(家园名称) | 设置可通过/home(名称)指令传送的据点.示例:/sethome farm → 通过/home farm传送\\n\\n&e/spawn&r | 传送至主世界出生点\\n\\n&e/rtp&r | '&a随机传送&f' 将你随机传送至世界某处\\n\\n注意:这些指令有冷却时间和使用限制.若要修改配置,可在此路径编辑配置文件:\\n\\n- 单人模式 | &osaves/(存档名)/serverconfig/ftbessentials.snbt&r\\n\\n- &a服务器模式&f | &oworld/serverconfig/ftbessentials.snbt"]
+			description: [
+				"ATM内置多种实用指令："
+				""
+				"&e/sethome&r(家园名称) | 设置可通过/home(名称)指令传送的据点。示例：/sethome farm → 通过/home farm传送"
+				""
+				"&e/spawn&r | 传送至主世界出生点"
+				""
+				"&e/rtp&r | '&a随机传送&f' 将你随机传送至世界某处"
+				""
+				"注意：这些指令有冷却时间和使用限制。若要修改配置，可在此路径编辑配置文件："
+				""
+				"- 单人模式 | &osaves/(存档名)/serverconfig/ftbessentials.snbt&r"
+				""
+				"- &a服务器模式&f | &oworld/serverconfig/ftbessentials.snbt"
+			]
 			icon: {
 				Count: 1
 				id: "ftbquests:custom_icon"
@@ -117,11 +131,11 @@
 		}
 		{
 			description: [
-				"申领区块请按&eM&r键打开地图,点击左上角&a申领地图&r图标"
+				"按 &eM&r 键打开地图，点击左上角的&a认领区块&r图标即可圈地。"
 				""
-				"左键拖动可申领区块"
+				"按住左键拖动即可认领区块。"
 				""
-				"强制加载区块需按住Shift+左键点击.操作成功时区块将显示网格线"
+				"按住 Shift + 左键点击已认领的区块即可强制加载（常加载），生效后会显示网格斜线。"
 			]
 			icon: {
 				Count: 1
@@ -150,7 +164,7 @@
 			y: -0.5d
 		}
 		{
-			description: ["若想创建团队与好友共同游玩,使用指令&a/ftbteams party create(团队名称)&r创建队伍!"]
+			description: ["想和好友组队联机？输入指令 &a/ftbteams party create <队伍名称>&r 即可创建队伍！"]
 			icon: {
 				Count: 1
 				id: "ftbquests:custom_icon"
@@ -179,9 +193,9 @@
 		}
 		{
 			description: [
-				"本任务由以下志愿者完成翻译:"
+				"本任务由以下志愿者完成翻译："
 				"&l翻译名单&r(截至整合包v0.3.6版本)"
-				"&9西班牙语&r by &2radzratz&r, &2abel102389&r, &2arivio&r, &2metabodiru&r"
+				"&9西班牙语&r by &2radzratz&r，&2abel102389&r，&2arivio&r，&2metabodiru&r"
 				"&9挪威语&r(书面挪威语) by &2Permest&r"
 				"&9葡萄牙语&r by &2oruiva&r"
 				"&9日语&r by &2fishlife1 (flll)&r"
@@ -222,11 +236,11 @@
 			can_repeat: false
 			description: [
 				"本任务由&eAllTheMods官方团队&r或&2社区贡献者&r为AllTheMods整合包创作"
-				"基于&eAllTheMods&r系列整合包采用&e保留所有权利&r许可协议,未经明确授权不得在任何非官方发布的公开整合包中使用此任务"
+				"基于&eAllTheMods&r系列整合包采用&e保留所有权利&r许可协议，未经明确授权不得在任何非官方发布的公开整合包中使用此任务"
 				""
 				""
 				""
-				"此任务默认隐藏,若可见说明正处于编辑模式"
+				"此任务默认隐藏，若可见说明正处于编辑模式"
 			]
 			disable_toast: true
 			hide_details_until_startable: true

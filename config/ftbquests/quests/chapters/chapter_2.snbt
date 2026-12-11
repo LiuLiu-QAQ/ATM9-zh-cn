@@ -504,7 +504,7 @@
 								{ }
 							]
 							display: {
-								Name: "[{\"text\":\"机械动力 (Create)大师\",\"italic\":false,\"color\":\"gold\"}]"
+								Name: "[{\"text\":\"机械动力大师\",\"italic\":false,\"color\":\"gold\"}]"
 							}
 						}
 					}
@@ -531,13 +531,17 @@
 					type: "item"
 				}
 			]
-			title: "&e机械动力 (Create)大师"
+			title: "&e机械动力大师"
 			x: 2.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["1E7D0E40D0E2B026"]
-			description: ["使用来自&2&d神秘农业 (Mystical Agriculture)&f&r的&a觉醒祭坛&r,你可以将振金和难得素方块融合在一起.\\n\\n你需要2个这些&c觉醒&r方块!"]
+			description: [
+				"使用来自&2&d神秘农业&f&r的&a觉醒祭坛&r，你可以将振金和难得素方块融合在一起。"
+				""
+				"你需要2个这些&c觉醒&r方块！"
+			]
 			id: "3109C8221B6FA608"
 			rewards: [
 				{
@@ -576,7 +580,7 @@
 		}
 		{
 			dependencies: ["6EDC47E6F752C1C1"]
-			description: ["要获得微型&a下界传送门&f,你需要一个下界灌注&a传送核心&f,这和其他核心一样,需要你灌注&a传送核心&f.对于&a下界&f核心,你需要至少&a40位阶&r、&c15%%-25%%量子化&r之间,以及至少&560%%阿卡那&r.一个设置示例是10个西瓜架、&95个回响幽匿架&r和&95个灵魂触感幽匿架&r.然后将其与4个黑曜石、2个&a下界之星&f、1个&a诡异菌岩&f和一个&a凋灵头颅&f结合,获得微型&a下界传送门&f."]
+			description: ["要获得微型&a下界传送门&f，你需要一个下界灌注&a传送核心&f，这和其他核心一样，需要你灌注&a传送核心&f。对于&a下界&f核心，你需要至少&a40位阶&r、&c15%%-25%%量子化&r之间，以及至少&560%%阿卡那&r。一个设置示例是10个西瓜架、&95个回响幽匿架&r和&95个灵魂触感幽匿架&r。然后将其与4个黑曜石、2个&a下界之星&f、1个&a诡异菌岩&f和一个&a凋灵头颅&f结合，获得微型&a下界传送门&f。"]
 			hide_dependent_lines: true
 			id: "6BDBF4D6086513C1"
 			rewards: [
@@ -607,7 +611,7 @@
 		}
 		{
 			dependencies: ["6EDC47E6F752C1C1"]
-			description: ["如果你想要微型(末地)出口传送门,你需要一些龙部件和一个龙灌注&a传送核心&f.要获得它,你需要灌注一个&a传送核心&f,具有最大&a位阶&r、&c45%%-50%%量子化&r之间和最大&5阿卡那&r.你可以用于核心灌注的示例是&97个回响幽匿架&r和&d3个龙末地架&r.然后取你的龙灌注&a传送核心&f、一个&a龙蛋&f(希望你有备用的)、3个&a末影水晶&f和4个&a末地石火盆&f.然后,砰!微型(末地)出口传送门."]
+			description: ["如果你想要微型(末地)出口传送门，你需要一些龙部件和一个龙灌注&a传送核心&f。要获得它，你需要灌注一个&a传送核心&f，具有最大&a位阶&r、&c45%%-50%%量子化&r之间和最大&5阿卡那&r。你可以用于核心灌注的示例是&97个回响幽匿架&r和&d3个龙末地架&r。然后取你的龙灌注&a传送核心&f、一个&a龙蛋&f(希望你有备用的)、3个&a末影水晶&f和4个&a末地石火盆&f。然后，砰！微型(末地)出口传送门。"]
 			hide_dependent_lines: true
 			id: "0A6378C7455E45B1"
 			rewards: [
@@ -638,7 +642,7 @@
 		}
 		{
 			dependencies: ["6EDC47E6F752C1C1"]
-			description: ["要获得微型&a末地传送门&f,你需要一个末影灌注&a传送核心&f.要灌注&a传送核心&f,你需要&a50位阶&r、&c8.5%%-13.5%%量子化&r之间和&532.5%%-37.5%%阿卡那&r之间.要获得它,你需要一个复杂的设置:&d4个龙末地架&r、&92个回响幽匿架&r、&91个灵魂触感幽匿架&r和3个西瓜架.合成末影灌注&a传送核心&f、4个末影之眼和4个&a末地石火盆&f,以创建微型&a末地传送门&f."]
+			description: ["要获得微型&a末地传送门&f，你需要一个末影灌注&a传送核心&f。要灌注&a传送核心&f，你需要&a50位阶&r、&c8.5%%-13.5%%量子化&r之间和&532.5%%-37.5%%阿卡那&r之间。要获得它，你需要一个复杂的设置：&d4个龙末地架&r、&92个回响幽匿架&r、&91个灵魂触感幽匿架&r和3个西瓜架。合成末影灌注&a传送核心&f、4个末影之眼和4个&a末地石火盆&f，以创建微型&a末地传送门&f。"]
 			hide_dependent_lines: true
 			id: "627A39E62DD49CD8"
 			rewards: [
@@ -857,7 +861,7 @@
 				"272CB4EDED35C47B"
 				"1C5E273723637C43"
 			]
-			description: ["注意:要制作此所需的&a飞行模块&f,你需要先制作一个&a注射器&r,然后通过用它攻击&b恶魂&r来填充它."]
+			description: ["注意：要制作此所需的&a飞行模块&f，你需要先制作一个&a注射器&r，然后通过用它攻击&b恶魂&r来填充它。"]
 			hide_dependent_lines: true
 			id: "6EBCCC78DC682CC6"
 			rewards: [
@@ -908,7 +912,7 @@
 				"3B13BBC38696D452"
 			]
 			dependency_requirement: "one_completed"
-			description: ["无论你为数字存储选择了哪条路径,都需要其中一个来制作&eSta&r!"]
+			description: ["无论你为数字存储选择了哪条路径，都需要其中一个来制作&eSta&r!"]
 			hide_dependent_lines: true
 			id: "272CB4EDED35C47B"
 			rewards: [
@@ -952,7 +956,7 @@
 		}
 		{
 			dependencies: ["42E5B5C27799DD93"]
-			description: ["确保将它们填满!"]
+			description: ["确保将它们填满！"]
 			hide_dependent_lines: true
 			id: "3178C46D9BD7FA88"
 			rewards: [
@@ -1009,7 +1013,7 @@
 				"3B13BBC38696D452"
 			]
 			dependency_requirement: "one_completed"
-			description: ["无论你为数字存储选择了哪条路径,都需要其中一个来制作&eSta&r!"]
+			description: ["无论你为数字存储选择了哪条路径，都需要其中一个来制作&eSta&r!"]
 			hide_dependent_lines: true
 			id: "16E4EA08B647E8E0"
 			rewards: [
@@ -1072,7 +1076,13 @@
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
-			description: ["&a&d气动工艺 (PneumaticCraft)&f&r全是关于压力的!\\n\\n要开始,你需要合成一些&3&a压缩铁锭&f&r!最简单的方法是挖一个洞,扔进一些铁锭(或方块),然后用一些TNT炸掉它!\\n\\n一些可能在爆炸中丢失,但那是我们必须承担的风险!"]
+			description: [
+				"&a&d气动工艺&f&r全是关于压力的！"
+				""
+				"要开始，你需要合成一些&3&a压缩铁锭&f&r!最简单的方法是挖一个洞，扔进一些铁锭(或方块),然后用一些TNT炸掉它！"
+				""
+				"一些可能在爆炸中丢失，但那是我们必须承担的风险！"
+			]
 			hide_dependency_lines: true
 			id: "088D80D8790DBD90"
 			rewards: [
@@ -1102,7 +1112,7 @@
 					type: "item"
 				}
 			]
-			title: "&d&d气动工艺 (PneumaticCraft)&f"
+			title: "&d&d气动工艺&f"
 			x: 11.0d
 			y: -4.0d
 		}
@@ -1131,7 +1141,7 @@
 		}
 		{
 			dependencies: ["46B515C90C13A72F"]
-			description: ["这话不是我说的,但有些有趣的方法能制作&5惰性&a下界之星&f&r,它们可转化为&a下界之星&f"]
+			description: ["这话不是我说的，但有些有趣的方法能制作&5惰性&a下界之星&f&r，它们可转化为&a下界之星&f"]
 			hide_dependency_lines: true
 			id: "0A37761737B01BFD"
 			rewards: [
@@ -1339,9 +1349,9 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"制作&6星辰&r需要冒险前往&d&d暮色森林 (Twilight Forest)&f&r!"
+				"制作&6星辰&r需要冒险前往&d&d暮色森林&f&r!"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"7732CF7AAA63DB3A\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"7732CF7AAA63DB3A\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -1366,7 +1376,7 @@
 					type: "item"
 				}
 			]
-			title: "&d暮色森林 (Twilight Forest)&f"
+			title: "&d暮色森林&f"
 			x: -5.0d
 			y: -5.0d
 		}
@@ -1412,7 +1422,13 @@
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
-			description: ["你可能想再挑战几次&d&a末影龙&f&r....\\n\\n制作&e星&r需要数个&d&a龙蛋&f&r和若干其他物品(如&d&a龙鳞&f&r)!\\n\\n专业建议:尝试用&a&d深度怪物学习 (Hostile Neural Networks)&f&r制作&a龙蛋&f或&a龙息&f,省去反复挑战的麻烦!"]
+			description: [
+				"你可能想再挑战几次&d&a末影龙&f&r...."
+				""
+				"制作&e星&r需要数个&d&a龙蛋&f&r和若干其他物品(如&d&a龙鳞&f&r)!"
+				""
+				"专业建议：尝试用&a&d深度怪物学习&f&r制作&a龙蛋&f或&a龙息&f，省去反复挑战的麻烦！"
+			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "22D716F330A6D4CE"
@@ -1473,9 +1489,11 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&d&d通用机械 (Mekanism)&f&r是一个可以从入门持续钻研到整合包完结的模组.\\n\\n制作星辰总共需要5份&d反物质&r,建议尽早开始筹备!需要入门指导吗？"
+				"&d&d通用机械&f&r是一个可以从入门持续钻研到整合包完结的模组。"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"23983F4DC524B14B\"},\"text\":\"&a点击此处&f开始任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"制作星辰总共需要5份&d反物质&r，建议尽早开始筹备！需要入门指导吗？"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"23983F4DC524B14B\"},\"text\":\"&a点击此处&f开始任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			id: "1D7104AE853A3D86"
@@ -1495,16 +1513,18 @@
 					type: "item"
 				}
 			]
-			title: "&d&d通用机械 (Mekanism)&f"
+			title: "&d&d通用机械&f"
 			x: 12.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&dPowah：能量 (Powah)&r正如其名:致力于获取无限能源!!!\\n\\n你需要深入探索该模组才能制作星辰所需的高级物品."
+				"&dPowah：能量&r正如其名：致力于获取无限能源!!!"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"2A6EBEEBAB882679\"},\"text\":\"&a点击此处&f查看Powah：能量 (Powah)任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"你需要深入探索该模组才能制作星辰所需的高级物品。"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"2A6EBEEBAB882679\"},\"text\":\"&a点击此处&f查看Powah：能量任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			id: "42E5B5C27799DD93"
@@ -1554,9 +1574,13 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"当前发电量如何？达到1亿RF/t了吗？如果没有？那我们需要改进.\\n\\n有多种方式可产生制作&6星辰&r所需的全部能源,现在就来建造一些吧.\\n\\n若未查阅过&a全能能源&f&r章节,这里能帮助你了解能源选项!"
+				"当前发电量如何？达到1亿RF/t了吗？如果没有？那我们需要改进。"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"5D045EF1AB73DF70\"},\"text\":\"&a点击此处&f查看AllThePower任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"有多种方式可产生制作&6星辰&r所需的全部能源，现在就来建造一些吧。"
+				""
+				"若未查阅过&a全能能源&f&r章节，这里能帮助你了解能源选项！"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"5D045EF1AB73DF70\"},\"text\":\"&a点击此处&f查看AllThePower任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			icon: {
 				Count: 1
@@ -1634,7 +1658,11 @@
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
-			description: ["准备好收集数百万物品了吗？希望你别再用基础箱子了!\\n\\n第一步是升级虚拟存储模组,可选&9&d精致存储 (Refined Storage)&f&r或&9&d应用能源2 (Applied Energistics 2)&f&r.它们能实现物品&2自动合成&r!"]
+			description: [
+				"准备好收集数百万物品了吗？希望你别再用基础箱子了！"
+				""
+				"第一步是升级虚拟存储模组，可选&9&d精致存储&f&r或&9&d应用能源2&f&r。它们能实现物品&2自动合成&r!"
+			]
 			icon: "ars_nouveau:archwood_chest"
 			id: "0F0145C3745A796F"
 			rewards: [
@@ -1660,9 +1688,9 @@
 		{
 			dependencies: ["0F0145C3745A796F"]
 			description: [
-				"&9&d精致存储 (Refined Storage)&f&r 是一款提供简易网络存储系统的大容量存储模组."
+				"&9&d精致存储&f&r 是一款提供简易网络存储系统的大容量存储模组。"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"15AAF17B6665223D\"},\"text\":\"&a点击此处&f开始任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"15AAF17B6665223D\"},\"text\":\"&a点击此处&f开始任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			id: "6AF6A1985C103D9C"
 			optional: true
@@ -1681,16 +1709,18 @@
 					type: "item"
 				}
 			]
-			title: "&d精致存储 (Refined Storage)&f"
+			title: "&d精致存储&f"
 			x: -5.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["0F0145C3745A796F"]
 			description: [
-				"&d应用能源2 (Applied Energistics 2)&f(简称&oAE2&r)是功能极其多样的&b数字化存储&f模组!\\n\\n即使选择&aRS&r方案,仍需通过该模组制作若干物品来合成&6星辰&r."
+				"&d应用能源2&f(简称&oAE2&r)是功能极其多样的&b数字化存储&f模组！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"07210DDF872160BA\"},\"text\":\"&a点击此处&f开始任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"即使选择&aRS&r方案，仍需通过该模组制作若干物品来合成&6星辰&r。"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"07210DDF872160BA\"},\"text\":\"&a点击此处&f开始任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			icon: "ae2:controller"
 			id: "3B13BBC38696D452"
@@ -1709,13 +1739,17 @@
 					type: "item"
 				}
 			]
-			title: "&d应用能源2 (Applied Energistics 2)&f"
+			title: "&d应用能源2&f"
 			x: -5.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
-			description: ["制作&e&aATM之星&f&r需要海量资源!\\n\\n&aATM&f整合包提供多种模组实现资源量产!虽然部分非必需,但此任务线将展示所有资源获取方案!"]
+			description: [
+				"制作&e&aATM之星&f&r需要海量资源！"
+				""
+				"&aATM&f整合包提供多种模组实现资源量产！虽然部分非必需，但此任务线将展示所有资源获取方案！"
+			]
 			icon: {
 				Count: 1
 				id: "ftbquests:custom_icon"
@@ -1747,9 +1781,11 @@
 		{
 			dependencies: ["46B515C90C13A72F"]
 			description: [
-				"&2&d神秘农业 (Mystical Agriculture)&f&r 可将多数资源作为作物培育!包括钻石、石英甚至&6ATM金属&r等模组材料!\\n\\n还需用下界素合成&5&a创造精华&f&r,此步骤不可或缺!"
+				"&2&d神秘农业&f&r 可将多数资源作为作物培育！包括钻石、石英甚至&6ATM金属&r等模组材料！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"5C764279146E5E66\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"还需用下界素合成&5&a创造精华&f&r，此步骤不可或缺！"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"5C764279146E5E66\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependent_lines: true
 			id: "3FEA99DD35D4B7CF"
@@ -1768,13 +1804,19 @@
 					type: "item"
 				}
 			]
-			title: "&2&d神秘农业 (Mystical Agriculture)&f"
+			title: "&2&d神秘农业&f"
 			x: 1.5d
 			y: 18.0d
 		}
 		{
 			dependencies: ["46B515C90C13A72F"]
-			description: ["能直接采集何必生成资源？\\n\\n这些&a采石场&r是开采大片区域获取资源的常用方式,其中&d&a区块破坏器&f&r最为高效!\\n\\n若使用此类设备,建议在&a&a挖矿维度&f&r运作!"]
+			description: [
+				"能直接采集何必生成资源？"
+				""
+				"这些&a采石场&r是开采大片区域获取资源的常用方式，其中&d&a区块破坏器&f&r最为高效！"
+				""
+				"若使用此类设备，建议在&a&a挖矿维度&f&r运作！"
+			]
 			id: "54E812911D10AA51"
 			rewards: [
 				{
@@ -1828,9 +1870,13 @@
 		{
 			dependencies: ["46B515C90C13A72F"]
 			description: [
-				"&a&d工业先锋 (Industrial Foregoing)&f&r 提供从虚空生成资源的稀有途径之一\\n\\n通过&a&a镭射钻基座&f&r搭建可定制的&a&a镭射钻&f&r多方块结构,按需生成海量资源!使用彩色&a&a镭射聚焦透镜&f&r可提升特定矿石产出概率\\n\\n此亦是获取&6Allthemodium金属 (Allthemodium)矿&r、&6振金矿&r与&6难得素矿&r的唯数方式!"
+				"&a&d工业先锋&f&r 提供从虚空生成资源的稀有途径之一"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"193F91842D2ED7D9\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"通过&a&a镭射钻基座&f&r搭建可定制的&a&a镭射钻&f&r多方块结构，按需生成海量资源！使用彩色&a&a镭射聚焦透镜&f&r可提升特定矿石产出概率"
+				""
+				"此亦是获取&6Allthemodium金属矿&r、&6振金矿&r与&6难得素矿&r的唯数方式！"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"193F91842D2ED7D9\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			id: "254DD23FB7AEB36B"
 			min_width: 300
@@ -1938,7 +1984,11 @@
 		}
 		{
 			dependencies: ["46B515C90C13A72F"]
-			description: ["最佳资源生成方案之一是&a&a怪物农场&f&r.除用&a刷怪蛋&f改造刷怪笼外,&a&d深度怪物学习 (Hostile Neural Networks)&f&r还能通过模拟将能源转化为&a&a生物资源&f&r.\\n\\n这是量产&a98,415枚&a下界之星&f&r制作&e星&r的最佳途径."]
+			description: [
+				"最佳资源生成方案之一是&a&a怪物农场&f&r。除用&a刷怪蛋&f改造刷怪笼外，&a&d深度怪物学习&f&r还能通过模拟将能源转化为&a&a生物资源&f&r。"
+				""
+				"这是量产&a98,415枚&a下界之星&f&r制作&e星&r的最佳途径。"
+			]
 			id: "258B387107AEB2EB"
 			rewards: [
 				{
@@ -1962,9 +2012,11 @@
 		{
 			dependencies: ["46B515C90C13A72F"]
 			description: [
-				"&2&d资源蜜蜂 (Productive Bees)&f&r 能将蜜蜂转化为生产铁、钻石等资源的特种蜂!\\n\\n需通过该模组制作&d休眠态&a龙蛋&f&r用于合成&6星辰&r."
+				"&2&d资源蜜蜂&f&r 能将蜜蜂转化为生产铁、钻石等资源的特种蜂！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"26E6ED94168A05C4\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"需通过该模组制作&d休眠态&a龙蛋&f&r用于合成&6星辰&r。"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"26E6ED94168A05C4\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			id: "6C329168001C1FB4"
 			rewards: [
@@ -1982,13 +2034,21 @@
 					type: "item"
 				}
 			]
-			title: "&e&d资源蜜蜂 (Productive Bees)&f"
+			title: "&e&d资源蜜蜂&f"
 			x: 0.0d
 			y: 19.0d
 		}
 		{
 			dependencies: ["585502BC014E420F"]
-			description: ["制作&e&aATM之星&f&r需耗费巨量时间与材料,如何起步？\\n\\n通往星辰之路不止一条,但终将殊途同归.\\n\\n首先需关注三大核心要素:\\n\\n&c能源&r、&a存储&r与&2资源生成&r."]
+			description: [
+				"制作&e&aATM之星&f&r需耗费巨量时间与材料，如何起步？"
+				""
+				"通往星辰之路不止一条，但终将殊途同归。"
+				""
+				"首先需关注三大核心要素："
+				""
+				"&c能源&r、&a存储&r与&2资源生成&r。"
+			]
 			icon: "minecraft:dragon_egg"
 			id: "11B8C5F88DCB3BF5"
 			rewards: [
@@ -2019,7 +2079,7 @@
 		}
 		{
 			dependencies: ["2543F16043EE2777"]
-			description: ["提示:先在火盆上放置&a仪式台&ft,&a右键&f投入各类荒野生物掉落物各一份,最后激活仪式召唤&a荒野奇美拉&f."]
+			description: ["提示：先在火盆上放置&a仪式台&ft,&a右键&f投入各类荒野生物掉落物各一份，最后激活仪式召唤&a荒野奇美拉&f。"]
 			id: "5A912903E09F664F"
 			rewards: [
 				{
@@ -2048,9 +2108,11 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"制作星辰需借助&d&d新生魔艺 (Ars Nouveau)&f&r探索魔法世界!\\n\\n旅途将制作专属法术书、升级强效法术,甚至迎战&d&a荒野奇美拉&f&r!"
+				"制作星辰需借助&d&d新生魔艺&f&r探索魔法世界！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"6AEDA2F9BEB57759\"},\"text\":\"&a点击这里&f 查看 &d新生魔艺 (Ars Nouveau)&f 任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"旅途将制作专属法术书、升级强效法术，甚至迎战&d&a荒野奇美拉&f&r!"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"6AEDA2F9BEB57759\"},\"text\":\"&a点击这里&f 查看 &d新生魔艺&f 任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			id: "2543F16043EE2777"
@@ -2070,16 +2132,18 @@
 					type: "item"
 				}
 			]
-			title: "&9&d新生魔艺 (Ars Nouveau)&f"
+			title: "&9&d新生魔艺&f"
 			x: -9.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&c&d邪恶工艺 (EvilCraft)&f&r 实则非邪...仅需大量鲜血&o(取自敌人)&r\\n\\n合成星辰所需强力物品时需消耗&o巨额&r鲜血.需要入门指引？"
+				"&c&d邪恶工艺&f&r 实则非邪...仅需大量鲜血&o(取自敌人)&r"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"3456E0C530C0038E\"},\"text\":\"&a点击此处&f开始任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"合成星辰所需强力物品时需消耗&o巨额&r鲜血。需要入门指引？"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"3456E0C530C0038E\"},\"text\":\"&a点击此处&f开始任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			id: "61D6C9461F10CCF1"
@@ -2099,13 +2163,17 @@
 					type: "item"
 				}
 			]
-			title: "&d&d邪恶工艺 (EvilCraft)&f"
+			title: "&d&d邪恶工艺&f"
 			x: 6.0d
 			y: -6.75d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
-			description: ["在异界深处,你会发现本整合包中最艰难的地牢之一:&eAllthemodium金属 (Allthemodium)金字塔&r.\\n\\n这座金字塔栖息着ATM中最强大的生物——&5猪巫妖&r.你需要设法击败它们并收集&e&a猪巫妖之心&f&r来制作整合包中最顶级的合金!"]
+			description: [
+				"在异界深处，你会发现本整合包中最艰难的地牢之一：&eAllthemodium金属金字塔&r。"
+				""
+				"这座金字塔栖息着ATM中最强大的生物——&5猪巫妖&r。你需要设法击败它们并收集&e&a猪巫妖之心&f&r来制作整合包中最顶级的合金！"
+			]
 			hide_dependency_lines: false
 			icon: {
 				Count: 1
@@ -2148,16 +2216,18 @@
 					type: "item"
 				}
 			]
-			title: "&eAllthemodium金属 (Allthemodium)金字塔"
+			title: "&eAllthemodium金属金字塔"
 			x: 0.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"需要恶魔伙伴？&d&d神秘学 (Occultism)&f&r正合此需!\\n\\n恶魔征程中将召唤新友助你制作合成星辰的强力物品."
+				"需要恶魔伙伴？&d&d神秘学&f&r正合此需！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"4C507C004144BFEE\"},\"text\":\"&a点击这里&f 查看 &d神秘学 (Occultism)&f 任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"恶魔征程中将召唤新友助你制作合成星辰的强力物品。"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"4C507C004144BFEE\"},\"text\":\"&a点击这里&f 查看 &d神秘学&f 任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			id: "2435B6D970F48DF8"
@@ -2177,13 +2247,17 @@
 					type: "item"
 				}
 			]
-			title: "&d&d神秘学 (Occultism)&f"
+			title: "&d&d神秘学&f"
 			x: -6.0d
 			y: -6.0d
 		}
 		{
 			dependencies: ["1149F92182DC2A54"]
-			description: ["运用&9Powah：能量 (Powah)&r模组,你可以通过将&eAllthemodium金属 (Allthemodium)&r、&e振金&r和&e难得素&r锭与&d&a猪巫妖之心&f&r融合,制作出整合包中最强大的&e合金&r.\\n\\n专业提示:制作&e星&r配方部分至少需要252个&d&a难得素-ATM合金锭&f(或28个方块)!"]
+			description: [
+				"运用&9Powah：能量&r模组，你可以通过将&eAllthemodium金属&r、&e振金&r和&e难得素&r锭与&d&a猪巫妖之心&f&r融合，制作出整合包中最强大的&e合金&r。"
+				""
+				"专业提示：制作&e星&r配方部分至少需要252个&d&a难得素-ATM合金锭&f(或28个方块)!"
+			]
 			id: "1E7D0E40D0E2B026"
 			rewards: [
 				{
@@ -2314,9 +2388,11 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&2&d工业先锋 (Industrial Foregoing)&f&r 旨在全程辅助模组征程\\n\\n需量产塑料、建造&a粉红史莱姆&f怪物农场,甚至制造灭世核弹以铸星辰.需要入门指引？"
+				"&2&d工业先锋&f&r 旨在全程辅助模组征程"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"193F91842D2ED7D9\"},\"text\":\"&a点击此处&f开始任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"需量产塑料、建造&a粉红史莱姆&f怪物农场，甚至制造灭世核弹以铸星辰。需要入门指引？"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"193F91842D2ED7D9\"},\"text\":\"&a点击此处&f开始任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			id: "68F03C08B1AE45FF"
@@ -2336,13 +2412,17 @@
 					type: "item"
 				}
 			]
-			title: "&d&d工业先锋 (Industrial Foregoing)&f"
+			title: "&d&d工业先锋&f"
 			x: 9.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
-			description: ["&d神化 (Apotheosis)&f 改变了游戏的许多方面,包括附魔.你需要使用 &a灌注附魔&f 来制作微型传送门.\\n\\n查看魔法标签页中的 &d神化 (Apotheosis)&f 附魔章节以了解更多!"]
+			description: [
+				"&d神化&f 改变了游戏的许多方面，包括附魔。你需要使用 &a灌注附魔&f 来制作微型传送门。"
+				""
+				"查看魔法标签页中的 &d神化&f 附魔章节以了解更多！"
+			]
 			hide_dependency_lines: true
 			id: "6EDC47E6F752C1C1"
 			rewards: [
@@ -2372,18 +2452,20 @@
 					type: "item"
 				}
 			]
-			title: "&d&d神化 (Apotheosis)&f"
+			title: "&d&d神化&f"
 			x: 12.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"合成&6&aATM之星&f&r需动用55个&a机械动力 (Create)&r&e机械合成器&r的超大型配方\\n\\n虽无需精通&a机械动力 (Create)&r,但需掌握基础供能原理."
+				"合成&6&aATM之星&f&r需动用55个&a机械动力&r&e机械合成器&r的超大型配方"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"100C477F4E63F20A\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"虽无需精通&a机械动力&r，但需掌握基础供能原理。"
 				""
-				"注:可使用大型&a水车&f供能."
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"100C477F4E63F20A\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				""
+				"注：可使用大型&a水车&f供能。"
 			]
 			hide_dependency_lines: true
 			id: "695A0DC585FB6E97"
@@ -2410,13 +2492,25 @@
 					type: "item"
 				}
 			]
-			title: "&d机械动力 (Create)"
+			title: "&d机械动力"
 			x: 0.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["71E08AA81089133B"]
-			description: ["接下来,我们需要制作一个 &a&a压力室&f&r 来制作物品,最重要的是为 &e星&r 制作 &d&a脉动黑洞&f&r.\\n\\n这是一个基本的 5x5x5 多方块结构,由 &e&a压力室墙壁&f&r 组成.就像大多数多方块结构一样,你可以用 &a压力室玻璃&f 替换面,但框架必须由墙壁组成.\\n\\n为了向室内输送空气以创建压力,我们需要制作一个 &a阀门&r 并将其放置在一个面上.确保在阀门中放入 &a安全升级&r 以防止爆炸!\\n\\n为了输入和输出物品,我们需要 &a&a压力室接口&f&r,各一个.放置方式很重要!\\n\\n如果你想输入物品,确保接口的蓝色部分朝向 &e室外&r.如果你想从室内输出物品,确保接口的金色部分朝外.\\n\\n现在你可以从你的 &a空气压缩机&f 泵入空气来增加压力.我们需要压力达到 4.9 来制作 &a黑洞&f!"]
+			description: [
+				"接下来，我们需要制作一个 &a&a压力室&f&r 来制作物品，最重要的是为 &e星&r 制作 &d&a脉动黑洞&f&r。"
+				""
+				"这是一个基本的 5x5x5 多方块结构，由 &e&a压力室墙壁&f&r 组成。就像大多数多方块结构一样，你可以用 &a压力室玻璃&f 替换面，但框架必须由墙壁组成。"
+				""
+				"为了向室内输送空气以创建压力，我们需要制作一个 &a阀门&r 并将其放置在一个面上。确保在阀门中放入 &a安全升级&r 以防止爆炸！"
+				""
+				"为了输入和输出物品，我们需要 &a&a压力室接口&f&r，各一个。放置方式很重要！"
+				""
+				"如果你想输入物品，确保接口的蓝色部分朝向 &e室外&r。如果你想从室内输出物品，确保接口的金色部分朝外。"
+				""
+				"现在你可以从你的 &a空气压缩机&f 泵入空气来增加压力。我们需要压力达到 4.9 来制作 &a黑洞&f!"
+			]
 			id: "04C7B49076E48841"
 			min_width: 400
 			rewards: [
@@ -2452,7 +2546,15 @@
 		}
 		{
 			dependencies: ["088D80D8790DBD90"]
-			description: ["这不会深入探讨模组,但会涵盖制作 &e星&r 所需的内容.\\n\\n我们需要一些东西来开始创建压力,而 &a&a空气压缩机&f&r 是最好的起点.这些会生成空气来增加压力,可以使用 &e&a压力管道&f&r 导出.\\n\\n哦,如果你不小心,一切都会爆炸.这就是 &a安全升级&r 的用途!如果压力 &a太高了&f,将它们放在压缩机中以防止爆炸.&a管状&f 会爆炸!\\n\\n你应该诚实地将它们放在你能放的所有东西中.除非你想让一切都爆炸,当然."]
+			description: [
+				"这不会深入探讨模组，但会涵盖制作 &e星&r 所需的内容。"
+				""
+				"我们需要一些东西来开始创建压力，而 &a&a空气压缩机&f&r 是最好的起点。这些会生成空气来增加压力，可以使用 &e&a压力管道&f&r 导出。"
+				""
+				"哦，如果你不小心，一切都会爆炸。这就是 &a安全升级&r 的用途！如果压力 &a太高了&f，将它们放在压缩机中以防止爆炸。&a管状&f 会爆炸！"
+				""
+				"你应该诚实地将它们放在你能放的所有东西中。除非你想让一切都爆炸，当然。"
+			]
 			id: "71E08AA81089133B"
 			rewards: [
 				{
@@ -2485,7 +2587,13 @@
 		}
 		{
 			dependencies: ["04C7B49076E48841"]
-			description: ["为了获得 &a微型导弹&r 我们需要制作 &d&a脉动黑洞&f&r,我们有几种选择:\\n\\n- 手动制作,通过 &a&d气动工艺 (PneumaticCraft)&f&r 制作 PCB\\n\\n- 在战利品箱中找到它作为战利品"]
+			description: [
+				"为了获得 &a微型导弹&r 我们需要制作 &d&a脉动黑洞&f&r，我们有几种选择："
+				""
+				"- 手动制作，通过 &a&d气动工艺&f&r 制作 PCB"
+				""
+				"- 在战利品箱中找到它作为战利品"
+			]
 			hide_dependent_lines: true
 			id: "5D0C944F84E341BE"
 			min_width: 300
@@ -2516,7 +2624,7 @@
 		}
 		{
 			dependencies: ["68F03C08B1AE45FF"]
-			description: ["你需要这个来固定 &d凋灵&r,以便从中提取 &b&a以太气体&f&r!"]
+			description: ["你需要这个来固定 &d凋灵&r，以便从中提取 &b&a以太气体&f&r!"]
 			id: "519604E883E6B620"
 			rewards: [
 				{
@@ -2539,7 +2647,13 @@
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
-			description: ["我们需要从&a&d沉浸工程 (Immersive Engineering)&f&r模组中获取&d磁暴线圈枪&r来制作&e星&r!\\n\\n首先制作你的第一把&a工程师锤&f.\\n\\n此任务会赠送完整的模组指南书,若遇到困难请及时查阅."]
+			description: [
+				"我们需要从&a&d沉浸工程&f&r模组中获取&d磁暴线圈枪&r来制作&e星&r!"
+				""
+				"首先制作你的第一把&a工程师锤&f。"
+				""
+				"此任务会赠送完整的模组指南书，若遇到困难请及时查阅。"
+			]
 			hide_dependency_lines: true
 			id: "09EF804D70C856FB"
 			rewards: [
@@ -2569,13 +2683,19 @@
 					type: "item"
 				}
 			]
-			title: "&d沉浸工程 (Immersive Engineering)&f"
+			title: "&d沉浸工程&f"
 			x: -16.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["09EF804D70C856FB"]
-			description: ["我们的首要任务是制作&a&a杂酚油&f&r!\\n\\n制作方法:用27个&a焦炉砖&f搭建3x3x3方块结构,然后用&a工程师锤&f右键点击将其转化为焦炉.投入煤炭即可转化为&a焦煤&f.\\n\\n这将用于制作&2&a防腐木&f&r,而防腐木是制作工作台的必要材料!"]
+			description: [
+				"我们的首要任务是制作&a&a杂酚油&f&r!"
+				""
+				"制作方法：用27个&a焦炉砖&f搭建3x3x3方块结构，然后用&a工程师锤&f右键点击将其转化为焦炉。投入煤炭即可转化为&a焦煤&f。"
+				""
+				"这将用于制作&2&a防腐木&f&r，而防腐木是制作工作台的必要材料！"
+			]
 			id: "11C0233861D3DD0C"
 			rewards: [
 				{
@@ -2630,7 +2750,13 @@
 		}
 		{
 			dependencies: ["09EF804D70C856FB"]
-			description: ["在这个模组中,你将建造自定义的多方块机器来创建所需的资源.要学习如何建造它们,请查看 &a&a工程师手册&f&r 中的 &a&a重型机械&f&r 部分.\\n\\n这些多方块结构由几个核心方块组成,例如 &e&a轻型工程块&f&r 或 &c&a红石工程块&f&r.每台'重型机械'都需要不同数量的建筑方块,所以要习惯制作很多它们!\\n\\n每台多方块机器都会有一个地方让你用 &a工程师锤&f &a&a右击&f&r 来将多方块结构转换成机器!它们还需要电力."]
+			description: [
+				"在这个模组中，你将建造自定义的多方块机器来创建所需的资源。要学习如何建造它们，请查看 &a&a工程师手册&f&r 中的 &a&a重型机械&f&r 部分。"
+				""
+				"这些多方块结构由几个核心方块组成，例如 &e&a轻型工程块&f&r 或 &c&a红石工程块&f&r。每台'重型机械'都需要不同数量的建筑方块，所以要习惯制作很多它们！"
+				""
+				"每台多方块机器都会有一个地方让你用 &a工程师锤&f &a&a右键点击&f&r 来将多方块结构转换成机器！它们还需要电力。"
+			]
 			id: "27E52482C789280F"
 			min_width: 300
 			rewards: [
@@ -2679,7 +2805,11 @@
 		}
 		{
 			dependencies: ["323F39FC300F7E30"]
-			description: ["浏览我们的 &a&a工程师手册&f&r,你可以在 &e&a重型机械&f&r 类别中找到 &a挤压机&r.\\n\\n这是一个多方块结构,我们将用它来将 &3&a焦煤粉&f&r 挤压成 &3&a高定向热解石墨粉&f&r.将其熔炼来创建锭!"]
+			description: [
+				"浏览我们的 &a&a工程师手册&f&r，你可以在 &e&a重型机械&f&r 类别中找到 &a挤压机&r。"
+				""
+				"这是一个多方块结构，我们将用它来将 &3&a焦煤粉&f&r 挤压成 &3&a高定向热解石墨粉&f&r。将其熔炼来创建锭！"
+			]
 			id: "0D2C935F99D1A1FE"
 			rewards: [
 				{
@@ -2709,7 +2839,7 @@
 		}
 		{
 			dependencies: ["0D2C935F99D1A1FE"]
-			description: ["使用我们目前收集的所有材料,我们可以制作 &d轨道炮&r 的第一个部件,用于 &eSta&r!"]
+			description: ["使用我们目前收集的所有材料，我们可以制作 &d轨道炮&r 的第一个部件，用于 &eSta&r!"]
 			id: "1AADF0A1B42AD511"
 			rewards: [
 				{
@@ -2735,7 +2865,7 @@
 				"2CBEEDDD4B6DDDD9"
 				"1AADF0A1B42AD511"
 			]
-			description: ["利用我们目前制作的所有东西,你将能够制作我们需要的最终物品:&d轨道炮&r!"]
+			description: ["利用我们目前制作的所有东西，你将能够制作我们需要的最终物品：&d轨道炮&r!"]
 			hide_dependency_lines: false
 			hide_dependent_lines: true
 			id: "4A3DF999B969C875"
@@ -2774,7 +2904,11 @@
 		}
 		{
 			dependencies: ["11C0233861D3DD0C"]
-			description: ["&a&a工程师装配台&f&r 是你需要使用多个 &e工程蓝图&r 的东西.\\n\\n你需要制作一些基本蓝图!"]
+			description: [
+				"&a&a工程师装配台&f&r 是你需要使用多个 &e工程蓝图&r 的东西。"
+				""
+				"你需要制作一些基本蓝图！"
+			]
 			id: "33E3574096820D99"
 			rewards: [
 				{
@@ -2819,7 +2953,13 @@
 		}
 		{
 			dependencies: ["33E3574096820D99"]
-			description: ["既然我们已经制作了一些 &a杂酚油&f,我们也应该有一些 &3&a焦煤&f&r 来配合它.\\n\\n我们需要将其粉碎成 &a&a焦煤粉&f&r.你可以通过使用模组 &d机械动力 (Create)&r 中的 &a&a粉碎轮&f&r 来做到这一点,或者通过使用 &d沉浸工程 (Immersive Engineering)&f 建造一个 &a破碎机&r.\\n\\n如果你想建造破碎机,请导航到你的 &e&a工程师手册&f&r 中的 &a&a重型机械&f&r 部分,学习如何建造多方块结构!"]
+			description: [
+				"既然我们已经制作了一些 &a杂酚油&f，我们也应该有一些 &3&a焦煤&f&r 来配合它。"
+				""
+				"我们需要将其粉碎成 &a&a焦煤粉&f&r。你可以通过使用模组 &d机械动力&r 中的 &a&a粉碎轮&f&r 来做到这一点，或者通过使用 &d沉浸工程&f 建造一个 &a破碎机&r。"
+				""
+				"如果你想建造破碎机，请导航到你的 &e&a工程师手册&f&r 中的 &a&a重型机械&f&r 部分，学习如何建造多方块结构！"
+			]
 			id: "323F39FC300F7E30"
 			rewards: [
 				{
@@ -2842,7 +2982,13 @@
 		}
 		{
 			dependencies: ["27E52482C789280F"]
-			description: ["使用我们的新建筑方块,我们可以创建我们的第一台多方块机器!\\n\\n浏览你的 &a&a工程师手册&f&r,并在 &e&a重型机械&f&r 类别中找到 &a发酵器&r.\\n\\n这可以被给予不同种类的植物来分解成 &b乙醇&r!"]
+			description: [
+				"使用我们的新建筑方块，我们可以创建我们的第一台多方块机器！"
+				""
+				"浏览你的 &a&a工程师手册&f&r，并在 &e&a重型机械&f&r 类别中找到 &a发酵器&r。"
+				""
+				"这可以被给予不同种类的植物来分解成 &b乙醇&r!"
+			]
 			id: "20D4341820B44B91"
 			rewards: [
 				{
@@ -2866,7 +3012,13 @@
 		}
 		{
 			dependencies: ["20D4341820B44B91"]
-			description: ["接下来需要在指南书的&e&a重型机械&f&r分类中找到&a精炼厂&r.\\n\\n这个多方块结构将使用&a银板&f把&b乙醇&r转化为&a乙醛&r!\\n\\n注意:要用&a流体传输管道&f从机器前方抽取液体!"]
+			description: [
+				"接下来需要在指南书的&e&a重型机械&f&r分类中找到&a精炼厂&r。"
+				""
+				"这个多方块结构将使用&a银板&f把&b乙醇&r转化为&a乙醛&r!"
+				""
+				"注意：要用&a流体传输管道&f从机器前方抽取液体！"
+			]
 			id: "407E853A5B322E13"
 			rewards: [
 				{
@@ -2896,7 +3048,15 @@
 		}
 		{
 			dependencies: ["407E853A5B322E13"]
-			description: ["你需要建造另一个&a精炼厂&r来将&a乙醛&r进一步精炼成&c&a酚醛树脂&f&r.\\n\\n获得这种液体后,你需要建造最后一个多方块机器:&a&a灌装机&f&r.\\n\\n建造完成后,你可以用桶将树脂倒入机器中.\\n\\n使用你的&a工程师装配台&f,制作&a&a板材模具&f&r并将其扔到传送带上.如果操作正确,模具会充满树脂并给你一个&d&a工程塑胶板&f&r!"]
+			description: [
+				"你需要建造另一个&a精炼厂&r来将&a乙醛&r进一步精炼成&c&a酚醛树脂&f&r。"
+				""
+				"获得这种液体后，你需要建造最后一个多方块机器：&a&a灌装机&f&r。"
+				""
+				"建造完成后，你可以用桶将树脂倒入机器中。"
+				""
+				"使用你的&a工程师装配台&f，制作&a&a板材模具&f&r并将其扔到传送带上。如果操作正确，模具会充满树脂并给你一个&d&a工程塑胶板&f&r!"
+			]
 			id: "2CBEEDDD4B6DDDD9"
 			rewards: [
 				{
@@ -2942,8 +3102,10 @@
 				"73CD6CE2B10830B9"
 			]
 			description: [
-				"&aATM之星&f.这是ATM9中的终极成就.恭喜!\\n\\n"
-				"有了它,你现在可以制作&d创造&r物品了!查看&d创造&r任务章节了解更多!"
+				"&aATM之星&f。这是ATM9中的终极成就。恭喜！"
+				""
+				""
+				"有了它，你现在可以制作&d创造&r物品了！查看&d创造&r任务章节了解更多！"
 			]
 			hide_dependency_lines: true
 			id: "464D0C17601E8A2B"
@@ -2973,7 +3135,7 @@
 			]
 			shape: "gear"
 			size: 4.0d
-			subtitle: "征服世界."
+			subtitle: "征服世界。"
 			tasks: [
 				{
 					id: "5F6988D125AAB233"
@@ -2988,9 +3150,9 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&d&d极限反应堆 (Extreme Reactors)&f&r 专注打造可定制的多方块反应堆与涡轮机,满足全方位能源需求!"
+				"&d&d极限反应堆&f&r 专注打造可定制的多方块反应堆与涡轮机，满足全方位能源需求！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"3C78926E5D301BA0\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"3C78926E5D301BA0\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -3011,16 +3173,16 @@
 					type: "item"
 				}
 			]
-			title: "&d&d极限反应堆 (Extreme Reactors)&f"
+			title: "&d&d极限反应堆&f"
 			x: 6.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&b&d寂静装备 (Silent Gear)&f&r 助你打造定制工具与盔甲!更能融合多种锭为高强度合金,此为星辰必备材料."
+				"&b&d寂静装备&f&r 助你打造定制工具与盔甲！更能融合多种锭为高强度合金，此为星辰必备材料。"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"1D42B373285DEF81\"},\"text\":\"&a点击此处&f开始任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"1D42B373285DEF81\"},\"text\":\"&a点击此处&f开始任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -3032,16 +3194,18 @@
 					type: "item"
 				}
 			]
-			title: "&a&d寂静装备 (Silent Gear)&f"
+			title: "&a&d寂静装备&f"
 			x: 0.0d
 			y: -8.5d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&dAd Astra：星际远征 (Ad Astra)&r 带你冲出地球!字面意义!\\n\\n将穿梭行星际开采新金属矿藏."
+				"&dAd Astra：星际远征&r 带你冲出地球！字面意义！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"769974FDAD5DBEB1\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"将穿梭行星际开采新金属矿藏。"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"769974FDAD5DBEB1\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -3161,9 +3325,13 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"如果你喜欢魔法,你会喜欢玩这个模组!\\n\\n"
-				"要创建这个物品,你需要冒险进入模组中的结构以找到&d符文石&r.\\n\\n"
-				"你还需要前往&a下界&f杀死&5远古骑士&r获取他们的灰烬精华.这用于制作&d升级宝珠&r.你可以在战利品箱中或主世界挖矿找到其他所需物品."
+				"如果你喜欢魔法，你会喜欢玩这个模组！"
+				""
+				""
+				"要创建这个物品，你需要冒险进入模组中的结构以找到&d符文石&r。"
+				""
+				""
+				"你还需要前往&a下界&f杀死&5远古骑士&r获取他们的灰烬精华。这用于制作&d升级宝珠&r。你可以在战利品箱中或主世界挖矿找到其他所需物品。"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -3196,9 +3364,11 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&d&d禁忌与奥秘 (Forbidden and Arcanus)&f&r 是一个精美的魔法模组,可帮助你制作一些超强力的物品!\\n\\n你需要深入探索该模组才能制作星辰所需的高级物品."
+				"&d&d禁忌与奥秘&f&r 是一个精美的魔法模组，可帮助你制作一些超强力的物品！"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"34E8FF3196478229\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"你需要深入探索该模组才能制作星辰所需的高级物品。"
+				""
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"34E8FF3196478229\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			id: "6126741150866837"
@@ -3217,7 +3387,7 @@
 					type: "item"
 				}
 			]
-			title: "&d&d禁忌与奥秘 (Forbidden and Arcanus)&f"
+			title: "&d&d禁忌与奥秘&f"
 			x: -7.5d
 			y: 4.0d
 		}
@@ -3313,9 +3483,9 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&c&d血魔法 (Blood Magic)&f&r 涉及使用&c血液&r来制造魔法物品.这一次,你甚至可能需要动用自身的鲜血."
+				"&c&d血魔法&f&r 涉及使用&c血液&r来制造魔法物品。这一次，你甚至可能需要动用自身的鲜血。"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"004F28C5C85F467B\"},\"text\":\"&a点击此处&f开始任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"004F28C5C85F467B\"},\"text\":\"&a点击此处&f开始任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -3342,16 +3512,16 @@
 					type: "item"
 				}
 			]
-			title: "&c&d血魔法 (Blood Magic)&f"
+			title: "&c&d血魔法&f"
 			x: 1.5d
 			y: -7.5d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"如果你喜欢摆弄植物,但又希望它们不仅能制作染料,&d&d植物魔法 (Botania)&f&r 正合你意.你需要推进该模组进度来制作&6星辰&r!"
+				"如果你喜欢摆弄植物，但又希望它们不仅能制作染料，&d&d植物魔法&f&r 正合你意。你需要推进该模组进度来制作&6星辰&r!"
 				""
-				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"1883B79BDB2AAE5D\"},\"text\":\"&a点击此处&f查看任务线!\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
+				"{\"clickEvent\": {\"action\":\"change_page\",\"value\":\"1883B79BDB2AAE5D\"},\"text\":\"&a点击此处&f查看任务线！\",\"color\":\"#55FF55\",\"underlined\":\"true\"}"
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -3373,16 +3543,20 @@
 					type: "item"
 				}
 			]
-			title: "&d&d植物魔法 (Botania)&f"
+			title: "&d&d植物魔法&f"
 			x: -2.5d
 			y: -6.0d
 		}
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"&d深渊祭品&r是用于召唤&5利维坦&r的物品.\\n\\n"
-				"要制作一个,你需要在主世界定位一个&a沉没神殿&r.一旦到达那里,你可以从&e&a渊灵祭司&f&r和&2珊瑚巨像&r生物获取掉落物.\\n\\n"
-				"注意:你可以制作一个&d&a结构指南针&f&r来定位神殿,或者使用&d深渊之眼&r,就像使用&a末影之眼&f一样."
+				"&d深渊祭品&r是用于召唤&5利维坦&r的物品。"
+				""
+				""
+				"要制作一个，你需要在主世界定位一个&a沉没神殿&r。一旦到达那里，你可以从&e&a渊灵祭司&f&r和&2珊瑚巨像&r生物获取掉落物。"
+				""
+				""
+				"注意：你可以制作一个&d&a结构指南针&f&r来定位神殿，或者使用&d深渊之眼&r，就像使用&a末影之眼&f一样。"
 			]
 			hide_dependency_lines: true
 			id: "266AB725974E464C"
@@ -3415,13 +3589,25 @@
 		{
 			dependencies: ["11B8C5F88DCB3BF5"]
 			description: [
-				"要制作&e星标&r所需的&d&a虚空锻锤&f&r,我们需要先进行一次冒险!\\n\\n旅程的第一站将带你前往&a下界&f的&d灵魂熔炉&r.击败那里的&c&a下界合金巨兽&f&r并获取&d&a炼狱锻锤&f&r作为掉落物!\\n\\n注意:你可以使用&d怪物之眼&r或&a结构指南针&f来定位该结构.\\n\\n翻到下一页!"
+				"要制作&e星标&r所需的&d&a虚空锻锤&f&r，我们需要先进行一次冒险！"
+				""
+				"旅程的第一站将带你前往&a下界&f的&d灵魂熔炉&r。击败那里的&c&a下界合金巨兽&f&r并获取&d&a炼狱锻锤&f&r作为掉落物！"
+				""
+				"注意：你可以使用&d怪物之眼&r或&a结构指南针&f来定位该结构。"
+				""
+				"翻到下一页！"
 				""
 				"{@pagebreak}"
-				"下一步，我们需要返回主世界定位&d先驱者&r。你可以在&a古代工厂&r结构中找到这个Boss。这就像在困难模式下凋灵战斗。:)\\n\\n找到结构后，使用&d&a下界之星&f&r激活Boss，祝你好运！\\n\\n如果成功击败它，你将获得&e&a凋灵合金块&f&r，我们将用它来制作&e&a机械融合砧&f&r。\\n\\n前往下一页！"
+				"下一步，我们需要返回主世界定位&d先驱者&r。你可以在&a古代工厂&r结构中找到这个Boss。这就像在困难模式下凋灵战斗。:)"
+				""
+				"找到结构后，使用&d&a下界之星&f&r激活Boss，祝你好运！"
+				""
+				"如果成功击败它，你将获得&e&a凋灵合金块&f&r，我们将用它来制作&e&a机械融合砧&f&r。"
+				""
+				"前往下一页！"
 				""
 				"{@pagebreak}"
-				"我们要用制作好的融合砧将&d&a炼狱锻锤&f&r升级为&d&a虚空锻锤&f&r...但我们还缺一个关键部件:&5&a虚空核心&f&r.要获得这个,前往&a末地&f找到&e废墟城堡&r.击败里面的&d&a末影傀儡&f&r,制作你的&d&a虚空锻锤&f&r!"
+				"我们要用制作好的融合砧将&d&a炼狱锻锤&f&r升级为&d&a虚空锻锤&f&r...但我们还缺一个关键部件：&5&a虚空核心&f&r。要获得这个，前往&a末地&f找到&e废墟城堡&r。击败里面的&d&a末影傀儡&f&r，制作你的&d&a虚空锻锤&f&r!"
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -3550,12 +3736,12 @@
 		{
 			can_repeat: false
 			description: [
-				"本任务由&eAllTheMods官方&r或&2社区贡献者&r为AllTheMods整合包创作."
-				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经明确授权,此任务不得用于&eAllTheMods团队&r未发布的任何公开整合包."
+				"本任务由&eAllTheMods官方&r或&2社区贡献者&r为AllTheMods整合包创作。"
+				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可，未经明确授权，此任务不得用于&eAllTheMods团队&r未发布的任何公开整合包。"
 				""
 				""
 				""
-				"此任务已被 intentionally hidden,如果你看到这个,说明你正处于编辑模式."
+				"此任务已被 intentionally hidden,如果你看到这个，说明你正处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true

@@ -113,6 +113,6 @@
 			weight: 100.0f
 		}
 	]
-	title: "&d暮色森林 (Twilight Forest)&f战利品袋"
+	title: "&d暮色森林&f战利品袋"
 	use_title: true
 }

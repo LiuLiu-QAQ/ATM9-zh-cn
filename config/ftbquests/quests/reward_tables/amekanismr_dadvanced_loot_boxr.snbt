@@ -216,6 +216,6 @@
 			weight: 25.0f
 		}
 	]
-	title: "&a&d通用机械 (Mekanism)&f:&r &d高级战利品箱&r"
+	title: "&a&d通用机械&f:&r &d高级战利品箱&r"
 	use_title: true
 }

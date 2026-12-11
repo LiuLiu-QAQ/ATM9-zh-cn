@@ -99,6 +99,6 @@
 			weight: 100.0f
 		}
 	]
-	title: "&c&d血魔法 (Blood Magic)&f 战利品箱"
+	title: "&c&d血魔法&f 战利品箱"
 	use_title: true
 }

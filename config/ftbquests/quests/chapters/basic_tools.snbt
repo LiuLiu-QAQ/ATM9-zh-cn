@@ -164,7 +164,7 @@
 	quests: [
 		{
 			dependencies: ["5151CDD8FCDE7A07"]
-			description: ["&9等级 1&r 是镐类工具的最低采集等级,需要镐才能开采.任何镐都可以挖掘这些物品.等级 1 的物品包括石头、熔炉和 &a煤矿石&f."]
+			description: ["&9等级 1&r 是镐类工具的最低采集等级，需要镐才能开采。任何镐都可以挖掘这些物品。等级 1 的物品包括石头、熔炉和 &a煤矿石&f。"]
 			id: "57F47BA495B27F83"
 			rewards: [
 				{
@@ -187,7 +187,7 @@
 		}
 		{
 			dependencies: ["57F47BA495B27F83"]
-			description: ["&f等级 2&r 是石镐等级.它几乎只用于挖掘铁物品."]
+			description: ["&f等级 2&r 是石镐等级。它几乎只用于挖掘铁物品。"]
 			icon: "minecraft:iron_ore"
 			id: "3917DECAEF56A06A"
 			rewards: [
@@ -211,7 +211,7 @@
 		}
 		{
 			dependencies: ["3917DECAEF56A06A"]
-			description: ["&b等级 3&r 是&a铁镐&f 等级,它可以挖掘大多数矿石,如钻石、绿宝石和金."]
+			description: ["&b等级 3&r 是&a铁镐&f 等级，它可以挖掘大多数矿石，如钻石、绿宝石和金。"]
 			icon: "minecraft:diamond_ore"
 			id: "6601450C63FEEE61"
 			rewards: [
@@ -235,7 +235,7 @@
 		}
 		{
 			dependencies: ["6601450C63FEEE61"]
-			description: ["&5等级 4&r 是钻石工具等级,用于获取黑曜石和下界合金.还包括一些模组矿石,如铀和铂."]
+			description: ["&5等级 4&r 是钻石工具等级，用于获取黑曜石和下界合金。还包括一些模组矿石，如铀和铂。"]
 			id: "17FE0C7748DD65CA"
 			rewards: [
 				{
@@ -257,7 +257,7 @@
 		}
 		{
 			dependencies: ["17FE0C7748DD65CA"]
-			description: ["&e等级 5&r 基本上只用于&aATM矿石&f,没有太多其他用途."]
+			description: ["&e等级 5&r 基本上只用于&aATM矿石&f，没有太多其他用途。"]
 			icon: "allthemodium:allthemodium_ore"
 			id: "03E05018D64DDEE1"
 			tasks: [
@@ -273,7 +273,7 @@
 		}
 		{
 			dependencies: ["03E05018D64DDEE1"]
-			description: ["&d等级 6&r 是最高等级,任何可破坏的物品都可以用它挖掘,包括振金和难得素矿."]
+			description: ["&d等级 6&r 是最高等级，任何可破坏的物品都可以用它挖掘，包括振金和难得素矿。"]
 			icon: "allthemodium:unobtainium_ore"
 			id: "09733948CBCB3FB9"
 			tasks: [
@@ -485,7 +485,7 @@
 							]
 						}
 					}
-					title: "&d通用机械 (Mekanism)&f与深暗之园 (The Undergarden) &a铁镐&f"
+					title: "&d通用机械&f与深暗之园 &a铁镐&f"
 					type: "item"
 				}
 			]
@@ -841,7 +841,7 @@
 							]
 						}
 					}
-					title: "&d蔚蓝浩空 (Blue Skies)&f与天境 &a铁镐&f"
+					title: "&d蔚蓝浩空&f与天境 &a铁镐&f"
 					type: "item"
 				}
 			]
@@ -892,7 +892,7 @@
 							]
 						}
 					}
-					title: "&d蔚蓝浩空 (Blue Skies)&f顶级镐"
+					title: "&d蔚蓝浩空&f顶级镐"
 					type: "item"
 				}
 			]
@@ -1199,7 +1199,15 @@
 			y: -1.5d
 		}
 		{
-			description: ["欢迎来到基础工具!\\n\\n是否曾经得到一个你从未见过或听说过的工具,并想知道它在其他工具中的位置？那么这个任务非常适合你!\\n\\n(剑按基础伤害排序,可升级或用于获得更多伤害的剑不包括在内)\\n\\n(请不要将此用作愿望清单,找到所有工具和武器会让你99%%发疯)."]
+			description: [
+				"欢迎来到基础工具！"
+				""
+				"是否曾经得到一个你从未见过或听说过的工具，并想知道它在其他工具中的位置？那么这个任务非常适合你！"
+				""
+				"(剑按基础伤害排序，可升级或用于获得更多伤害的剑不包括在内)"
+				""
+				"(请不要将此用作愿望清单，找到所有工具和武器会让你99%%发疯)."
+			]
 			hide_dependent_lines: true
 			id: "5151CDD8FCDE7A07"
 			rewards: [
@@ -1219,7 +1227,7 @@
 					type: "item"
 				}
 			]
-			title: "工具!"
+			title: "工具！"
 			x: 0.0d
 			y: 2.0d
 		}
@@ -2183,7 +2191,7 @@
 							]
 						}
 					}
-					title: "&d蔚蓝浩空 (Blue Skies)&f &a木镐&f"
+					title: "&d蔚蓝浩空&f &a木镐&f"
 					type: "item"
 				}
 			]
@@ -2406,7 +2414,7 @@
 							]
 						}
 					}
-					title: "&d格雷科技 (GregTech CEu)&f &a铁镐&f"
+					title: "&d格雷科技&f &a铁镐&f"
 					type: "item"
 				}
 			]
@@ -2562,7 +2570,7 @@
 							]
 						}
 					}
-					title: "&d格雷科技 (GregTech CEu)&f钻石镐"
+					title: "&d格雷科技&f钻石镐"
 					type: "item"
 				}
 			]
@@ -2704,7 +2712,7 @@
 							]
 						}
 					}
-					title: "&d格雷科技 (GregTech CEu)&f顶级镐"
+					title: "&d格雷科技&f顶级镐"
 					type: "item"
 				}
 			]
@@ -2776,7 +2784,7 @@
 							]
 						}
 					}
-					title: "&d蔚蓝浩空 (Blue Skies)&f &a木剑&f"
+					title: "&d蔚蓝浩空&f &a木剑&f"
 					type: "item"
 				}
 			]
@@ -2820,7 +2828,7 @@
 							]
 						}
 					}
-					title: "&d蔚蓝浩空 (Blue Skies)&f &a石剑&f"
+					title: "&d蔚蓝浩空&f &a石剑&f"
 					type: "item"
 				}
 			]
@@ -2878,7 +2886,7 @@
 							]
 						}
 					}
-					title: "&d通用机械 (Mekanism)&f与AE2 &a铁剑&f"
+					title: "&d通用机械&f与AE2 &a铁剑&f"
 					type: "item"
 				}
 			]
@@ -2936,7 +2944,7 @@
 							]
 						}
 					}
-					title: "&d植物魔法 (Botania)&f与&d蔚蓝浩空 (Blue Skies)&f &a铁剑&f"
+					title: "&d植物魔法&f与&d蔚蓝浩空&f &a铁剑&f"
 					type: "item"
 				}
 			]
@@ -3015,7 +3023,7 @@
 							]
 						}
 					}
-					title: "&d植物魔法 (Botania)&f与暮色 &a钻石剑&f"
+					title: "&d植物魔法&f与暮色 &a钻石剑&f"
 					type: "item"
 				}
 			]
@@ -3087,7 +3095,7 @@
 							]
 						}
 					}
-					title: "天境与深暗之园 (The Undergarden) &a钻石剑&f"
+					title: "天境与深暗之园 &a钻石剑&f"
 					type: "item"
 				}
 			]
@@ -3294,12 +3302,12 @@
 		{
 			can_repeat: false
 			description: [
-				"该任务由&eAllTheMods团队&r或&2社区贡献者&r创作,用于AllTheMods整合包."
-				"由于所有&eAllTheMods&r包均采用&e保留所有权利&r许可,未经&eAllTheMods团队&r明确许可,此任务不得用于任何非官方发布的公开整合包."
+				"该任务由&eAllTheMods团队&r或&2社区贡献者&r创作，用于AllTheMods整合包。"
+				"由于所有&eAllTheMods&r包均采用&e保留所有权利&r许可，未经&eAllTheMods团队&r明确许可，此任务不得用于任何非官方发布的公开整合包。"
 				""
 				""
 				""
-				"此任务已被隐藏,若您能看到此说明,说明您正处于编辑模式."
+				"此任务已被隐藏，若您能看到此说明，说明您正处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -3558,7 +3566,7 @@
 							]
 						}
 					}
-					title: "&d龙之进化 (Draconic Evolution)&f镐"
+					title: "&d龙之进化&f镐"
 					type: "item"
 				}
 			]

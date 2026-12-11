@@ -47,6 +47,6 @@
 			random_bonus: 4
 		}
 	]
-	title: "气动工艺 (PneumaticCraft):电路板层级"
+	title: "气动工艺：电路板层级"
 	use_title: true
 }

@@ -52,11 +52,11 @@
 	quests: [
 		{
 			description: [
-				"欢迎来到 &9&d资源蜜蜂 (Productive Bees)&f&r 模组!"
+				"欢迎来到 &9&d资源蜜蜂&f&r 模组！"
 				""
-				"开始游玩前,你需要先寻找蜂巢板和 &a蜂蜜瓶&f!找到蜂箱后让蜜蜂工作一段时间.蜂箱满载时剪下可获得蜂巢板,使用玻璃瓶可获得 &a蜂蜜瓶&f!"
+				"开始游玩前，你需要先寻找蜂巢板和 &a蜂蜜瓶&f!找到蜂箱后让蜜蜂工作一段时间。蜂箱满载时剪下可获得蜂巢板，使用玻璃瓶可获得 &a蜂蜜瓶&f!"
 				""
-				"&9重要提示&r:蜜蜂任务需要蜂巢板,相关配方不会显示.如需查看请务必在 JEI 中查询!"
+				"&9重要提示&r:蜜蜂任务需要蜂巢板，相关配方不会显示。如需查看请务必在 JEI 中查询！"
 			]
 			id: "13AA91D39A2CABF2"
 			rewards: [
@@ -104,11 +104,11 @@
 		{
 			dependencies: ["29EE878BC8D3A742"]
 			description: [
-				"使用原版方法制作一个 &9蜂箱&r 来建立自己的蜜蜂基地吧!"
+				"使用原版方法制作一个 &9蜂箱&r 来建立自己的蜜蜂基地吧！"
 				""
-				"每个蜂箱可容纳 3 只蜜蜂,不过我们很快会升级设备..."
+				"每个蜂箱可容纳 3 只蜜蜂，不过我们很快会升级设备..."
 				""
-				"蜜蜂需要特定花朵才能生产蜂蜜和蜂巢板.原版蜜蜂可用任意花朵,但本模组多数蜜蜂需要特定方块!请通过 JEI &a查看更多信息&f."
+				"蜜蜂需要特定花朵才能生产蜂蜜和蜂巢板。原版蜜蜂可用任意花朵，但本模组多数蜜蜂需要特定方块！请通过 JEI &a查看更多信息&f。"
 			]
 			id: "109AD73F016D576B"
 			rewards: [
@@ -126,18 +126,18 @@
 					type: "item"
 				}
 			]
-			title: "你的首个蜂箱!"
+			title: "你的首个蜂箱！"
 			x: 1.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["13AA91D39A2CABF2"]
 			description: [
-				"要建立养蜂场,我们需要寻找并捕捉蜜蜂."
+				"要建立养蜂场，我们需要寻找并捕捉蜜蜂。"
 				""
-				"对蜜蜂右键使用此物品即可捕捉!"
+				"对蜜蜂右键使用此物品即可捕捉！"
 				""
-				"探险时也可能获得 &e&a坚固蜜蜂笼&f&r,记得留意!"
+				"探险时也可能获得 &e&a坚固蜜蜂笼&f&r，记得留意！"
 			]
 			id: "29EE878BC8D3A742"
 			rewards: [
@@ -160,18 +160,18 @@
 					type: "item"
 				}
 			]
-			title: "捕捉蜜蜂!"
+			title: "捕捉蜜蜂！"
 			x: 1.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["109AD73F016D576B"]
 			description: [
-				"用原版蜂箱合成 &e高级蜂箱&r.可使用橡木或任意木材制作."
+				"用原版蜂箱合成 &e高级蜂箱&r。可使用橡木或任意木材制作。"
 				""
-				"蜜蜂将在此进出,并在容器内留下蜂巢板.也可放入玻璃瓶获取 &a蜂蜜瓶&f."
+				"蜜蜂将在此进出，并在容器内留下蜂巢板。也可放入玻璃瓶获取 &a蜂蜜瓶&f。"
 				""
-				"我们需要大量蜂巢板来制作饲料!"
+				"我们需要大量蜂巢板来制作饲料！"
 			]
 			id: "7C169A4A39F37FAC"
 			rewards: [
@@ -212,9 +212,9 @@
 		{
 			dependencies: ["120BDCB70AD352AC"]
 			description: [
-				"木质蜂巢用于吸引木匠蜜蜂和 &a蓝色条纹蜜蜂&f."
+				"木质蜂巢用于吸引木匠蜜蜂和 &a蓝色条纹蜜蜂&f。"
 				""
-				"&a深色橡木蜂巢&f 可吸引 3 种不同蜜蜂."
+				"&a深色橡木蜂巢&f 可吸引 3 种不同蜜蜂。"
 				""
 				"此蜂巢可放置于任意主世界生物群系"
 			]
@@ -266,7 +266,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["&a石头蜂巢&f 放置于任意主世界生物群系可吸引 &a石匠蜜蜂&f 或 &a挖掘者蜜蜂&f."]
+			description: ["&a石头蜂巢&f 放置于任意主世界生物群系可吸引 &a石匠蜜蜂&f 或 &a挖掘者蜜蜂&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "369D3AF332181DA8"
@@ -291,9 +291,9 @@
 		{
 			dependencies: ["120BDCB70AD352AC"]
 			description: [
-				"&e&a泥土蜂巢&f&r 放置于任意主世界生物群系可吸引蜜蜂."
+				"&e&a泥土蜂巢&f&r 放置于任意主世界生物群系可吸引蜜蜂。"
 				""
-				"可吸引 &a灰烬穴居蜜蜂&f、&a巧克力穴居蜜蜂&f 和 &a切叶蜜蜂&f."
+				"可吸引 &a灰烬穴居蜜蜂&f、&a巧克力穴居蜜蜂&f 和 &a切叶蜜蜂&f。"
 			]
 			hide_until_deps_visible: false
 			id: "73C70B15582958A5"
@@ -317,7 +317,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["在沙漠生物群系放置 &a沙子蜂巢&f 将吸引巧克力穴居蜜蜂或 &a灰烬穴居蜜蜂&f."]
+			description: ["在沙漠生物群系放置 &a沙子蜂巢&f 将吸引巧克力穴居蜜蜂或 &a灰烬穴居蜜蜂&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "06044B4452A6B720"
@@ -341,7 +341,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["在雪原生物群系放置 &a雪蜂巢&f 将吸引 &a汗蜜蜂&f."]
+			description: ["在雪原生物群系放置 &a雪蜂巢&f 将吸引 &a汗蜜蜂&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "264BFB8C5F79616F"
@@ -366,9 +366,9 @@
 		{
 			dependencies: ["120BDCB70AD352AC"]
 			description: [
-				"&a沙砾蜂巢&f 可在河流或 &a沙滩生物群系&f 吸引蜜蜂."
+				"&a沙砾蜂巢&f 可在河流或 &a沙滩生物群系&f 吸引蜜蜂。"
 				""
-				"可吸引 &a灰烬穴居蜜蜂&f、&a巧克力穴居蜜蜂&f 和 &a挖掘者蜜蜂&f."
+				"可吸引 &a灰烬穴居蜜蜂&f、&a巧克力穴居蜜蜂&f 和 &a挖掘者蜜蜂&f。"
 			]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
@@ -393,7 +393,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["&a甘蔗蜂巢&f 适用于任意主世界生物群系,可吸引 &a石匠蜜蜂&f 或 &a甘蔗蜜蜂&f."]
+			description: ["&a甘蔗蜂巢&f 适用于任意主世界生物群系，可吸引 &a石匠蜜蜂&f 或 &a甘蔗蜜蜂&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "5CC9CB0911954215"
@@ -417,7 +417,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["当放置在沼泽生物群系时,&a黏液蜂巢&f会吸引来&a黏液蜜蜂&f."]
+			description: ["当放置在沼泽生物群系时，&a黏液蜂巢&f会吸引来&a黏液蜜蜂&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "79D6A251FE3761B3"
@@ -441,7 +441,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["当放置在&a下界&f并提供荧石时,&a荧石蜂巢&f会吸引来&a发光蜜蜂&f."]
+			description: ["当放置在&a下界&f并提供荧石时，&a荧石蜂巢&f会吸引来&a发光蜜蜂&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "41CF7CAEE4F60CCD"
@@ -475,7 +475,7 @@
 					xp: 10
 				}
 			]
-			subtitle: "当放置在&a下界&f并给予&a恶魂之泪&f时,吸引一只&a恶魂蜜蜂&f"
+			subtitle: "当放置在&a下界&f并给予&a恶魂之泪&f时，吸引一只&a恶魂蜜蜂&f"
 			tasks: [
 				{
 					id: "432B3806B0D8F356"
@@ -489,11 +489,11 @@
 		{
 			dependencies: ["120BDCB70AD352AC"]
 			description: [
-				"这个蜂巢吸引&e&a石英蜜蜂&f&r.你需要&a下界石英&f而不是使用&a蜜蜂小食&f来吸引蜜蜂."
+				"这个蜂巢吸引&e&a石英蜜蜂&f&r。你需要&a下界石英&f而不是使用&a蜜蜂小食&f来吸引蜜蜂。"
 				""
-				"获取石英块的最简单方法是用一把&a精准采集&f镐挖掘它."
+				"获取石英块的最简单方法是用一把&a精准采集&f镐挖掘它。"
 				""
-				"提示:黄铜在制作&d寂静装备 (Silent Gear)&f工具时具有&a精准采集&f特性."
+				"提示：黄铜在制作&d寂静装备&f工具时具有&a精准采集&f特性。"
 			]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
@@ -518,7 +518,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["将&a下界砖蜂巢&f放置在&a下界&f时,给予&a岩浆膏&f会吸引一只&a熔岩蜜蜂&f."]
+			description: ["将&a下界砖蜂巢&f放置在&a下界&f时，给予&a岩浆膏&f会吸引一只&a熔岩蜜蜂&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "349D19F2FCC34B84"
@@ -542,7 +542,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["要吸引蜜蜂到这个蜂巢,你需要爆裂的&a紫颂果果实&f而不是&a蜜蜂小食&f."]
+			description: ["要吸引蜜蜂到这个蜂巢，你需要爆裂的&a紫颂果果实&f而不是&a蜜蜂小食&f。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
 			id: "1E9BD4B74DAEA9FC"
@@ -567,9 +567,9 @@
 		{
 			dependencies: ["120BDCB70AD352AC"]
 			description: [
-				"&a黑曜石蜂巢&f当放置在&a末地&f时会吸引一只&a末影龙蜜蜂&f."
+				"&a黑曜石蜂巢&f当放置在&a末地&f时会吸引一只&a末影龙蜜蜂&f。"
 				""
-				"它们不接受&a蜜蜂小食&f,而是使用&a龙息&f."
+				"它们不接受&a蜜蜂小食&f，而是使用&a龙息&f。"
 			]
 			hide_dependency_lines: true
 			hide_until_deps_visible: false
@@ -639,7 +639,7 @@
 		}
 		{
 			dependencies: ["131EC039435B8878"]
-			description: ["&a灰烬穴居蜜蜂&f是从泥土、沙砾或&a沙子蜂巢&f中生成的."]
+			description: ["&a灰烬穴居蜜蜂&f是从泥土、沙砾或&a沙子蜂巢&f中生成的。"]
 			hide_dependency_lines: true
 			icon: {
 				Count: 1
@@ -670,9 +670,9 @@
 		{
 			dependencies: ["131EC039435B8878"]
 			description: [
-				"&a结晶&f蜜蜂是从&a下界石英蜂巢&f中生成的."
+				"&a结晶&f蜜蜂是从&a下界石英蜂巢&f中生成的。"
 				""
-				"这只蜜蜂是制作许多其他金属蜜蜂(如铁和铜)所必需的."
+				"这只蜜蜂是制作许多其他金属蜜蜂(如铁和铜)所必需的。"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:quartz"
@@ -763,7 +763,7 @@
 		}
 		{
 			dependencies: ["17419401147B5C02"]
-			description: ["&a锡蜜蜂&f是通过繁殖一只&a石英蜜蜂&f和一只&a灰烬穴居蜜蜂&f制成的."]
+			description: ["&a锡蜜蜂&f是通过繁殖一只&a石英蜜蜂&f和一只&a灰烬穴居蜜蜂&f制成的。"]
 			hide_dependency_lines: true
 			icon: "alltheores:tin_ingot"
 			id: "589EB4602E3F9EEE"
@@ -924,13 +924,13 @@
 		{
 			dependencies: ["7C169A4A39F37FAC"]
 			description: [
-				"在&d资源蜜蜂 (Productive Bees)&f中,你不会花费大部分时间飞来飞去寻找特定的蜜蜂."
+				"在&d资源蜜蜂&f中，你不会花费大部分时间飞来飞去寻找特定的蜜蜂。"
 				""
-				"相反,你使用带有&e&a蜜蜂小食&f&r的蜂巢来生成它们."
+				"相反，你使用带有&e&a蜜蜂小食&f&r的蜂巢来生成它们。"
 				""
-				"有了这些,你可以创建一些蜂巢,并用&a右击&f它们使用小食来吸引蜜蜂.一些蜂巢需要特殊物品而不是&a蜜蜂小食&f,所以请确保查看JEI&a了解更多信息&f!"
+				"有了这些，你可以创建一些蜂巢，并用&a右键点击&f它们使用小食来吸引蜜蜂。一些蜂巢需要特殊物品而不是&a蜜蜂小食&f，所以请确保查看JEI&a了解更多信息&f!"
 				""
-				"确保查看你需要处于哪个生物群系来吸引正确的蜜蜂!"
+				"确保查看你需要处于哪个生物群系来吸引正确的蜜蜂！"
 			]
 			id: "131EC039435B8878"
 			rewards: [
@@ -960,7 +960,7 @@
 		}
 		{
 			dependencies: ["29EE878BC8D3A742"]
-			description: ["右击你正在寻找类型的蜂巢会指向另一个的方向!"]
+			description: ["右键点击你正在寻找类型的蜂巢会指向另一个的方向！"]
 			id: "68CE30097BADE20E"
 			optional: true
 			rewards: [
@@ -992,7 +992,7 @@
 		}
 		{
 			dependencies: ["131EC039435B8878"]
-			description: ["&a新材料发现&f基础用于在&d资源蜜蜂 (Productive Bees)&f中制作各种升级."]
+			description: ["&a新材料发现&f基础用于在&d资源蜜蜂&f中制作各种升级。"]
 			hide_dependency_lines: true
 			id: "66324D7D0C51AEAC"
 			rewards: [
@@ -1054,13 +1054,13 @@
 		{
 			dependencies: ["66324D7D0C51AEAC"]
 			description: [
-				"可以放置在蜂箱或离心机中."
+				"可以放置在蜂箱或离心机中。"
 				""
-				"当在蜂箱中时,它减少蜜蜂在蜂箱中花费的时间20%%."
+				"当在蜂箱中时，它减少蜜蜂在蜂箱中花费的时间20%%."
 				""
-				"当放置在离心机中时,它增加处理速度."
+				"当放置在离心机中时，它增加处理速度。"
 				""
-				"这些可以堆叠."
+				"这些可以堆叠。"
 			]
 			id: "500BEAD94C97DF96"
 			rewards: [
@@ -1089,11 +1089,11 @@
 		{
 			dependencies: ["66324D7D0C51AEAC"]
 			description: [
-				"当安装在蜂巢中时,每次蜂蜜被递送时有5%%的几率生成一只新的幼蜂."
+				"当安装在蜂巢中时，每次蜂蜜被递送时有5%%的几率生成一只新的幼蜂。"
 				""
-				"当放置在捕捉器中时,只允许捕捉器捕捉幼蜂."
+				"当放置在捕捉器中时，只允许捕捉器捕捉幼蜂。"
 				""
-				"你可以堆叠这些以增加几率."
+				"你可以堆叠这些以增加几率。"
 			]
 			id: "2182492BCC1B33D8"
 			rewards: [
@@ -1149,7 +1149,7 @@
 		}
 		{
 			dependencies: ["66324D7D0C51AEAC"]
-			description: ["你将需要这些用于&a末影蜜蜂&f."]
+			description: ["你将需要这些用于&a末影蜜蜂&f。"]
 			id: "198EDBAC1D6E2339"
 			rewards: [
 				{
@@ -1177,7 +1177,7 @@
 		}
 		{
 			dependencies: ["66324D7D0C51AEAC"]
-			description: ["主要用于捕捉器."]
+			description: ["主要用于捕捉器。"]
 			id: "14623D25561BA61B"
 			rewards: [
 				{
@@ -1259,11 +1259,11 @@
 		{
 			dependencies: ["7C169A4A39F37FAC"]
 			description: [
-				"&9离心机&r用于将蜜蜂的蜜脾加工成有用的物品和蜂蜜!虽然一开始你肯定可以使用普通的&9离心机&r,但之后尽快获得&e&a动力离心机&f&r是必须的.这是一个更快的离心机,依靠电力运行!"
+				"&9离心机&r用于将蜜蜂的蜜脾加工成有用的物品和蜂蜜！虽然一开始你肯定可以使用普通的&9离心机&r，但之后尽快获得&e&a动力离心机&f&r是必须的。这是一个更快的离心机，依靠电力运行！"
 				""
-				"如果你在寻找加工蜜脾的最佳方式,&c&a热能离心机&f&r甚至更快,并且可以加工&a&a蜜脾块&f&r!"
+				"如果你在寻找加工蜜脾的最佳方式，&c&a热能离心机&f&r甚至更快，并且可以加工&a&a蜜脾块&f&r!"
 				""
-				"这些都可以通过使用&a风驰&f等级来加速."
+				"这些都可以通过使用&a风驰&f等级来加速。"
 			]
 			id: "33A0E06FE5CFD8F3"
 			rewards: [
@@ -1432,7 +1432,7 @@
 		}
 		{
 			dependencies: ["437DB2CE10D33A08"]
-			description: ["用&a发光蜜蜂&f,将其与&a巧克力穴居蜜蜂&f繁殖以得到&a红石蜜蜂&f!"]
+			description: ["用&a发光蜜蜂&f，将其与&a巧克力穴居蜜蜂&f繁殖以得到&a红石蜜蜂&f!"]
 			disable_toast: true
 			icon: "minecraft:redstone"
 			id: "117241986C99E475"
@@ -1491,7 +1491,7 @@
 		}
 		{
 			dependencies: ["131EC039435B8878"]
-			description: ["为自己创建一个&5&a末地石蜂巢&f&r并前往&a末地&f以捕捉这些蜜蜂之一!"]
+			description: ["为自己创建一个&5&a末地石蜂巢&f&r并前往&a末地&f以捕捉这些蜜蜂之一！"]
 			hide_dependency_lines: true
 			icon: "minecraft:ender_pearl"
 			id: "5F1784E562C29B66"
@@ -1550,7 +1550,7 @@
 		}
 		{
 			dependencies: ["4C0302FF4F63B52E"]
-			description: ["你需要为自己获取一个&e&a荧石蜂巢&f&r并前往&a下界&f以捕捉这只蜜蜂!"]
+			description: ["你需要为自己获取一个&e&a荧石蜂巢&f&r并前往&a下界&f以捕捉这只蜜蜂！"]
 			hide_dependency_lines: false
 			icon: "minecraft:glowstone_dust"
 			id: "437DB2CE10D33A08"
@@ -1658,7 +1658,7 @@
 				"1D720AC88431BD70"
 				"39A19138C501B16F"
 			]
-			description: ["一旦你拥有&a钻石蜜蜂&f,将其与&a黏液蜜蜂&f繁殖以创建绿宝石蜜蜂!"]
+			description: ["一旦你拥有&a钻石蜜蜂&f，将其与&a黏液蜜蜂&f繁殖以创建绿宝石蜜蜂！"]
 			icon: "minecraft:emerald"
 			id: "5563BD4934297522"
 			rewards: [
@@ -1716,7 +1716,7 @@
 		}
 		{
 			dependencies: ["4C0302FF4F63B52E"]
-			description: ["你可以在沼泽生物群系中使用&a黏液蜂巢&f来引诱这些蜜蜂."]
+			description: ["你可以在沼泽生物群系中使用&a黏液蜂巢&f来引诱这些蜜蜂。"]
 			icon: "minecraft:slime_ball"
 			id: "39A19138C501B16F"
 			rewards: [
@@ -1854,7 +1854,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "喂食&a骷髅蜜蜂&f一朵凋零玫瑰"
+			subtitle: "喂食&a骷髅蜜蜂&f一朵凋灵玫瑰"
 			tasks: [
 				{
 					icon: {
@@ -1891,7 +1891,7 @@
 				"2CA3707BEE2E3C0D"
 				"399882F3C51DD282"
 			]
-			description: ["要获得&aATM蜜蜂&f,将&a凋灵蜜蜂&f与&a远古蜜蜂&f繁殖."]
+			description: ["要获得&aATM蜜蜂&f，将&a凋灵蜜蜂&f与&a远古蜜蜂&f繁殖。"]
 			icon: "allthemodium:raw_allthemodium"
 			id: "6EFFF0DC80C1C8A3"
 			rewards: [
@@ -1955,7 +1955,7 @@
 		}
 		{
 			dependencies: ["7C169A4A39F37FAC"]
-			description: ["在未照明的区域放置一些空的&e高级蜂箱&r.蜜蜂会随时间移入."]
+			description: ["在未照明的区域放置一些空的&e高级蜂箱&r。蜜蜂会随时间移入。"]
 			hide_dependency_lines: true
 			icon: "minecraft:skeleton_skull"
 			id: "76E94639E90FEB4E"
@@ -2014,7 +2014,7 @@
 		}
 		{
 			dependencies: ["131EC039435B8878"]
-			description: ["在&a末地&f放置一个&a黑曜石蜂巢&f以引诱这只蜜蜂."]
+			description: ["在&a末地&f放置一个&a黑曜石蜂巢&f以引诱这只蜜蜂。"]
 			hide_dependency_lines: true
 			icon: "minecraft:dragon_head"
 			id: "00FD36C207845895"
@@ -2144,9 +2144,9 @@
 				"6E819CCD57B15D54"
 			]
 			description: [
-				"一旦你拥有Allthemodium金属 (Allthemodium)和&a振金蜜蜂&f,将它们一起繁殖以得到&a难得素蜜蜂&f."
+				"一旦你拥有Allthemodium金属和&a振金蜜蜂&f，将它们一起繁殖以得到&a难得素蜜蜂&f。"
 				""
-				"繁殖方法:喂食&aATM蜜蜂&f4个振金锭,然后喂食&a振金蜜蜂&f4个难得素锭."
+				"繁殖方法：喂食&aATM蜜蜂&f4个振金锭，然后喂食&a振金蜜蜂&f4个难得素锭。"
 			]
 			icon: "allthemodium:raw_unobtainium"
 			id: "2BE538246C672689"
@@ -2177,7 +2177,7 @@
 					type: "random"
 				}
 			]
-			subtitle: "Allthemodium金属 (Allthemodium)+振金"
+			subtitle: "Allthemodium金属+振金"
 			tasks: [
 				{
 					icon: {
@@ -2526,9 +2526,9 @@
 		{
 			dependencies: ["131EC039435B8878"]
 			description: [
-				"如果你想获得这个,你需要先有一个 &a灰烬穴居蜜蜂&f."
+				"如果你想获得这个，你需要先有一个 &a灰烬穴居蜜蜂&f。"
 				""
-				"一旦 &a灰烬穴居蜜蜂&f 在巢中舒适,就有机会让 &a牧游蜜蜂&f 接管它."
+				"一旦 &a灰烬穴居蜜蜂&f 在巢中舒适，就有机会让 &a牧游蜜蜂&f 接管它。"
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -2833,7 +2833,7 @@
 		}
 		{
 			dependencies: ["17419401147B5C02"]
-			description: ["这是培育蜜蜂."]
+			description: ["这是培育蜜蜂。"]
 			hide_dependency_lines: true
 			icon: "minecraft:chicken"
 			id: "2E51F09F6D9E5EF8"
@@ -3670,9 +3670,9 @@
 			description: [
 				"你曾经想骑在蜜蜂上飞行吗？"
 				""
-				"&a大黄蜂蜜蜂&f 在世界中自然生成,它们可以用作坐骑!"
+				"&a大黄蜂蜜蜂&f 在世界中自然生成，它们可以用作坐骑！"
 				""
-				"制作一个 &e&a蜂蜜小食钓竿&f&r,给 &a大黄蜂蜜蜂&f 套上鞍,然后飞向天空!"
+				"制作一个 &e&a蜂蜜小食钓竿&f&r，给 &a大黄蜂蜜蜂&f 套上鞍，然后飞向天空！"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:saddle"
@@ -3822,9 +3822,9 @@
 		{
 			dependencies: ["17419401147B5C02"]
 			description: [
-				"会拾取物品并将其带回蜂巢."
+				"会拾取物品并将其带回蜂巢。"
 				""
-				"不如&a囤积者蜜蜂&f好."
+				"不如&a囤积者蜜蜂&f好。"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:hopper"
@@ -3836,7 +3836,7 @@
 					xp: 10
 				}
 			]
-			subtitle: "喂食一只普通蜜蜂一个漏斗!"
+			subtitle: "喂食一只普通蜜蜂一个漏斗！"
 			tasks: [
 				{
 					id: "632F557D97247215"
@@ -3973,7 +3973,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "喂食一只&a汗蜜蜂&f冰!"
+			subtitle: "喂食一只&a汗蜜蜂&f冰！"
 			tasks: [
 				{
 					icon: {
@@ -4007,7 +4007,7 @@
 		}
 		{
 			dependencies: ["17419401147B5C02"]
-			description: ["收集地面上的物品并将其带回巢穴."]
+			description: ["收集地面上的物品并将其带回巢穴。"]
 			hide_dependency_lines: true
 			icon: "minecraft:shulker_box"
 			id: "309059DEDEE7AECD"
@@ -4018,7 +4018,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "喂食一只&a收集者蜜蜂&f一个潜影壳!"
+			subtitle: "喂食一只&a收集者蜜蜂&f一个潜影壳！"
 			tasks: [
 				{
 					id: "0F45E8D41C62BE78"
@@ -4042,7 +4042,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "喂食一只&a钻石蜜蜂&f橄榄石!"
+			subtitle: "喂食一只&a钻石蜜蜂&f橄榄石！"
 			tasks: [
 				{
 					icon: {
@@ -4174,7 +4174,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "喂食一只&a钻石蜜蜂&f一个红宝石!"
+			subtitle: "喂食一只&a钻石蜜蜂&f一个红宝石！"
 			tasks: [
 				{
 					icon: {
@@ -4218,7 +4218,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "喂食一只&a钻石蜜蜂&f一个蓝宝石!"
+			subtitle: "喂食一只&a钻石蜜蜂&f一个蓝宝石！"
 			tasks: [
 				{
 					icon: {
@@ -4341,11 +4341,11 @@
 		{
 			dependencies: ["131EC039435B8878"]
 			description: [
-				"除了用蜂巢引诱蜜蜂外,大多数蜜蜂需要通过&e繁殖&r或&9转化&r来创建.(不,这不是拼写错误.)"
+				"除了用蜂巢引诱蜜蜂外，大多数蜜蜂需要通过&e繁殖&r或&9转化&r来创建。(不，这不是拼写错误。)"
 				""
-				"&e&a蜜蜂繁殖&f&r需要两只蜜蜂和喂食特定物品来使它们交配."
+				"&e&a蜜蜂繁殖&f&r需要两只蜜蜂和喂食特定物品来使它们交配。"
 				""
-				"&9&a蜜蜂转化&f&r需要你喂食一只蜜蜂一个特定物品来将其转化为新蜜蜂."
+				"&9&a蜜蜂转化&f&r需要你喂食一只蜜蜂一个特定物品来将其转化为新蜜蜂。"
 			]
 			id: "17419401147B5C02"
 			rewards: [
@@ -4370,13 +4370,13 @@
 		{
 			dependencies: ["131EC039435B8878"]
 			description: [
-				"如果你想将你的&a蜜蜂农场&f变成资源工厂,你需要从用&e蜂巢&r生成蜜蜂开始."
+				"如果你想将你的&a蜜蜂农场&f变成资源工厂，你需要从用&e蜂巢&r生成蜜蜂开始。"
 				""
-				"蜂巢必须放置在特定的生物群系中,你可以在JEI中找到相关信息(查看顶部的I图标)."
+				"蜂巢必须放置在特定的生物群系中，你可以在JEI中找到相关信息(查看顶部的I图标)."
 				""
-				"要引诱蜜蜂进入蜂巢,用&9&a蜜蜂小食&f&r&a右击&f它.没有小食,蜂巢将无法工作!!"
+				"要引诱蜜蜂进入蜂巢，用&9&a蜜蜂小食&f&r&a右键点击&f它。没有小食，蜂巢将无法工作!!"
 				""
-				"&9重要提示&r:某些蜜蜂只会生活在蜂巢中,不会进入高级蜂箱.如果它们不生产蜂蜜块,它们需要生活在蜂巢中."
+				"&9重要提示&r:某些蜜蜂只会生活在蜂巢中，不会进入高级蜂箱。如果它们不生产蜂蜜块，它们需要生活在蜂巢中。"
 			]
 			id: "120BDCB70AD352AC"
 			rewards: [
@@ -4399,7 +4399,7 @@
 		}
 		{
 			dependencies: ["7C169A4A39F37FAC"]
-			description: ["扩展箱放置在高级蜂箱顶部,以增加蜂箱中可以容纳的蜜蜂数量,总共5个槽位."]
+			description: ["扩展箱放置在高级蜂箱顶部，以增加蜂箱中可以容纳的蜜蜂数量，总共5个槽位。"]
 			id: "47CEFA06392C4211"
 			rewards: [
 				{
@@ -4437,9 +4437,9 @@
 		{
 			dependencies: ["131EC039435B8878"]
 			description: [
-				"如果你想获得ATM蜜蜂,需要大量的捕捉、繁殖和喂食."
+				"如果你想获得ATM蜜蜂，需要大量的捕捉、繁殖和喂食。"
 				""
-				"任务线的下一部分概述了你需要哪些蜜蜂来前进."
+				"任务线的下一部分概述了你需要哪些蜜蜂来前进。"
 				""
 				"确保查看JEI和&9蜜蜂大书&r&a了解更多信息&f!"
 			]
@@ -4455,7 +4455,7 @@
 			tasks: [
 				{
 					id: "6754D9E162472CA1"
-					title: "Allthemodium金属 (Allthemodium)进程"
+					title: "Allthemodium金属进程"
 					type: "checkmark"
 				}
 			]
@@ -4465,9 +4465,9 @@
 		{
 			dependencies: ["29EE878BC8D3A742"]
 			description: [
-				"你可以在起始的古怪典籍中找到它,但如果丢失了,就制作一个!"
+				"你可以在起始的古怪典籍中找到它，但如果丢失了，就制作一个！"
 				""
-				"这本指南书将帮助你学习关于蜜蜂的一切."
+				"这本指南书将帮助你学习关于蜜蜂的一切。"
 			]
 			id: "6C9E88A61ECCF898"
 			optional: true
@@ -4497,7 +4497,7 @@
 		}
 		{
 			dependencies: ["7C169A4A39F37FAC"]
-			description: ["收集基因时,你会获得一个特性的百分比.你可以在工作台中组合它们来相加,或者放入&a基因检索器&f中自动组合."]
+			description: ["收集基因时，你会获得一个特性的百分比。你可以在工作台中组合它们来相加，或者放入&a基因检索器&f中自动组合。"]
 			hide_dependency_lines: true
 			id: "419DD6FE84B91749"
 			rewards: [
@@ -4527,13 +4527,13 @@
 		{
 			dependencies: ["7C169A4A39F37FAC"]
 			description: [
-				"&a装瓶机&f具备双重功能:封装蜂蜜与压取蜜蜂基因."
+				"&a装瓶机&f具备双重功能：封装蜂蜜与压取蜜蜂基因。"
 				""
-				"获取蜜蜂基因时,请在装瓶机正上方间隔一格位置放置活塞."
+				"获取蜜蜂基因时，请在装瓶机正上方间隔一格位置放置活塞。"
 				""
-				"将蜜蜂置于装瓶机顶部,激活活塞即可将其压榨成基因.产出的压榨瓶可放入离心机进一步处理."
+				"将蜜蜂置于装瓶机顶部，激活活塞即可将其压榨成基因。产出的压榨瓶可放入离心机进一步处理。"
 				""
-				"注意:确保装瓶机内已放置玻璃瓶."
+				"注意：确保装瓶机内已放置玻璃瓶。"
 				"{image:atm:textures/questpics/bees/bottler.png width:100 height:150 align:1}"
 			]
 			hide_dependency_lines: true
@@ -4557,7 +4557,7 @@
 					type: "random"
 				}
 			]
-			subtitle: "亲爱的,我压扁了&a蜜蜂&f"
+			subtitle: "亲爱的，我压扁了&a蜜蜂&f"
 			tasks: [
 				{
 					id: "531FB6E56B95C1CA"
@@ -4571,9 +4571,9 @@
 		{
 			dependencies: ["7C169A4A39F37FAC"]
 			description: [
-				"用于捕捉在其周围飞行的蜜蜂."
+				"用于捕捉在其周围飞行的蜜蜂。"
 				""
-				"你可以使用过滤器升级来筛选你想捕捉的蜜蜂,以及使用幼蜂升级来只捕捉幼蜂."
+				"你可以使用过滤器升级来筛选你想捕捉的蜜蜂，以及使用幼蜂升级来只捕捉幼蜂。"
 			]
 			hide_dependency_lines: true
 			id: "7B5A0BFD47D96BDE"
@@ -4604,13 +4604,13 @@
 		{
 			dependencies: ["7C169A4A39F37FAC"]
 			description: [
-				"这可用于加速幼蜂的&a生长速度&f,或创建新的刷怪蛋."
+				"这可用于加速幼蜂的&a生长速度&f，或创建新的刷怪蛋。"
 				""
-				"放置一个笼中的幼蜂和20个&a蜜蜂小食&f,将其转变为成年蜂."
+				"放置一个笼中的幼蜂和20个&a蜜蜂小食&f，将其转变为成年蜂。"
 				""
-				"要创建刷怪蛋,你需要将所需蜜蜂的基因与一个蜂蜜小食结合,然后在该机器中使用该蜂蜜小食和一个蛋来创建新的刷怪蛋."
+				"要创建刷怪蛋，你需要将所需蜜蜂的基因与一个蜂蜜小食结合，然后在该机器中使用该蜂蜜小食和一个蛋来创建新的刷怪蛋。"
 				""
-				"基因可以结合以达到最高100%%的纯度,这将给你100%%的机会将蛋转化为蜜蜂刷怪蛋."
+				"基因可以结合以达到最高100%%的纯度，这将给你100%%的机会将蛋转化为蜜蜂刷怪蛋。"
 			]
 			hide_dependency_lines: true
 			id: "3E301F3EEC8C763A"
@@ -4645,7 +4645,7 @@
 				""
 				"想将它们放入罐子中展示吗？"
 				""
-				"放置一个&a蜜蜂罐&f,并使用管道或漏斗将笼中的蜜蜂插入罐中."
+				"放置一个&a蜜蜂罐&f，并使用管道或漏斗将笼中的蜜蜂插入罐中。"
 			]
 			hide_dependency_lines: true
 			id: "32FDC5FFA000DAF8"
@@ -4675,7 +4675,7 @@
 		}
 		{
 			dependencies: ["120BDCB70AD352AC"]
-			description: ["这个蜂巢不需要使用&a蜜蜂小食&f,而是需要&a金锭堆&f来吸引蜜蜂."]
+			description: ["这个蜂巢不需要使用&a蜜蜂小食&f，而是需要&a金锭堆&f来吸引蜜蜂。"]
 			hide_dependency_lines: true
 			id: "160BD0185954C891"
 			rewards: [
@@ -4685,7 +4685,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "当放置在&a下界&f时,吸引一只&a金蜜蜂&f"
+			subtitle: "当放置在&a下界&f时，吸引一只&a金蜜蜂&f"
 			tasks: [
 				{
 					id: "4EE84594A8A996AF"
@@ -4777,12 +4777,12 @@
 		{
 			can_repeat: false
 			description: [
-				"此任务由&eAllTheMods Staff&r或&2社区贡献者&r创作,用于AllTheMods模组包."
-				"由于所有&eAllTheMods&r包均根据&e保留所有权利&r许可,未经明确许可,此任务不得用于任何非&eAllTheMods团队&r发布的公共包中."
+				"此任务由&eAllTheMods Staff&r或&2社区贡献者&r创作，用于AllTheMods整合包。"
+				"由于所有&eAllTheMods&r包均根据&e保留所有权利&r许可，未经明确许可，此任务不得用于任何非&eAllTheMods团队&r发布的公共包中。"
 				""
 				""
 				""
-				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+				"此任务被故意隐藏，如果你看到这个，说明你处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -4815,5 +4815,5 @@
 			y: -7.5d
 		}
 	]
-	title: "&d资源蜜蜂 (Productive Bees)&f"
+	title: "&d资源蜜蜂&f"
 }

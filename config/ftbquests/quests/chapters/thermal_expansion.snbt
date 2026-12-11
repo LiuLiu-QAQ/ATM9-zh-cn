@@ -20,7 +20,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["&d热力系列 (Thermal Series)&f是模块化模组集合,为您的Minecraft体验融入魔法与科技交融的丰富内容!"]
+			description: ["&d热力系列&f是模块化模组集合，为您的Minecraft体验融入魔法与科技交融的丰富内容！"]
 			icon: "thermal:upgrade_augment_3"
 			id: "2C50B0E024C3D92E"
 			rewards: [
@@ -50,16 +50,16 @@
 					type: "item"
 				}
 			]
-			title: "欢迎来到&9&d热力系列 (Thermal Series)&f&r!"
+			title: "欢迎来到&9&d热力系列&f&r!"
 			x: -4.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5F385CBA98795C62"]
 			description: [
-				"&a红石熔炉&f使用RF/FE能源而非煤炭熔炼物品."
+				"&a红石熔炉&f使用RF/FE能源而非煤炭熔炼物品。"
 				""
-				"如同&d热力系列 (Thermal Series)&f中所有机器,可通过安装辅助元件提升运作效率."
+				"如同&d热力系列&f中所有机器，可通过安装辅助元件提升运作效率。"
 			]
 			id: "22BC123D486CC3E3"
 			rewards: [
@@ -84,7 +84,7 @@
 		}
 		{
 			dependencies: ["22BC123D486CC3E3"]
-			description: ["&a粉碎机&f能将原矿粉碎成矿粉,并有25%%概率产出额外矿粉."]
+			description: ["&a粉碎机&f能将原矿粉碎成矿粉，并有25%%概率产出额外矿粉。"]
 			id: "55C8DD9A754545BD"
 			rewards: [
 				{
@@ -108,9 +108,9 @@
 		{
 			dependencies: ["55C8DD9A754545BD"]
 			description: [
-				"&a感应炉&f可将材料融合成新型合金."
+				"&a感应炉&f可将材料融合成新型合金。"
 				""
-				"此功能在熔炼&a远古残骸&f制成&a下界合金碎片&f时尤为实用."
+				"此功能在熔炼&a远古残骸&f制成&a下界合金碎片&f时尤为实用。"
 			]
 			id: "452F51995AD0461C"
 			rewards: [
@@ -134,7 +134,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["&d热力系列 (Thermal Series)&f中多种机器的合成均需使用&a机器框架&f."]
+			description: ["&d热力系列&f中多种机器的合成均需使用&a机器框架&f。"]
 			id: "5F385CBA98795C62"
 			rewards: [
 				{
@@ -178,7 +178,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "通过燃烧物品发电!"
+			subtitle: "通过燃烧物品发电！"
 			tasks: [
 				{
 					id: "4BEE939AC38768ED"
@@ -191,7 +191,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["注:可接受&a树油&f、&a杂酚油&f及&a精炼油&f."]
+			description: ["注：可接受&a树油&f、&a杂酚油&f及&a精炼油&f。"]
 			hide_dependency_lines: true
 			id: "7FE2EED58AB791E8"
 			rewards: [
@@ -362,9 +362,9 @@
 		{
 			dependencies: ["2C50B0E024C3D92E"]
 			description: [
-				"适用于所有机器与物品的基础升级元件."
+				"适用于所有机器与物品的基础升级元件。"
 				""
-				"注:机器可安装多个基础升级元件,但仅最高等级生效."
+				"注：机器可安装多个基础升级元件，但仅最高等级生效。"
 			]
 			hide_dependency_lines: true
 			id: "76084BE1BBCF941F"
@@ -396,9 +396,9 @@
 		{
 			dependencies: ["2C50B0E024C3D92E"]
 			description: [
-				"&d热力系列 (Thermal Series)&f设备专用二级升级元件."
+				"&d热力系列&f设备专用二级升级元件。"
 				""
-				"注:机器可安装多个基础升级元件,但仅最高等级生效."
+				"注：机器可安装多个基础升级元件，但仅最高等级生效。"
 			]
 			hide_dependency_lines: true
 			id: "246CD1925FD6761C"
@@ -429,7 +429,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["注:机器可安装多个基础升级元件,但仅最高等级生效."]
+			description: ["注：机器可安装多个基础升级元件，但仅最高等级生效。"]
 			hide_dependency_lines: true
 			id: "034FC4BCCCD7D154"
 			rewards: [
@@ -459,7 +459,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["置于两个水源方块之间时可创造无限水源."]
+			description: ["置于两个水源方块之间时可创造无限水源。"]
 			hide_dependency_lines: true
 			id: "213FFA67A680E534"
 			rewards: [
@@ -488,7 +488,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["此机器可为放置其中的物品充能."]
+			description: ["此机器可为放置其中的物品充能。"]
 			hide_dependency_lines: true
 			id: "5FDEAA78891874FD"
 			rewards: [
@@ -519,9 +519,9 @@
 		{
 			dependencies: ["2C50B0E024C3D92E"]
 			description: [
-				"此机器可生产多种石材."
+				"此机器可生产多种石材。"
 				""
-				"在一侧放置岩浆源方块,另一侧放置水源方块,即可生成圆石.查看配方可见其他可产出的石材类型!"
+				"在一侧放置岩浆源方块，另一侧放置水源方块，即可生成圆石。查看配方可见其他可产出的石材类型！"
 			]
 			hide_dependency_lines: false
 			id: "4EA8BA9753D0DD81"
@@ -554,9 +554,9 @@
 		{
 			dependencies: ["5F385CBA98795C62"]
 			description: [
-				"可将特定方块转化为液体."
+				"可将特定方块转化为液体。"
 				""
-				"用于将圆石、下界岩等转化为岩浆时尤为实用."
+				"用于将圆石、下界岩等转化为岩浆时尤为实用。"
 			]
 			id: "0897F7A3203E45AF"
 			rewards: [
@@ -586,9 +586,9 @@
 		{
 			dependencies: ["5F385CBA98795C62"]
 			description: [
-				"此机器功能类似&a植物盆&f、&a园艺玻璃罩&f等装置."
+				"此机器功能类似&a植物盆&f、&a园艺玻璃罩&f等装置。"
 				""
-				"注入水源并放置种子后,将在机器内部培育作物并自动输出产物."
+				"注入水源并放置种子后，将在机器内部培育作物并自动输出产物。"
 			]
 			id: "648B483B128A32F5"
 			rewards: [
@@ -674,7 +674,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["扩散 &a药水效果&f 到区域."]
+			description: ["扩散 &a药水效果&f 到区域。"]
 			hide_dependency_lines: true
 			id: "66858700C3DDCB9E"
 			rewards: [
@@ -703,7 +703,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["&a可用于&f 为物品充能, &a组件 机器&f, 或用液体填充物品."]
+			description: ["&a可用于&f 为物品充能，&a组件 机器&f，或用液体填充物品。"]
 			id: "74F524F4F0231A78"
 			rewards: [
 				{
@@ -731,7 +731,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["专业提示:你可以用 &9容量&r 附魔这些来增加存储!"]
+			description: ["专业提示：你可以用 &9容量&r 附魔这些来增加存储！"]
 			hide_dependency_lines: true
 			id: "037E566ACC83FE07"
 			rewards: [
@@ -925,7 +925,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "提升&aRF容量&f,并小幅增加&aRF传输&f效率"
+			subtitle: "提升&aRF容量&f，并小幅增加&aRF传输&f效率"
 			tasks: [
 				{
 					id: "7B5C9FA866C0588A"
@@ -986,7 +986,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "增加 &aRF传输&f, 并略微增加容量"
+			subtitle: "增加 &aRF传输&f，并略微增加容量"
 			tasks: [
 				{
 					id: "775A7E11D20688CD"
@@ -1131,7 +1131,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "加快&a处理&f速度,但会降低能效"
+			subtitle: "加快&a处理&f速度，但会降低能效"
 			tasks: [
 				{
 					id: "46E665F97A2BECB6"
@@ -1593,7 +1593,7 @@
 		}
 		{
 			dependencies: ["5F385CBA98795C62"]
-			description: ["这台机器主要用于从花朵中提取染料,或将矿石混合物分离回其成分."]
+			description: ["这台机器主要用于从花朵中提取染料，或将矿石混合物分离回其成分。"]
 			id: "3475E12711B6BB98"
 			rewards: [
 				{
@@ -1620,7 +1620,7 @@
 			description: [
 				"使用模具创建 “压制品“."
 				""
-				"想想板、齿轮等."
+				"想想板、齿轮等。"
 			]
 			hide_dependency_lines: true
 			id: "5963FBEB78A79668"
@@ -1651,9 +1651,9 @@
 		{
 			dependencies: ["5F385CBA98795C62"]
 			description: [
-				"将物品从液体转换为固体,有些需要模具."
+				"将物品从液体转换为固体，有些需要模具。"
 				""
-				"它还可以创建蜜蜂刷怪蛋的配方."
+				"它还可以创建蜜蜂刷怪蛋的配方。"
 			]
 			id: "469443A3BA0C3BEE"
 			rewards: [
@@ -1677,7 +1677,7 @@
 		}
 		{
 			dependencies: ["5F385CBA98795C62"]
-			description: ["可以将液体转换为物品或其他有用的液体."]
+			description: ["可以将液体转换为物品或其他有用的液体。"]
 			hide_dependency_lines: true
 			id: "627D6FDC3D8C42F6"
 			rewards: [
@@ -1707,9 +1707,9 @@
 		{
 			dependencies: ["5F385CBA98795C62"]
 			description: [
-				"工作方式类似 &a焦炉&f, 但简化了."
+				"工作方式类似 &a焦炉&f，但简化了。"
 				""
-				"插入 “燃料“ 如煤,它会生产 &a焦煤&f 和一个副产物."
+				"插入 “燃料“ 如煤，它会生产 &a焦煤&f 和一个副产物。"
 			]
 			hide_dependency_lines: true
 			id: "5ECC93FB8F676E3F"
@@ -1768,7 +1768,7 @@
 		}
 		{
 			dependencies: ["5F385CBA98795C62"]
-			description: ["可以创建 “液体“ 药水,这些可以被装瓶成药水."]
+			description: ["可以创建 “液体“ 药水，这些可以被装瓶成药水。"]
 			hide_dependency_lines: true
 			id: "1BCE8D02CDD13838"
 			rewards: [
@@ -1813,7 +1813,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "全自动合成器!"
+			subtitle: "全自动合成器！"
 			tasks: [
 				{
 					id: "72EC640A6F6C69C1"
@@ -1826,7 +1826,7 @@
 		}
 		{
 			dependencies: ["2C50B0E024C3D92E"]
-			description: ["它更像是一个使用RF/FE的镐."]
+			description: ["它更像是一个使用RF/FE的镐。"]
 			hide_dependency_lines: true
 			id: "5257468DC6C11851"
 			rewards: [
@@ -1876,7 +1876,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "RF动力链锯!"
+			subtitle: "RF动力链锯！"
 			tasks: [
 				{
 					id: "504ABB4FCF4AA14E"
@@ -1918,12 +1918,12 @@
 		{
 			can_repeat: false
 			description: [
-				"此任务由 &eAllTheMods 工作人员&r 或 &2社区贡献者&r 创作,用于 AllTheMods 模组包."
-				"由于所有 &eAllTheMods&r 包都根据 &e保留所有权利&r 授权,此任务不允许在未经 &eAllTheMods 团队&r 发布的任何公共包中使用,除非有明确许可."
+				"此任务由 &eAllTheMods 工作人员&r 或 &2社区贡献者&r 创作，用于 AllTheMods 整合包。"
+				"由于所有 &eAllTheMods&r 包都根据 &e保留所有权利&r 授权，此任务不允许在未经 &eAllTheMods 团队&r 发布的任何公共包中使用，除非有明确许可。"
 				""
 				""
 				""
-				"此任务被故意隐藏,如果你看到这个,说明你处于编辑模式."
+				"此任务被故意隐藏，如果你看到这个，说明你处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -1956,5 +1956,5 @@
 			y: 0.0d
 		}
 	]
-	title: "&d热力系列 (Thermal Series)&f"
+	title: "&d热力系列&f"
 }

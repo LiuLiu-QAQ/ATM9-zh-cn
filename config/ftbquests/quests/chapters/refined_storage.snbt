@@ -10,7 +10,13 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["&9&d精致存储 (Refined Storage)&f&r 是一个提供基于网络的存储系统的大容量存储模组.\\n\\n要开始使用这个模组,你需要制作 &e控制器&r.\\n\\n&a控制器&f 是你的存储网络的'核心'.当提供能量时,它会激活所有连接的 RS 组件.每个网络只能有一个控制器."]
+			description: [
+				"&9&d精致存储&f&r 是一个提供基于网络的存储系统的大容量存储模组。"
+				""
+				"要开始使用这个模组，你需要制作 &e控制器&r。"
+				""
+				"&a控制器&f 是你的存储网络的'核心'.当提供能量时，它会激活所有连接的 RS 组件。每个网络只能有一个控制器。"
+			]
 			id: "01F18150EC923482"
 			rewards: [
 				{
@@ -34,13 +40,13 @@
 					type: "item"
 				}
 			]
-			title: "&d&d精致存储 (Refined Storage)&f"
+			title: "&d&d精致存储&f"
 			x: -6.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["7604D8B3C9FCCFD9"]
-			description: ["&a1k 存储磁盘&f 可以存储 1000 个物品."]
+			description: ["&a1k 存储磁盘&f 可以存储 1000 个物品。"]
 			id: "4101F8275B41C79B"
 			rewards: [
 				{
@@ -63,7 +69,7 @@
 		}
 		{
 			dependencies: ["4101F8275B41C79B"]
-			description: ["&a4k 存储磁盘&f 可以存储 4000 个物品."]
+			description: ["&a4k 存储磁盘&f 可以存储 4000 个物品。"]
 			id: "3FD801D7DE9176FB"
 			rewards: [
 				{
@@ -91,7 +97,7 @@
 		}
 		{
 			dependencies: ["3FD801D7DE9176FB"]
-			description: ["&a16k 存储磁盘&f 可以存储 16000 个物品."]
+			description: ["&a16k 存储磁盘&f 可以存储 16000 个物品。"]
 			id: "03C78165C5CBD9E1"
 			rewards: [
 				{
@@ -119,7 +125,7 @@
 		}
 		{
 			dependencies: ["03C78165C5CBD9E1"]
-			description: ["&a64k 存储磁盘&f 可以存储 64000 个物品."]
+			description: ["&a64k 存储磁盘&f 可以存储 64000 个物品。"]
 			id: "3F8EEE1AD4420702"
 			rewards: [
 				{
@@ -147,7 +153,7 @@
 		}
 		{
 			dependencies: ["123807F4BBE75120"]
-			description: ["&a65536k存储磁盘&f 可以存储 65536000 个物品."]
+			description: ["&a65536k存储磁盘&f 可以存储 65536000 个物品。"]
 			id: "1D2700821045CCF2"
 			rewards: [
 				{
@@ -175,7 +181,7 @@
 		}
 		{
 			dependencies: ["7DD638E4111D66E7"]
-			description: ["&a256k 存储磁盘&f 可以存储 256000 个物品."]
+			description: ["&a256k 存储磁盘&f 可以存储 256000 个物品。"]
 			id: "4C1F13F5A0E273EF"
 			rewards: [
 				{
@@ -198,7 +204,7 @@
 		}
 		{
 			dependencies: ["4C1F13F5A0E273EF"]
-			description: ["&a1024k 存储磁盘&f 可以存储 1024000 个物品."]
+			description: ["&a1024k 存储磁盘&f 可以存储 1024000 个物品。"]
 			id: "7C94F6AE2A793858"
 			rewards: [
 				{
@@ -221,7 +227,7 @@
 		}
 		{
 			dependencies: ["7C94F6AE2A793858"]
-			description: ["&a4096k 存储磁盘&f 可存储 4096000 个物品."]
+			description: ["&a4096k 存储磁盘&f 可存储 4096000 个物品。"]
 			id: "52ACADDFCB0E22AB"
 			rewards: [
 				{
@@ -249,7 +255,7 @@
 		}
 		{
 			dependencies: ["52ACADDFCB0E22AB"]
-			description: ["&a16384k 存储磁盘&f 可以存储 16384000 个物品."]
+			description: ["&a16384k 存储磁盘&f 可以存储 16384000 个物品。"]
 			id: "123807F4BBE75120"
 			rewards: [
 				{
@@ -277,7 +283,7 @@
 		}
 		{
 			dependencies: ["1D2700821045CCF2"]
-			description: ["&a262m存储磁盘&f 可以存储...嗯... 262m 个物品."]
+			description: ["&a262m存储磁盘&f 可以存储...嗯... 262m 个物品。"]
 			id: "4966162FBA933453"
 			rewards: [
 				{
@@ -310,7 +316,11 @@
 		}
 		{
 			dependencies: ["4966162FBA933453"]
-			description: ["你不会相信这个.\\n\\n&a1048m存储磁盘&f 可以存储 1048m 个物品."]
+			description: [
+				"你不会相信这个。"
+				""
+				"&a1048m存储磁盘&f 可以存储 1048m 个物品。"
+			]
 			id: "718A2040D868E09F"
 			rewards: [
 				{
@@ -342,7 +352,11 @@
 				"3F8EEE1AD4420702"
 			]
 			dependency_requirement: "one_completed"
-			description: ["它就像普通的那个,但更高级.\\n\\n这些用于容纳更大的 &a磁盘驱动器&f."]
+			description: [
+				"它就像普通的那个，但更高级。"
+				""
+				"这些用于容纳更大的 &a磁盘驱动器&f。"
+			]
 			id: "7DD638E4111D66E7"
 			rewards: [
 				{
@@ -366,7 +380,11 @@
 		}
 		{
 			dependencies: ["65C8A43FEDBA3835"]
-			description: ["&9合成器&r用于存储合成配方,让网络知晓如何合成物品.将配方放入合成器后,即可通过网格'申请'物品合成.操作方式:按住CTRL+Shift点击已存储配方的物品,即可打开合成界面.\\n\\n此方块也可朝向机器放置以使用&e&a样板处理&f&r功能.例如将合成器对准熔炉时,可放入需要熔炉参与的配方(如冶炼原始处理器).只要合成器接入系统且熔炉连接了进口器,即可申请获取冶炼后的处理器版本!"]
+			description: [
+				"&9合成器&r用于存储合成配方，让网络知晓如何合成物品。将配方放入合成器后，即可通过网格'申请'物品合成。操作方式：按住CTRL+Shift点击已存储配方的物品，即可打开合成界面。"
+				""
+				"此方块也可朝向机器放置以使用&e&a样板处理&f&r功能。例如将合成器对准熔炉时，可放入需要熔炉参与的配方(如冶炼原始处理器).只要合成器接入系统且熔炉连接了进口器，即可申请获取冶炼后的处理器版本！"
+			]
 			id: "44881E39AB1D62AA"
 			min_width: 300
 			rewards: [
@@ -384,7 +402,7 @@
 				}
 			]
 			size: 1.25d
-			subtitle: "自动化合成!"
+			subtitle: "自动化合成！"
 			tasks: [
 				{
 					id: "202A7EA0318662C5"
@@ -398,7 +416,7 @@
 		}
 		{
 			dependencies: ["44881E39AB1D62AA"]
-			description: ["升级版合成器,可存储更多配方并提升合成速度."]
+			description: ["升级版合成器，可存储更多配方并提升合成速度。"]
 			hide_until_deps_visible: true
 			id: "45FF08E4DB6F7F0E"
 			rewards: [
@@ -427,7 +445,7 @@
 		}
 		{
 			dependencies: ["45FF08E4DB6F7F0E"]
-			description: ["升级版合成器,可存储更多配方并提升合成速度."]
+			description: ["升级版合成器，可存储更多配方并提升合成速度。"]
 			hide_until_deps_visible: true
 			id: "4A198E875A6B0A64"
 			rewards: [
@@ -456,7 +474,7 @@
 		}
 		{
 			dependencies: ["4A198E875A6B0A64"]
-			description: ["升级版合成器,可存储更多配方并提升合成速度."]
+			description: ["升级版合成器，可存储更多配方并提升合成速度。"]
 			hide_until_deps_visible: true
 			id: "189018F641FBB44E"
 			rewards: [
@@ -485,7 +503,7 @@
 		}
 		{
 			dependencies: ["189018F641FBB44E"]
-			description: ["升级版合成器,可存储更多配方并提升合成速度."]
+			description: ["升级版合成器，可存储更多配方并提升合成速度。"]
 			hide_until_deps_visible: true
 			id: "24BD32102AFA1691"
 			rewards: [
@@ -514,7 +532,11 @@
 		}
 		{
 			dependencies: ["01F18150EC923482"]
-			description: ["&9线缆&r用于将方块和物品接入系统.\\n\\n初期可通过相邻放置方块实现连接,但线缆能扩展连接范围!这是任何&d精致存储 (Refined Storage)&f网络的必备组件."]
+			description: [
+				"&9线缆&r用于将方块和物品接入系统。"
+				""
+				"初期可通过相邻放置方块实现连接，但线缆能扩展连接范围！这是任何&d精致存储&f网络的必备组件。"
+			]
 			id: "6904EC449FBEE387"
 			rewards: [
 				{
@@ -546,7 +568,15 @@
 		}
 		{
 			dependencies: ["6904EC449FBEE387"]
-			description: ["&9进口器&r用于从连接的方块中提取物品.\\n\\n例如可将其用于熔炉,将成品吸入系统.\\n\\n务必安装&e速度&r或&e堆叠&r升级组件!\\n\\n还可设置物品提取过滤规则.需要更多过滤槽位？请升级!"]
+			description: [
+				"&9进口器&r用于从连接的方块中提取物品。"
+				""
+				"例如可将其用于熔炉，将成品吸入系统。"
+				""
+				"务必安装&e速度&r或&e堆叠&r升级组件！"
+				""
+				"还可设置物品提取过滤规则。需要更多过滤槽位？请升级！"
+			]
 			hide_until_deps_visible: true
 			id: "532229D285CA4858"
 			rewards: [
@@ -571,7 +601,11 @@
 		}
 		{
 			dependencies: ["6904EC449FBEE387"]
-			description: ["此接口将自动破坏其附着的方块.\\n\\n可设置为白名单模式,适用于自动化流程(如在机械动力 (Create)中制作机壳)."]
+			description: [
+				"此接口将自动破坏其附着的方块。"
+				""
+				"可设置为白名单模式，适用于自动化流程(如在机械动力中制作机壳)."
+			]
 			hide_until_deps_visible: true
 			id: "6092490EC9008A05"
 			rewards: [
@@ -596,7 +630,11 @@
 		}
 		{
 			dependencies: ["6904EC449FBEE387"]
-			description: ["此接口会朝其指向方向放置预设方块.\\n\\n可通过界面指定方块类型,实现自动化建造!"]
+			description: [
+				"此接口会朝其指向方向放置预设方块。"
+				""
+				"可通过界面指定方块类型，实现自动化建造！"
+			]
 			hide_until_deps_visible: true
 			id: "2CFEE04BA574921E"
 			rewards: [
@@ -621,7 +659,13 @@
 		}
 		{
 			dependencies: ["6904EC449FBEE387"]
-			description: ["&9出口器&r用于将物品从网络存储推入目标方块.\\n\\n可用于向熔炉输送矿石/燃料,或将材料输入指定箱子等.\\n\\n可设置物品推送过滤规则.需要更多过滤槽位？请升级!"]
+			description: [
+				"&9出口器&r用于将物品从网络存储推入目标方块。"
+				""
+				"可用于向熔炉输送矿石/燃料，或将材料输入指定箱子等。"
+				""
+				"可设置物品推送过滤规则。需要更多过滤槽位？请升级！"
+			]
 			hide_until_deps_visible: true
 			id: "4CD83943865018EA"
 			rewards: [
@@ -690,7 +734,7 @@
 		}
 		{
 			dependencies: ["6092490EC9008A05"]
-			description: ["配备18个过滤槽位,工作效率提升2倍."]
+			description: ["配备18个过滤槽位，工作效率提升2倍。"]
 			id: "6D81DF90E9C2C049"
 			rewards: [
 				{
@@ -713,7 +757,7 @@
 		}
 		{
 			dependencies: ["6D81DF90E9C2C049"]
-			description: ["配备36个过滤槽位,工作效率提升6倍."]
+			description: ["配备36个过滤槽位，工作效率提升6倍。"]
 			id: "0D4FE97640F2CA60"
 			rewards: [
 				{
@@ -736,7 +780,7 @@
 		}
 		{
 			dependencies: ["2CFEE04BA574921E"]
-			description: ["拥有2个合成槽."]
+			description: ["拥有2个合成槽。"]
 			id: "6DB06E3984D0CF97"
 			rewards: [
 				{
@@ -759,7 +803,7 @@
 		}
 		{
 			dependencies: ["6DB06E3984D0CF97"]
-			description: ["拥有4个合成槽."]
+			description: ["拥有4个合成槽。"]
 			id: "1F55A483008F74FE"
 			rewards: [
 				{
@@ -782,7 +826,7 @@
 		}
 		{
 			dependencies: ["4CD83943865018EA"]
-			description: ["比普通输出器多9个过滤槽,速度快2倍."]
+			description: ["比普通输出器多9个过滤槽，速度快2倍。"]
 			id: "6973A5923AF7BF05"
 			rewards: [
 				{
@@ -805,7 +849,7 @@
 		}
 		{
 			dependencies: ["6973A5923AF7BF05"]
-			description: ["比普通输出器多27个过滤槽,速度快6倍.并且集成了堆叠升级."]
+			description: ["比普通输出器多27个过滤槽，速度快6倍。并且集成了堆叠升级。"]
 			id: "5BB7648DC10E1E08"
 			rewards: [
 				{
@@ -828,7 +872,7 @@
 		}
 		{
 			dependencies: ["7604D8B3C9FCCFD9"]
-			description: ["&a64k 流体存储元件&f用于合成&a64k 流体存储磁盘&f."]
+			description: ["&a64k 流体存储元件&f用于合成&a64k 流体存储磁盘&f。"]
 			id: "4B81E84CAE814BA9"
 			rewards: [
 				{
@@ -851,7 +895,7 @@
 		}
 		{
 			dependencies: ["4B81E84CAE814BA9"]
-			description: ["&a256k 流体存储元件&f用于合成&a256k 流体存储磁盘&f."]
+			description: ["&a256k 流体存储元件&f用于合成&a256k 流体存储磁盘&f。"]
 			id: "39C8E1705EF1CD31"
 			rewards: [
 				{
@@ -874,7 +918,7 @@
 		}
 		{
 			dependencies: ["39C8E1705EF1CD31"]
-			description: ["&a1024k 流体存储元件&f用于合成&a1024k 流体存储磁盘&f."]
+			description: ["&a1024k 流体存储元件&f用于合成&a1024k 流体存储磁盘&f。"]
 			id: "60244F26B9ABED49"
 			rewards: [
 				{
@@ -897,7 +941,7 @@
 		}
 		{
 			dependencies: ["60244F26B9ABED49"]
-			description: ["&a4096k 流体存储元件&f用于合成&a4096k 流体存储磁盘&f."]
+			description: ["&a4096k 流体存储元件&f用于合成&a4096k 流体存储磁盘&f。"]
 			id: "3751015CD5C84134"
 			rewards: [
 				{
@@ -920,7 +964,7 @@
 		}
 		{
 			dependencies: ["7DD638E4111D66E7"]
-			description: ["&a16384k 流体存储元件&f用于合成&a16384k 流体存储磁盘&f."]
+			description: ["&a16384k 流体存储元件&f用于合成&a16384k 流体存储磁盘&f。"]
 			id: "53CA0D6B4D5A17D5"
 			rewards: [
 				{
@@ -943,7 +987,7 @@
 		}
 		{
 			dependencies: ["53CA0D6B4D5A17D5"]
-			description: ["&a65536k流体存储元件&f用于合成&a65536k流体存储磁盘&f."]
+			description: ["&a65536k流体存储元件&f用于合成&a65536k流体存储磁盘&f。"]
 			id: "64D6C395B6304F40"
 			rewards: [
 				{
@@ -966,7 +1010,7 @@
 		}
 		{
 			dependencies: ["64D6C395B6304F40"]
-			description: ["&a262m流体存储元件&f用于合成&a262m流体存储磁盘&f."]
+			description: ["&a262m流体存储元件&f用于合成&a262m流体存储磁盘&f。"]
 			id: "17920C436DDBBD07"
 			rewards: [
 				{
@@ -994,7 +1038,7 @@
 		}
 		{
 			dependencies: ["17920C436DDBBD07"]
-			description: ["&a1048m流体存储元件&f用于合成&a1048m流体存储磁盘&f."]
+			description: ["&a1048m流体存储元件&f用于合成&a1048m流体存储磁盘&f。"]
 			id: "49772923B8AF0F1F"
 			rewards: [
 				{
@@ -1023,7 +1067,15 @@
 		}
 		{
 			dependencies: ["6904EC449FBEE387"]
-			description: ["这种电缆接口可能是你在&d精致存储 (Refined Storage)&f之旅中能制作的最重要物品.\\n\\n这种电缆接口将外部存储连接到你的&d精致存储 (Refined Storage)&f网络.它基本上让RS查看存储容器,使你能在网格中访问它!\\n\\n这适用于许多东西,包括但不限于:箱子、桶、抽屉、&a抽屉控制器&f,以及更多!\\n\\n如果你无法制作驱动器并且到处是箱子,这是创建存储网络的最佳选择!"]
+			description: [
+				"这种电缆接口可能是你在&d精致存储&f之旅中能制作的最重要物品。"
+				""
+				"这种电缆接口将外部存储连接到你的&d精致存储&f网络。它基本上让RS查看存储容器，使你能在网格中访问它！"
+				""
+				"这适用于许多东西，包括但不限于：箱子、桶、抽屉、&a抽屉控制器&f，以及更多！"
+				""
+				"如果你无法制作驱动器并且到处是箱子，这是创建存储网络的最佳选择！"
+			]
 			hide_until_deps_visible: true
 			id: "253657BE5D9D9162"
 			min_width: 300
@@ -1048,7 +1100,13 @@
 		}
 		{
 			dependencies: ["01F18150EC923482"]
-			description: ["&9&a权限管理器&f&r允许你授予网络内用户的访问权限和权限.\\n\\n当放置在系统中时,你需要为每个你想配置权限的玩家创建一张&9&a安全卡&f&r.当没有卡片时,每个人都有所有权限.\\n\\n要限制所有未配置玩家的权限和访问,配置一张未绑定到玩家的卡片并将其放入管理器.放置&a权限管理器&f的人将始终有权访问它."]
+			description: [
+				"&9&a权限管理器&f&r允许你授予网络内用户的访问权限和权限。"
+				""
+				"当放置在系统中时，你需要为每个你想配置权限的玩家创建一张&9&a安全卡&f&r。当没有卡片时，每个人都有所有权限。"
+				""
+				"要限制所有未配置玩家的权限和访问，配置一张未绑定到玩家的卡片并将其放入管理器。放置&a权限管理器&f的人将始终有权访问它。"
+			]
 			id: "3B84215240D9F2CB"
 			min_width: 300
 			optional: true
@@ -1069,7 +1127,7 @@
 					type: "random"
 				}
 			]
-			subtitle: "保护你的网格!"
+			subtitle: "保护你的网格！"
 			tasks: [
 				{
 					id: "20F3020C07C9D22B"
@@ -1083,7 +1141,11 @@
 		}
 		{
 			dependencies: ["12A43F82FC67A289"]
-			description: ["太好了!我们可以虚拟存储物品,但如何查看网络上的内容？\\n\\n要访问系统,你需要创建一个&9网格&r.网格是库存中物品的最基本'显示'形式."]
+			description: [
+				"太好了！我们可以虚拟存储物品，但如何查看网络上的内容？"
+				""
+				"要访问系统，你需要创建一个&9网格&r。网格是物品栏中物品的最基本'显示'形式。"
+			]
 			id: "43E8912CB307E421"
 			rewards: [
 				{
@@ -1112,7 +1174,11 @@
 		}
 		{
 			dependencies: ["43E8912CB307E421"]
-			description: ["这让你访问存储,但带有工作台!\\n\\n说实话,没人只用普通网格."]
+			description: [
+				"这让你访问存储，但带有工作台！"
+				""
+				"说实话，没人只用普通网格。"
+			]
 			id: "0F00BBDF3618B3BA"
 			rewards: [
 				{
@@ -1140,7 +1206,15 @@
 		}
 		{
 			dependencies: ["59F5ED931FD70C55"]
-			description: ["该终端可将合成配方刻录至样板中.\\n\\n创建样板配方的最简方式:通过JEI查看物品配方,点击配方界面右下角'+'按钮,该配方即会自动填入合成网格.\\n\\n右侧顶部槽位用于存放空白样板.放入空白样板后,点击下方箭头按钮即可将配方刻录至样板.\\n\\n随后将刻录完成的样板放入合成器即可!"]
+			description: [
+				"该终端可将合成配方刻录至样板中。"
+				""
+				"创建样板配方的最简方式：通过JEI查看物品配方，点击配方界面右下角'+'按钮，该配方即会自动填入合成网格。"
+				""
+				"右侧顶部槽位用于存放空白样板。放入空白样板后，点击下方箭头按钮即可将配方刻录至样板。"
+				""
+				"随后将刻录完成的样板放入合成器即可！"
+			]
 			hide_until_deps_visible: true
 			id: "65C8A43FEDBA3835"
 			min_width: 300
@@ -1165,7 +1239,11 @@
 		}
 		{
 			dependencies: ["43E8912CB307E421"]
-			description: ["计划存储流体？你需要&9&a流体终端&f&r来查看流体磁盘中的存储内容.\\n\\n专业技巧:若要存储&d通用机械 (Mekanism)&f中的气体,可尝试先用&a回旋式气液转换机&f将其转化为液体."]
+			description: [
+				"计划存储流体？你需要&9&a流体终端&f&r来查看流体磁盘中的存储内容。"
+				""
+				"专业技巧：若要存储&d通用机械&f中的气体，可尝试先用&a回旋式气液转换机&f将其转化为液体。"
+			]
 			id: "51E9D03CD755A607"
 			rewards: [
 				{
@@ -1193,7 +1271,7 @@
 		}
 		{
 			dependencies: ["6B04FC81351CD1AB"]
-			description: ["使你能无线访问存储系统."]
+			description: ["使你能无线访问存储系统。"]
 			id: "15ECBC8E174FA39B"
 			rewards: [
 				{
@@ -1221,7 +1299,7 @@
 		}
 		{
 			dependencies: ["6B04FC81351CD1AB"]
-			description: ["使你能无线访问流体存储系统."]
+			description: ["使你能无线访问流体存储系统。"]
 			id: "7FA85713C86166DA"
 			rewards: [
 				{
@@ -1249,7 +1327,7 @@
 		}
 		{
 			dependencies: ["6B04FC81351CD1AB"]
-			description: ["提供带内置工作台的无线存储访问功能."]
+			description: ["提供带内置工作台的无线存储访问功能。"]
 			id: "744842B2AED28344"
 			rewards: [
 				{
@@ -1277,7 +1355,7 @@
 		}
 		{
 			dependencies: ["43E8912CB307E421"]
-			description: ["&a便携式终端&f是独立于网络的移动存储设备,可在未接入网络时直接操作存储磁盘."]
+			description: ["&a便携式终端&f是独立于网络的移动存储设备，可在未接入网络时直接操作存储磁盘。"]
 			hide_dependency_lines: false
 			hide_until_deps_visible: false
 			id: "66D85424EC74EDCC"
@@ -1308,7 +1386,11 @@
 		}
 		{
 			dependencies: ["01F18150EC923482"]
-			description: ["存储物品需先创建存储磁盘,并将其置于&a&a磁盘驱动器&f&r中.可通过毗邻控制器放置或使用管道接入网络.\\n\\n磁盘驱动器提供8个存储盘位."]
+			description: [
+				"存储物品需先创建存储磁盘，并将其置于&a&a磁盘驱动器&f&r中。可通过毗邻控制器放置或使用管道接入网络。"
+				""
+				"磁盘驱动器提供8个存储盘位。"
+			]
 			id: "12A43F82FC67A289"
 			rewards: [
 				{
@@ -1324,7 +1406,7 @@
 			]
 			shape: "rsquare"
 			size: 1.25d
-			subtitle: "软盘时间!"
+			subtitle: "软盘时间！"
 			tasks: [
 				{
 					id: "3724447C3E0F9942"
@@ -1338,7 +1420,7 @@
 		}
 		{
 			dependencies: ["12A43F82FC67A289"]
-			description: ["可将物品/流体从一个存储磁盘转移至其他网络的磁盘中."]
+			description: ["可将物品/流体从一个存储磁盘转移至其他网络的磁盘中。"]
 			hide_until_deps_visible: true
 			id: "4844DEF57A2287B4"
 			rewards: [
@@ -1362,7 +1444,7 @@
 		}
 		{
 			dependencies: ["43E8912CB307E421"]
-			description: ["&9样板&r是自动合成的核心要素,其存储的配方可指引RS网络如何合成物品."]
+			description: ["&9样板&r是自动合成的核心要素，其存储的配方可指引RS网络如何合成物品。"]
 			id: "59F5ED931FD70C55"
 			rewards: [
 				{
@@ -1386,13 +1468,13 @@
 					type: "item"
 				}
 			]
-			title: "自动合成!"
+			title: "自动合成！"
 			x: 2.0d
 			y: -4.449999999999999d
 		}
 		{
 			dependencies: ["6904EC449FBEE387"]
-			description: ["接入系统后,该方块将实时显示网络中指定物品的数量."]
+			description: ["接入系统后，该方块将实时显示网络中指定物品的数量。"]
 			hide_until_deps_visible: true
 			id: "64E85274D24FE394"
 			optional: true
@@ -1423,7 +1505,11 @@
 		{
 			dependencies: ["43E8912CB307E421"]
 			dependency_requirement: "one_started"
-			description: ["若要无线访问&d精致存储 (Refined Storage)&f网络,需先制作&9无线信号发射器&r.\\n\\n可将其接入系统任意位置,这是使用无线终端的前提."]
+			description: [
+				"若要无线访问&d精致存储&f网络，需先制作&9无线信号发射器&r。"
+				""
+				"可将其接入系统任意位置，这是使用无线终端的前提。"
+			]
 			hide_dependency_lines: false
 			id: "6B04FC81351CD1AB"
 			rewards: [
@@ -1494,7 +1580,13 @@
 		}
 		{
 			dependencies: ["2E2811D1A0F2A492"]
-			description: ["'我需要更大范围!!!'\\n\\n将此装置接入无线发射器,即可无限范围访问您的网络存储.\\n\\n但该效果无法跨维度生效....."]
+			description: [
+				"'我需要更大范围!!!'"
+				""
+				"将此装置接入无线发射器，即可无限范围访问您的网络存储。"
+				""
+				"但该效果无法跨维度生效....."
+			]
 			id: "3E0D29502690E02F"
 			rewards: [
 				{
@@ -1523,7 +1615,11 @@
 		{
 			dependencies: ["12A43F82FC67A289"]
 			dependency_requirement: "one_started"
-			description: ["现在开始制作&d精致存储 (Refined Storage)&f的'硬盘'.我们需要将&9&a磁盘外壳&f&r与&a存储部件&r组合成&d存储磁盘&f.只需制作所需尺寸的部件,再与外壳组合即可生成磁盘.\\n\\n&a存储&f磁盘放入&a磁盘驱动器&f后可虚拟存储物品,必须置于驱动器内使用.&a存储&f磁盘掉落时不会消失."]
+			description: [
+				"现在开始制作&d精致存储&f的'硬盘'.我们需要将&9&a磁盘外壳&f&r与&a存储部件&r组合成&d存储磁盘&f。只需制作所需尺寸的部件，再与外壳组合即可生成磁盘。"
+				""
+				"&a存储&f磁盘放入&a磁盘驱动器&f后可虚拟存储物品，必须置于驱动器内使用。&a存储&f磁盘掉落时不会消失。"
+			]
 			hide_until_deps_visible: true
 			id: "7604D8B3C9FCCFD9"
 			min_width: 300
@@ -1553,7 +1649,17 @@
 		}
 		{
 			dependencies: ["01F18150EC923482"]
-			description: ["由于&a控制器&f的限制,你可能最终希望将不同系统连接到主枢纽,而无需无数电缆连接它们.\\n\\n这是通过使用&e&a网络变送器&f&r和&e接收器&r来实现的.\\n\\n&9变送器&r应连接到你的主系统,无论你的&a控制器&f在哪里.\\n\\n&9接收器&r应放置在你希望外部网络存在的地方.例如,这可以是你的基地的独立部分,如养蜂场、怪物农场等.\\n\\n要将接收器连接到你的主网络,你需要使用一个&e&a网卡&f&r.要绑定&a网卡&f,右键点击&a网络接收器&f,然后将&a网卡&f放入连接到主系统的&a网络变送器&f中."]
+			description: [
+				"由于&a控制器&f的限制，你可能最终希望将不同系统连接到主枢纽，而无需无数电缆连接它们。"
+				""
+				"这是通过使用&e&a网络变送器&f&r和&e接收器&r来实现的。"
+				""
+				"&9变送器&r应连接到你的主系统，无论你的&a控制器&f在哪里。"
+				""
+				"&9接收器&r应放置在你希望外部网络存在的地方。例如，这可以是你的基地的独立部分，如养蜂场、怪物农场等。"
+				""
+				"要将接收器连接到你的主网络，你需要使用一个&e&a网卡&f&r。要绑定&a网卡&f，右键点击&a网络接收器&f，然后将&a网卡&f放入连接到主系统的&a网络变送器&f中。"
+			]
 			id: "3E890BABC4C41370"
 			min_width: 300
 			rewards: [
@@ -1573,7 +1679,7 @@
 					type: "random"
 				}
 			]
-			subtitle: "无线连接网络!"
+			subtitle: "无线连接网络！"
 			tasks: [
 				{
 					id: "2E028480454ECBB5"
@@ -1596,7 +1702,15 @@
 				"4101F8275B41C79B"
 			]
 			dependency_requirement: "one_completed"
-			description: ["不喜欢在驱动器中存储物品？\\n\\n你可以创建存储&9块&r来代替,只需将块放置在你的系统中的某个位置.\\n\\n无论什么物品进入块中,都会存储在里面,当你破坏它时也会保留.\\n\\n如果你想取消制作它,可以在潜行时&a右击&f它."]
+			description: [
+				"不喜欢在驱动器中存储物品？"
+				""
+				"你可以创建存储&9块&r来代替，只需将块放置在你的系统中的某个位置。"
+				""
+				"无论什么物品进入块中，都会存储在里面，当你破坏它时也会保留。"
+				""
+				"如果你想取消制作它，可以在潜行时&a右键点击&f它。"
+			]
 			id: "62625CAF6649AB53"
 			optional: true
 			rewards: [
@@ -1635,7 +1749,11 @@
 		}
 		{
 			dependencies: ["6092490EC9008A05"]
-			description: ["这些升级为你的破坏器添加附魔.\\n\\n想知道为什么使用这个？想象一下,让建造者或采石场将精准采集的矿石泵入你的系统.你可以让构造器放置这些矿石,然后用带有时运附魔的破坏器破坏它们,以获得更多原矿."]
+			description: [
+				"这些升级为你的破坏器添加附魔。"
+				""
+				"想知道为什么使用这个？想象一下，让建造者或采石场将精准采集的矿石泵入你的系统。你可以让构造器放置这些矿石，然后用带有时运附魔的破坏器破坏它们，以获得更多原矿。"
+			]
 			hide_dependency_lines: false
 			id: "787415570026FFAA"
 			min_width: 300
@@ -1667,7 +1785,11 @@
 		{
 			dependencies: ["6904EC449FBEE387"]
 			dependency_requirement: "one_completed"
-			description: ["&9&a风驰&f等级&r正如其名.它将提高界面/块的工作速度.需要进口器更快拉取？想让你的合成器工作更快？这就是这个升级!\\n\\n&e堆叠升级&r通过一次传输一组物品而不是一个来提高传输速度.与&a风驰&f等级结合使用!"]
+			description: [
+				"&9&a风驰&f等级&r正如其名。它将提高界面/块的工作速度。需要进口器更快拉取？想让你的合成器工作更快？这就是这个升级！"
+				""
+				"&e堆叠升级&r通过一次传输一组物品而不是一个来提高传输速度。与&a风驰&f等级结合使用！"
+			]
 			hide_until_deps_visible: true
 			id: "2B27E4E04A628C60"
 			rewards: [
@@ -1695,13 +1817,13 @@
 					type: "item"
 				}
 			]
-			title: "加速一切!"
+			title: "加速一切！"
 			x: -7.5d
 			y: -5.0d
 		}
 		{
 			dependencies: ["6904EC449FBEE387"]
-			description: ["&9过滤器&r是用于网格中指定哪些物品或流体可见的物品."]
+			description: ["&9过滤器&r是用于网格中指定哪些物品或流体可见的物品。"]
 			hide_until_deps_visible: true
 			id: "35EC08D610382860"
 			optional: true
@@ -1725,7 +1847,11 @@
 		}
 		{
 			dependencies: ["6B04FC81351CD1AB"]
-			description: ["要增加你的无线连接到系统的范围,你需要制作&9范围升级&r.\\n\\n无线变送器最多只能容纳4个.这里免费赠送一个."]
+			description: [
+				"要增加你的无线连接到系统的范围，你需要制作&9范围升级&r。"
+				""
+				"无线变送器最多只能容纳4个。这里免费赠送一个。"
+			]
 			hide_until_deps_visible: true
 			id: "2E2811D1A0F2A492"
 			rewards: [
@@ -1755,7 +1881,11 @@
 		}
 		{
 			dependencies: ["3E0D29502690E02F"]
-			description: ["但这个可以!\\n\\n使您的RS系统支持跨维度无线访问."]
+			description: [
+				"但这个可以！"
+				""
+				"使您的RS系统支持跨维度无线访问。"
+			]
 			id: "3EE9958D84A1252C"
 			rewards: [
 				{
@@ -1784,9 +1914,13 @@
 		{
 			dependencies: ["6904EC449FBEE387"]
 			description: [
-				"&9调控升级组件&r可让你在方块或机器内维持特定数量的物品.典型应用示例:告知网络你需要熔炉内始终保持64个煤炭.将该升级组件放入连接熔炉的导出器中并设置为64,系统就会持续为熔炉补充燃料!\\n\\n"
-				"若需要合成物品怎么办？&9合成升级组件&r正是为此设计.当合成器内已学习配方时,在接口添加此升级组件即可在物品耗尽时自动合成.\\n\\n"
-				"延续先前示例:假设我们运行着神秘农业 (Mystical Agriculture)农场并拥有&a煤炭原质&f.将煤炭配方存入系统连接的合成器后,在燃料导出器中安装此升级组件.当系统煤炭耗尽时,合成升级组件会驱动系统自动补货!"
+				"&9调控升级组件&r可让你在方块或机器内维持特定数量的物品。典型应用示例：告知网络你需要熔炉内始终保持64个煤炭。将该升级组件放入连接熔炉的导出器中并设置为64,系统就会持续为熔炉补充燃料！"
+				""
+				""
+				"若需要合成物品怎么办？&9合成升级组件&r正是为此设计。当合成器内已学习配方时，在接口添加此升级组件即可在物品耗尽时自动合成。"
+				""
+				""
+				"延续先前示例：假设我们运行着神秘农业农场并拥有&a煤炭原质&f。将煤炭配方存入系统连接的合成器后，在燃料导出器中安装此升级组件。当系统煤炭耗尽时，合成升级组件会驱动系统自动补货！"
 			]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
@@ -1827,7 +1961,11 @@
 		}
 		{
 			dependencies: ["65C8A43FEDBA3835"]
-			description: ["&9合成监控器&r接入系统后可查看当前合成队列中的物品.\\n\\n当合成进程卡顿或出错时,可用此工具取消任务."]
+			description: [
+				"&9合成监控器&r接入系统后可查看当前合成队列中的物品。"
+				""
+				"当合成进程卡顿或出错时，可用此工具取消任务。"
+			]
 			id: "7044EAB5EDF32BBC"
 			rewards: [
 				{
@@ -1855,7 +1993,13 @@
 		}
 		{
 			dependencies: ["01F18150EC923482"]
-			description: ["扳手具有两大功能:\\n-> 旋转方块 \\n-> 拆除&d精致存储 (Refined Storage)&f的覆盖板.\\n\\n使用时按住潜行键+&a右击&f即可."]
+			description: [
+				"扳手具有两大功能："
+				"-> 旋转方块 "
+				"-> 拆除&d精致存储&f的覆盖板。"
+				""
+				"使用时按住潜行键+&a右键点击&f即可。"
+			]
 			id: "1187F9D4F4E0D254"
 			subtitle: "你让我转圈圈"
 			tasks: [
@@ -1872,12 +2016,12 @@
 		{
 			can_repeat: false
 			description: [
-				"本任务由&eAllTheMods官方团队&r或&2社区贡献者&r创作,适用于AllTheMods整合包."
-				"因所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经&eAllTheMods团队&r明确授权,不得在任何公开整合包中使用此任务."
+				"本任务由&eAllTheMods官方团队&r或&2社区贡献者&r创作，适用于AllTheMods整合包。"
+				"因所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可，未经&eAllTheMods团队&r明确授权，不得在任何公开整合包中使用此任务。"
 				""
 				""
 				""
-				"此任务默认隐藏,若你看到本提示,说明正处于编辑模式."
+				"此任务默认隐藏，若你看到本提示，说明正处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -1910,5 +2054,5 @@
 			y: -2.5d
 		}
 	]
-	title: "&d精致存储 (Refined Storage)&f"
+	title: "&d精致存储&f"
 }

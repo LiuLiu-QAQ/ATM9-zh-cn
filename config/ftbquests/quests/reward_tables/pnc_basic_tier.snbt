@@ -199,6 +199,6 @@
 			weight: 1.5f
 		}
 	]
-	title: "气动工艺 (PneumaticCraft):基础层级"
+	title: "气动工艺：基础层级"
 	use_title: true
 }

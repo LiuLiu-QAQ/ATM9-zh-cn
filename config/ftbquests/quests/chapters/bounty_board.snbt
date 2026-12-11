@@ -46,7 +46,7 @@
 					value: 5L
 				}
 			]
-			title: "&l&9主世界悬赏:&r&e僵尸"
+			title: "&l&9主世界悬赏：&r&e僵尸"
 			x: -4.0d
 			y: -0.5d
 		}
@@ -179,7 +179,7 @@
 					value: 5L
 				}
 			]
-			title: "&l&9主世界悬赏:&r&e骷髅"
+			title: "&l&9主世界悬赏：&r&e骷髅"
 			x: -2.0d
 			y: -0.5d
 		}
@@ -312,7 +312,7 @@
 					value: 5L
 				}
 			]
-			title: "&l&9主世界悬赏:&r&e苦力怕"
+			title: "&l&9主世界悬赏：&r&e苦力怕"
 			x: 0.0d
 			y: -0.5d
 		}
@@ -421,9 +421,9 @@
 		}
 		{
 			description: [
-				"此处收录击杀敌人可获得的所有奖励."
+				"此处收录击杀敌人可获得的所有奖励。"
 				""
-				"本页面内容持续更新中!"
+				"本页面内容持续更新中！"
 			]
 			id: "41C0948CD9D50322"
 			rewards: [
@@ -554,7 +554,7 @@
 				}
 			]
 			size: 1.5d
-			subtitle: "这还不是我的最终形态."
+			subtitle: "这还不是我的最终形态。"
 			tasks: [
 				{
 					entity: "ars_nouveau:wilden_boss"
@@ -569,7 +569,13 @@
 			y: 6.0d
 		}
 		{
-			description: ["'在制作ATM7任务线时,流浪商人总在任务界面推搡我,觉得很有趣.\\n\\n解决他们.全部解决.'\\n\\n- AlfredGG"]
+			description: [
+				"'在制作ATM7任务线时，流浪商人总在任务界面推搡我，觉得很有趣。"
+				""
+				"解决他们。全部解决。'"
+				""
+				"- AlfredGG"
+			]
 			id: "0F55D0B4D5094EDB"
 			optional: true
 			rewards: [
@@ -651,12 +657,12 @@
 					entity: "minecraft:enderman"
 					icon: "minecraft:ender_pearl"
 					id: "0EA4B08DAAFA4287"
-					title: "&l&9&a末地&f悬赏:&r&e末影人"
+					title: "&l&9&a末地&f悬赏：&r&e末影人"
 					type: "kill"
 					value: 5L
 				}
 			]
-			title: "&l&9&a末地&f悬赏:&r&e末影人"
+			title: "&l&9&a末地&f悬赏：&r&e末影人"
 			x: 10.0d
 			y: -0.5d
 		}
@@ -785,7 +791,7 @@
 					value: 5L
 				}
 			]
-			title: "&l&9主世界悬赏:&r&e蜘蛛"
+			title: "&l&9主世界悬赏：&r&e蜘蛛"
 			x: 2.0d
 			y: -0.5d
 		}
@@ -914,12 +920,12 @@
 					entity: "minecraft:blaze"
 					icon: "minecraft:blaze_powder"
 					id: "1718CA0F8978181C"
-					title: "&l&c&a地狱&f悬赏:&r&e烈焰人"
+					title: "&l&c&a地狱&f悬赏：&r&e烈焰人"
 					type: "kill"
 					value: 5L
 				}
 			]
-			title: "&l&c&a下界&f悬赏:&r&e烈焰人"
+			title: "&l&c&a下界&f悬赏：&r&e烈焰人"
 			x: 6.0d
 			y: -0.5d
 		}
@@ -1054,12 +1060,12 @@
 						}
 					}
 					id: "7BAB5E17D2DE4E3E"
-					title: "&l&9主世界悬赏:&r&e女巫"
+					title: "&l&9主世界悬赏：&r&e女巫"
 					type: "kill"
 					value: 5L
 				}
 			]
-			title: "&l&9主世界悬赏:&r&e女巫"
+			title: "&l&9主世界悬赏：&r&e女巫"
 			x: 4.0d
 			y: -0.5d
 		}
@@ -1225,12 +1231,12 @@
 					entity: "minecraft:wither_skeleton"
 					icon: "minecraft:wither_skeleton_skull"
 					id: "1016033CBB003413"
-					title: "&l&c&a地狱&f悬赏:&r&e凋灵骷髅"
+					title: "&l&c&a地狱&f悬赏：&r&e凋灵骷髅"
 					type: "kill"
 					value: 5L
 				}
 			]
-			title: "&l&c地狱&f悬赏:&r&e凋灵骷髅"
+			title: "&l&c地狱&f悬赏：&r&e凋灵骷髅"
 			x: 8.0d
 			y: -0.5d
 		}
@@ -1375,12 +1381,12 @@
 		{
 			can_repeat: false
 			description: [
-				"本任务由&eAllTheMods官方团队&r或&2社区贡献者&r为AllTheMods整合包创作."
-				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经&eAllTheMods团队&r明确授权,不得在任何非官方发布的公开整合包中使用此任务."
+				"本任务由&eAllTheMods官方团队&r或&2社区贡献者&r为AllTheMods整合包创作。"
+				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可，未经&eAllTheMods团队&r明确授权，不得在任何非官方发布的公开整合包中使用此任务。"
 				""
 				""
 				""
-				"此任务默认隐藏,若您能看到此说明,表明当前处于编辑模式."
+				"此任务默认隐藏，若您能看到此说明，表明当前处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
@@ -1413,5 +1419,5 @@
 			y: 0.5d
 		}
 	]
-	title: "悬赏板 (Bounty Board)"
+	title: "悬赏板"
 }

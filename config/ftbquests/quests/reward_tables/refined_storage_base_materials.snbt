@@ -16,6 +16,6 @@
 			item: "refinedstorage:machine_casing"
 		}
 	]
-	title: "&d精致存储 (Refined Storage)&f基础材料"
+	title: "&d精致存储&f基础材料"
 	use_title: true
 }

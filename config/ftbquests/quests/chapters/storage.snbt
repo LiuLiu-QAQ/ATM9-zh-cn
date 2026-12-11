@@ -85,7 +85,7 @@
 	quests: [
 		{
 			dependencies: ["5E4BC0F59C90433A"]
-			description: ["*注意:要将已放置的原版箱子升级为铁质精密箱子,你首先需要使用 '基础等级升级' 来转换箱子."]
+			description: ["*注意：要将已放置的原版箱子升级为铁质精密箱子，你首先需要使用 '基础等级升级' 来转换箱子。"]
 			id: "58514FDE153FD971"
 			rewards: [
 				{
@@ -266,7 +266,7 @@
 		}
 		{
 			dependencies: ["4C0BDD483CCB40C4"]
-			description: ["甚至更多的存储和升级槽位."]
+			description: ["甚至更多的存储和升级槽位。"]
 			id: "77F241BEE9902751"
 			rewards: [
 				{
@@ -286,7 +286,7 @@
 					xp: 100
 				}
 			]
-			subtitle: "越大越好,对吧？"
+			subtitle: "越大越好，对吧？"
 			tasks: [
 				{
 					id: "34B6EB0B801E4743"
@@ -327,7 +327,7 @@
 		}
 		{
 			dependencies: ["563CFA1EF74E52E9"]
-			description: ["就像原版箱子或桶一样,但有一个存储升级槽位!"]
+			description: ["就像原版箱子或桶一样，但有一个存储升级槽位！"]
 			id: "5E4BC0F59C90433A"
 			rewards: [
 				{
@@ -382,7 +382,7 @@
 		}
 		{
 			dependencies: ["0682DC1F2417DAEB"]
-			description: ["制作一个抽屉,无论是1x1、2x1还是2x2.抽屉可以容纳大量堆叠的1/2/4物品,具体取决于抽屉类型."]
+			description: ["制作一个抽屉，无论是1x1、2x1还是2x2.抽屉可以容纳大量堆叠的1/2/4物品，具体取决于抽屉类型。"]
 			icon: "functionalstorage:oak_1"
 			id: "2746575C929B6C50"
 			rewards: [
@@ -408,7 +408,7 @@
 							value: "functionalstorage:drawer"
 						}
 					}
-					title: "任意 #储物抽屉:抽屉"
+					title: "任意 #储物抽屉：抽屉"
 					type: "item"
 				}
 			]
@@ -419,7 +419,11 @@
 		{
 			dependencies: ["072FBEB0F6F1BC48"]
 			dependency_requirement: "one_started"
-			description: ["这个物品可以将放入的物品转换为它们的粒或块形式.\\n\\n例如:放入一个 &a铁锭&f 可以让你取出9个粒,或者如果放入更多铁,会将其转换为铁块."]
+			description: [
+				"这个物品可以将放入的物品转换为它们的粒或块形式。"
+				""
+				"例如：放入一个 &a铁锭&f 可以让你取出9个粒，或者如果放入更多铁，会将其转换为铁块。"
+			]
 			id: "2B422B7E0CE3590D"
 			rewards: [
 				{
@@ -449,7 +453,13 @@
 		{
 			dependencies: ["072FBEB0F6F1BC48"]
 			dependency_requirement: "one_started"
-			description: ["当放置并用 &a&a连接工具&f&r 连接到其他抽屉时,这个方块充当 '中心'.\\n\\n如果你双击右键这个,你物品栏中所有在抽屉网络中有槽位的物品将被拉出.\\n\\n通过 &a潜行 + 右击&f 控制器(空手),你打开升级标签页,添加普通存储升级到那些槽位以增加 &a控制器&f 的范围.最大范围是所有方向40格,或一个80x80x80的立方体."]
+			description: [
+				"当放置并用 &a&a连接工具&f&r 连接到其他抽屉时，这个方块充当 '中心'."
+				""
+				"如果你双击右键这个，你物品栏中所有在抽屉网络中有槽位的物品将被拉出。"
+				""
+				"通过 &a潜行 + 右键点击&f 控制器(空手),你打开升级标签页，添加普通存储升级到那些槽位以增加 &a控制器&f 的范围。最大范围是所有方向40格，或一个80x80x80的立方体。"
+			]
 			id: "6FBAE89EE782DABA"
 			rewards: [
 				{
@@ -485,7 +495,13 @@
 			y: 0.5d
 		}
 		{
-			description: ["跨维度工作的箱子.\\n\\n可以为安全而颜色编码!(&a右击&f 方块使用所需染料).\\n\\n*注意:如果其他人使用你的颜色组合,他们可以获取内容!"]
+			description: [
+				"跨维度工作的箱子。"
+				""
+				"可以为安全而颜色编码！(&a右键点击&f 方块使用所需染料)."
+				""
+				"*注意：如果其他人使用你的颜色组合，他们可以获取内容！"
+			]
 			hide_dependency_lines: true
 			id: "3247179F0F0252A2"
 			rewards: [
@@ -557,7 +573,11 @@
 			y: 3.0d
 		}
 		{
-			description: ["欢迎来到基础存储章节!\\n\\n你将找到所有无需电力的基本存储方式,以及满足你存储需求的有用物品!"]
+			description: [
+				"欢迎来到基础存储章节！"
+				""
+				"你将找到所有无需电力的基本存储方式，以及满足你存储需求的有用物品！"
+			]
 			hide_dependency_lines: false
 			id: "5A94A2664BFDD7B9"
 			rewards: [
@@ -580,7 +600,7 @@
 			y: 3.0d
 		}
 		{
-			description: ["一种销毁不需要的物品、液体和能量的方式."]
+			description: ["一种销毁不需要的物品、液体和能量的方式。"]
 			hide_dependency_lines: true
 			id: "17DC77F7F8C68AE6"
 			rewards: [
@@ -657,7 +677,13 @@
 		}
 		{
 			dependencies: ["072FBEB0F6F1BC48"]
-			description: ["使用 &a&a连接工具&f&r 可将两个 &a末影抽屉&f 链接实现内容同步.\\n\\n原理类似 &a末影箱&f,但专用于抽屉.\\n\\n链接方法:用 &a&a连接工具&f&r &a右键&f 点击第一个 &a末影抽屉&f,再左键点击第二个完成同步"]
+			description: [
+				"使用 &a&a连接工具&f&r 可将两个 &a末影抽屉&f 链接实现内容同步。"
+				""
+				"原理类似 &a末影箱&f，但专用于抽屉。"
+				""
+				"链接方法：用 &a&a连接工具&f&r &a右键&f 点击第一个 &a末影抽屉&f，再左键点击第二个完成同步"
+			]
 			id: "1A4B1CA7EC15348E"
 			rewards: [
 				{
@@ -691,7 +717,11 @@
 			y: -1.0d
 		}
 		{
-			description: ["功能性存储 (Functional Storage)是一个用于存储相同物品堆叠的模组.\\n\\n这对于像圆石、泥土等物品很有用."]
+			description: [
+				"功能性存储是一个用于存储相同物品堆叠的模组。"
+				""
+				"这对于像圆石、泥土等物品很有用。"
+			]
 			icon: "functionalstorage:storage_controller"
 			id: "0682DC1F2417DAEB"
 			rewards: [
@@ -715,7 +745,11 @@
 			y: 0.5d
 		}
 		{
-			description: ["&d精妙存储 (Sophisticated Storage)&f允许你用金属升级你的箱子/桶来增加存储空间!你还可以添加升级过滤器来增加功能.\\n\\n不再需要原版的双箱房间了!"]
+			description: [
+				"&d精妙存储&f允许你用金属升级你的箱子/桶来增加存储空间！你还可以添加升级过滤器来增加功能。"
+				""
+				"不再需要原版的双箱房间了！"
+			]
 			icon: {
 				Count: 1
 				id: "sophisticatedstorage:iron_chest"
@@ -739,11 +773,11 @@
 			]
 			shape: "square"
 			size: 1.5d
-			subtitle: "可升级的箱子和桶!"
+			subtitle: "可升级的箱子和桶！"
 			tasks: [
 				{
 					id: "034F49638F207523"
-					title: "&d精妙存储 (Sophisticated Storage)&f"
+					title: "&d精妙存储&f"
 					type: "checkmark"
 				}
 			]
@@ -751,7 +785,7 @@
 			y: 0.5d
 		}
 		{
-			description: ["&a精妙背包 (Sophisticated Backpacks)&f提供可升级的背包,也可以使用过滤器来添加巧妙的功能!"]
+			description: ["&a精妙背包&f提供可升级的背包，也可以使用过滤器来添加巧妙的功能！"]
 			id: "6A2B2C5E2ADCE366"
 			rewards: [
 				{
@@ -762,7 +796,7 @@
 			]
 			shape: "square"
 			size: 1.5d
-			subtitle: "&a精妙背包 (Sophisticated Backpacks)&f"
+			subtitle: "&a精妙背包&f"
 			tasks: [
 				{
 					id: "213B187A9625C1C7"
@@ -810,7 +844,7 @@
 		}
 		{
 			dependencies: ["6A2B2C5E2ADCE366"]
-			description: ["你需要这些来制作背包过滤器升级."]
+			description: ["你需要这些来制作背包过滤器升级。"]
 			id: "1FE052F643401232"
 			rewards: [
 				{
@@ -1130,7 +1164,7 @@
 		}
 		{
 			dependencies: ["1FE052F643401232"]
-			description: ["添加一个过滤器,允许你告诉背包哪些物品应该保持库存.Shift-&a右击&f一个物品栏会重新填充它."]
+			description: ["添加一个过滤器，允许你告诉背包哪些物品应该保持库存。Shift-&a右键点击&f一个物品栏会重新填充它。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
 			id: "4B62AF0405F68041"
@@ -1142,7 +1176,7 @@
 					xp: 10
 				}
 			]
-			subtitle: "库存充足."
+			subtitle: "库存充足。"
 			tasks: [
 				{
 					id: "2F5D0ABEF5F4EDEF"
@@ -1179,7 +1213,7 @@
 		}
 		{
 			dependencies: ["1FE052F643401232"]
-			description: ["Shift-&a右击&f一个物品栏来清空."]
+			description: ["Shift-&a右键点击&f一个物品栏来清空。"]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
 			id: "00DB5495C3A44999"
@@ -1254,9 +1288,9 @@
 		{
 			dependencies: ["1FE052F643401232"]
 			description: [
-				"所以我们有了一个背包升级,可以把你的背包放进你的背包里."
+				"所以我们有了一个背包升级，可以把你的背包放进你的背包里。"
 				""
-				"这样当你需要背包里的背包时,你就可以在背包里放一个背包."
+				"这样当你需要背包里的背包时，你就可以在背包里放一个背包。"
 			]
 			hide_dependency_lines: true
 			hide_until_deps_visible: true
@@ -1294,7 +1328,7 @@
 					xp: 10
 				}
 			]
-			subtitle: "&a背包&f不会死亡."
+			subtitle: "&a背包&f不会死亡。"
 			tasks: [
 				{
 					id: "50348CD6A080A1D1"
@@ -1917,7 +1951,13 @@
 		}
 		{
 			dependencies: ["2746575C929B6C50"]
-			description: ["用于将抽屉连接到控制器并连接 &a末影抽屉&f.\\n\\n要将抽屉连接到控制器,&a右击&f &a控制器&f 方块以开始配置.&a右击&f 抽屉会将它们添加到网络中.\\n\\n手持该工具将显示哪些抽屉已连接到控制器."]
+			description: [
+				"用于将抽屉连接到控制器并连接 &a末影抽屉&f。"
+				""
+				"要将抽屉连接到控制器，&a右键点击&f &a控制器&f 方块以开始配置。&a右键点击&f 抽屉会将它们添加到网络中。"
+				""
+				"手持该工具将显示哪些抽屉已连接到控制器。"
+			]
 			id: "072FBEB0F6F1BC48"
 			rewards: [
 				{
@@ -2091,7 +2131,11 @@
 		}
 		{
 			dependencies: ["563CFA1EF74E52E9"]
-			description: ["为了避免整个任务部分被过滤升级覆盖,请查看精妙背包 (Sophisticated Backpacks)升级.\\n\\n您需要制作 &d精妙存储 (Sophisticated Storage)&f 的等效物,但它们的功能大致相同."]
+			description: [
+				"为了避免整个任务部分被过滤升级覆盖，请查看精妙背包升级。"
+				""
+				"您需要制作 &d精妙存储&f 的等效物，但它们的功能大致相同。"
+			]
 			id: "4007DFA7CC3A5FF2"
 			rewards: [
 				{
@@ -2120,7 +2164,11 @@
 		}
 		{
 			dependencies: ["072FBEB0F6F1BC48"]
-			description: ["&a配置&f 工具用于锁定抽屉,使其记住内部存储的物品.\\n\\n这在建立抽屉推送提取系统时非常实用.被 &a锁定&f 的抽屉不会替换已锁定的物品!"]
+			description: [
+				"&a配置&f 工具用于锁定抽屉，使其记住内部存储的物品。"
+				""
+				"这在建立抽屉推送提取系统时非常实用。被 &a锁定&f 的抽屉不会替换已锁定的物品！"
+			]
 			id: "508A8366219175FE"
 			rewards: [
 				{
@@ -2153,7 +2201,17 @@
 			y: 2.5d
 		}
 		{
-			description: ["想用 &9&d精致存储 (Refined Storage)&f&r 或 &9&d应用能源2 (Applied Energistics 2)&f&r 创建虚拟存储？\\n\\n这两种都是升级存储系统的优秀方案,但需要特别注意 &eNBT物品&r 的最佳存储方式.\\n\\nNBT物品指带有附加标签的物品,如附魔物品、有耐久度的工具、&d神化 (Apotheosis)&f 宝石...这些都具有NBT标签且通常无法堆叠.\\n\\n若将大量此类物品存入RS或AE2等存储系统,可能导致存档或服务器异常.\\n\\n因此最稳妥的方式是将其存放在箱子或袋子里!"]
+			description: [
+				"想用 &9&d精致存储&f&r 或 &9&d应用能源2&f&r 创建虚拟存储？"
+				""
+				"这两种都是升级存储系统的优秀方案，但需要特别注意 &eNBT物品&r 的最佳存储方式。"
+				""
+				"NBT物品指带有附加标签的物品，如附魔物品、有耐久度的工具、&d神化&f 宝石...这些都具有NBT标签且通常无法堆叠。"
+				""
+				"若将大量此类物品存入RS或AE2等存储系统，可能导致存档或服务器异常。"
+				""
+				"因此最稳妥的方式是将其存放在箱子或袋子里！"
+			]
 			icon: {
 				Count: 1
 				id: "minecraft:enchanted_book"
@@ -2189,7 +2247,7 @@
 			tasks: [
 				{
 					id: "21FBC4E0F668347C"
-					title: "NBT与你!"
+					title: "NBT与你！"
 					type: "checkmark"
 				}
 			]
@@ -2198,7 +2256,7 @@
 		}
 		{
 			dependencies: ["6FBAE89EE782DABA"]
-			description: ["当链接到存储&a控制器&f时,它可以被推入或拉出物品.基本上是抽屉的入口点."]
+			description: ["当链接到存储&a控制器&f时，它可以被推入或拉出物品。基本上是抽屉的入口点。"]
 			id: "61A22707DBC83818"
 			rewards: [
 				{
@@ -2233,7 +2291,7 @@
 		}
 		{
 			dependencies: ["072FBEB0F6F1BC48"]
-			description: ["这个抽屉会自动将放入其中的物品转换为压缩形式."]
+			description: ["这个抽屉会自动将放入其中的物品转换为压缩形式。"]
 			id: "4E4C8BCD45766F03"
 			rewards: [
 				{
@@ -2262,7 +2320,7 @@
 		}
 		{
 			dependencies: ["6CD64FB93AD15B3D"]
-			description: ["这个升级会将抽屉的最大空间降级为一组.这对于保持物品库存但不过多很有用."]
+			description: ["这个升级会将抽屉的最大空间降级为一组。这对于保持物品库存但不过多很有用。"]
 			id: "122FBF5110E4CFF2"
 			rewards: [
 				{
@@ -2289,7 +2347,7 @@
 		}
 		{
 			dependencies: ["6CD64FB93AD15B3D"]
-			description: ["这个升级会使抽屉从一侧吸入物品."]
+			description: ["这个升级会使抽屉从一侧吸入物品。"]
 			id: "11D4EEAC61C7E530"
 			rewards: [
 				{
@@ -2316,7 +2374,7 @@
 		}
 		{
 			dependencies: ["6CD64FB93AD15B3D"]
-			description: ["这个升级允许抽屉从任何一侧拉入物品."]
+			description: ["这个升级允许抽屉从任何一侧拉入物品。"]
 			id: "7649D648A3688D4A"
 			rewards: [
 				{
@@ -2343,7 +2401,7 @@
 		}
 		{
 			dependencies: ["6CD64FB93AD15B3D"]
-			description: ["这个升级允许抽屉将物品推送到任何一侧."]
+			description: ["这个升级允许抽屉将物品推送到任何一侧。"]
 			id: "19DFAEB6D88F3580"
 			rewards: [
 				{
@@ -2370,7 +2428,7 @@
 		}
 		{
 			dependencies: ["6CD64FB93AD15B3D"]
-			description: ["这个升级会将抽屉满时多余的物品虚空化.这对于防止溢出或防止因存储满而导致设置备份很有用."]
+			description: ["这个升级会将抽屉满时多余的物品虚空化。这对于防止溢出或防止因存储满而导致设置备份很有用。"]
 			id: "1CACE201C6AA0913"
 			rewards: [
 				{
@@ -2397,7 +2455,13 @@
 		}
 		{
 			dependencies: ["6CD64FB93AD15B3D"]
-			description: ["这个升级会使抽屉在所有侧面输出红石信号,信号强度表示其满/空程度.\\n对于多槽抽屉,升级可以配置为监控哪个槽位.\\n\\n0 - 表示空 \\n15 - 表示满."]
+			description: [
+				"这个升级会使抽屉在所有侧面输出红石信号，信号强度表示其满/空程度。"
+				"对于多槽抽屉，升级可以配置为监控哪个槽位。"
+				""
+				"0 - 表示空 "
+				"15 - 表示满。"
+			]
 			id: "70902EF96F060672"
 			rewards: [
 				{
@@ -2424,7 +2488,7 @@
 		}
 		{
 			dependencies: ["2746575C929B6C50"]
-			description: ["除了存储升级外,还有其他有用的升级."]
+			description: ["除了存储升级外，还有其他有用的升级。"]
 			id: "6CD64FB93AD15B3D"
 			tasks: [
 				{
@@ -2437,7 +2501,7 @@
 			y: 2.0d
 		}
 		{
-			description: ["&dRF工具 (RFTools)箱&f是一个强大的模组,拥有许多不同类别的有用机器/方块.存储是其中之一."]
+			description: ["&dRF工具箱&f是一个强大的模组，拥有许多不同类别的有用机器/方块。存储是其中之一。"]
 			icon: "rftoolsstorage:storage_scanner"
 			id: "5F2BEB5E7B72BA97"
 			rewards: [
@@ -2452,17 +2516,24 @@
 			tasks: [
 				{
 					id: "362D501E0D663695"
-					title: "&dRF工具 (RFTools)箱&f 存储"
+					title: "&dRF工具箱&f 存储"
 					type: "checkmark"
 				}
 			]
-			title: "&dRF工具 (RFTools)箱&f 存储"
+			title: "&dRF工具箱&f 存储"
 			x: -7.75d
 			y: 8.5d
 		}
 		{
 			dependencies: ["5F2BEB5E7B72BA97"]
-			description: ["&a存储检测器&f是一个非常强大的早期游戏存储“系统“,它使用能量无线读取和访问20格范围内的库存.\\n\\n它允许你通过它存储物品,并使用所有库存中的物品进行合成.\\n\\n\\n  &o注意和建议:&r它处理双箱效果不好(它将其视为两个不同的箱子,显示&a可用 2 次&f物品),要么找到重复项,并在其中一个上点击星标图标,要么就不要使用双箱."]
+			description: [
+				"&a存储检测器&f是一个非常强大的早期游戏存储“系统“,它使用能量无线读取和访问20格范围内的库存。"
+				""
+				"它允许你通过它存储物品，并使用所有物品栏中的物品进行合成。"
+				""
+				""
+				"  &o注意和建议：&r它处理双箱效果不好(它将其视为两个不同的箱子，显示&a可用 2 次&f物品),要么找到重复项，并在其中一个上点击星标图标，要么就不要使用双箱。"
+			]
 			id: "54EA80F374440D7C"
 			rewards: [
 				{
@@ -2486,7 +2557,13 @@
 		}
 		{
 			dependencies: ["5F2BEB5E7B72BA97"]
-			description: ["&a模块化存储器&f是&dRF工具 (RFTools)箱&f中的核心存储单元,它以数字化形式储存物品,正如其名,你可以让多个存储器协同工作.\\n\\n其存储容量取决于你使用的&a存储模块&f等级.\\n\\n数字系统对垃圾物品和高NBT值物品更为敏感.什么是NBT？请查阅本章节中部的“NBT与你的探索“任务."]
+			description: [
+				"&a模块化存储器&f是&dRF工具箱&f中的核心存储单元，它以数字化形式储存物品，正如其名，你可以让多个存储器协同工作。"
+				""
+				"其存储容量取决于你使用的&a存储模块&f等级。"
+				""
+				"数字系统对垃圾物品和高NBT值物品更为敏感。什么是NBT？请查阅本章节中部的“NBT与你的探索“任务。"
+			]
 			id: "38DB158EC76A8103"
 			rewards: [
 				{
@@ -2510,7 +2587,11 @@
 		}
 		{
 			dependencies: ["38DB158EC76A8103"]
-			description: ["&a存储模块&f是&a模块化存储器&f的磁盘,每个等级可以容纳不同数量的组.\\n\\n 这个,第一个,有100组的容量.请记住,这可以是100组石头,或者100件盔甲/工具,因为它们不能堆叠,所以小心不要在你的系统中放入垃圾."]
+			description: [
+				"&a存储模块&f是&a模块化存储器&f的磁盘，每个等级可以容纳不同数量的组。"
+				""
+				" 这个，第一个，有100组的容量。请记住，这可以是100组石头，或者100件盔甲/工具，因为它们不能堆叠，所以小心不要在你的系统中放入垃圾。"
+			]
 			id: "4E68F5940F56CB87"
 			rewards: [
 				{
@@ -2533,7 +2614,7 @@
 		}
 		{
 			dependencies: ["4E68F5940F56CB87"]
-			description: ["等级2,200组的空间."]
+			description: ["等级2,200组的空间。"]
 			id: "098649183C786A5A"
 			rewards: [
 				{
@@ -2556,7 +2637,7 @@
 		}
 		{
 			dependencies: ["098649183C786A5A"]
-			description: ["等级3,300组的空间."]
+			description: ["等级3,300组的空间。"]
 			id: "2829977AFC6BE757"
 			rewards: [
 				{
@@ -2579,7 +2660,7 @@
 		}
 		{
 			dependencies: ["2829977AFC6BE757"]
-			description: ["等级4,500组的空间."]
+			description: ["等级4,500组的空间。"]
 			id: "7840C2F15874622B"
 			rewards: [
 				{
@@ -2602,7 +2683,7 @@
 		}
 		{
 			dependencies: ["38DB158EC76A8103"]
-			description: ["过滤模块有许多用途,其中之一是限制哪些物品可以进入&a模块化存储器&f,无论是通过你,还是通过外部来源,如漏斗或管道."]
+			description: ["过滤模块有许多用途，其中之一是限制哪些物品可以进入&a模块化存储器&f，无论是通过你，还是通过外部来源，如漏斗或管道。"]
 			id: "5611C20E8B58448B"
 			rewards: [
 				{
@@ -2622,13 +2703,19 @@
 					type: "item"
 				}
 			]
-			title: "&a存储过滤模块&f."
+			title: "&a存储过滤模块&f。"
 			x: -11.5d
 			y: 6.5d
 		}
 		{
 			dependencies: ["563CFA1EF74E52E9"]
-			description: ["&a控制器&f允许与多个存储器一起工作,就像它们是一个大的存储多方块结构.\\n\\n 这使得可以建立一个非常大的存储网络,可以与模组如应用能源、&d精致存储 (Refined Storage)&f或&d集成动力&f结合,因为控制器充当所有连接到它的存储器的输入/输出点.\\n\\n 连接可以通过简单地将存储器放在控制器旁边或已经连接到控制器的其他存储器旁边来实现(在控制器所有方向14方块范围内有效)."]
+			description: [
+				"&a控制器&f允许与多个存储器一起工作，就像它们是一个大的存储多方块结构。"
+				""
+				" 这使得可以建立一个非常大的存储网络，可以与模组如应用能源、&d精致存储&f或&d集成动力&f结合，因为控制器充当所有连接到它的存储器的输入/输出点。"
+				""
+				" 连接可以通过简单地将存储器放在控制器旁边或已经连接到控制器的其他存储器旁边来实现(在控制器所有方向14方块范围内有效)."
+			]
 			id: "1FE17B1C7C639F88"
 			rewards: [
 				{
@@ -2646,7 +2733,7 @@
 					type: "item"
 				}
 			]
-			title: "&d精妙存储 (Sophisticated Storage)&f 控制器"
+			title: "&d精妙存储&f 控制器"
 			x: 5.5d
 			y: -1.0d
 		}
@@ -2655,7 +2742,13 @@
 				"1FE17B1C7C639F88"
 				"78E51D22C16C4686"
 			]
-			description: ["存储链接允许你连接多个未连接到控制器或任何连接到它的方块的存储器.\\n\\n 所以这是一种无线连接存储器的“多方块结构“的方式,而不需要&a右击&f每一个.\\n\\n 14方块的范围仍然适用."]
+			description: [
+				"存储链接允许你连接多个未连接到控制器或任何连接到它的方块的存储器。"
+				""
+				" 所以这是一种无线连接存储器的“多方块结构“的方式，而不需要&a右键点击&f每一个。"
+				""
+				" 14方块的范围仍然适用。"
+			]
 			id: "0108F3EFDFD6DFD0"
 			rewards: [
 				{
@@ -2677,7 +2770,11 @@
 		}
 		{
 			dependencies: ["1FE17B1C7C639F88"]
-			description: ["控制器也能够无线连接到其他存储器,这可以通过使用存储工具实现,只需&a右击&f控制器来绑定它,然后&a右击&f存储器来链接它们.\\n\\n 无线链接的范围与常规相同,14方块的空间."]
+			description: [
+				"控制器也能够无线连接到其他存储器，这可以通过使用存储工具实现，只需&a右键点击&f控制器来绑定它，然后&a右键点击&f存储器来链接它们。"
+				""
+				" 无线链接的范围与常规相同，14方块的空间。"
+			]
 			id: "78E51D22C16C4686"
 			rewards: [
 				{
@@ -2699,7 +2796,11 @@
 		}
 		{
 			dependencies: ["072FBEB0F6F1BC48"]
-			description: ["想要自定义抽屉吗？不用再找了,这些可以在外部模仿一个方块的纹理,并在前面使用不同的纹理.\\n\\n 按照工具提示来操作."]
+			description: [
+				"想要自定义抽屉吗？不用再找了，这些可以在外部模仿一个方块的纹理，并在前面使用不同的纹理。"
+				""
+				" 按照工具提示来操作。"
+			]
 			icon: "functionalstorage:framed_1"
 			id: "1310C1E14C259807"
 			rewards: [
@@ -2762,7 +2863,10 @@
 		}
 		{
 			dependencies: ["072FBEB0F6F1BC48"]
-			description: ["如果你认为本模组仅能存储物品,那就错了——它还有&a流体抽屉&f.\\n其运作原理与普通抽屉相同,但存储对象改为流体."]
+			description: [
+				"如果你认为本模组仅能存储物品，那就错了——它还有&a流体抽屉&f。"
+				"其运作原理与普通抽屉相同，但存储对象改为流体。"
+			]
 			id: "38F9E9A830D3EA0C"
 			rewards: [
 				{
@@ -2809,12 +2913,12 @@
 		{
 			can_repeat: false
 			description: [
-				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作,适用于AllTheMods整合包."
-				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可,未经&eAllTheMods团队&r明确授权,此任务不得用于任何非官方发布的公开整合包."
+				"本任务由&eAllTheMods团队&r或&2社区贡献者&r创作，适用于AllTheMods整合包。"
+				"由于所有&eAllTheMods&r整合包均采用&e保留所有权利&r许可，未经&eAllTheMods团队&r明确授权，此任务不得用于任何非官方发布的公开整合包。"
 				""
 				""
 				""
-				"此任务已被隐藏,若您能看到本提示,说明您正处于编辑模式."
+				"此任务已被隐藏，若您能看到本提示，说明您正处于编辑模式。"
 			]
 			disable_toast: true
 			hide_details_until_startable: true
